@@ -545,11 +545,11 @@ button[type=submit]:disabled{ opacity:.55; cursor:wait; }
       </div>
     </div>
   </div>
-<script src="xp-form-config.js?v=b6131c75"></script>
+<script src="xp-form-config.js?v=b62de547"></script>
 <script>
 (function(){
   var DEFAULT_TO=['xoloplastics@imaginalco.org'];
-  function cfg(){ var c=window.XP_FORM||{}; return {enabled:!!c.enabled, to:(c.to&&c.to.length)?c.to:DEFAULT_TO}; }
+  function cfg(){ var c=window.XP_FORM||{}; return {enabled:!!c.enabled, to:(c.to&&c.to.length)?c.to:DEFAULT_TO, endpoint:c.endpoint||''}; }
   var root=document.getElementById('xpm');
   if(!root) return;
   var formView=document.getElementById('xpm-form-view'), doneView=document.getElementById('xpm-done');
@@ -583,7 +583,9 @@ button[type=submit]:disabled{ opacity:.55; cursor:wait; }
     if(x.interes) data['Interés']=x.interes;
     if(c.to.length>1) data['_cc']=c.to.slice(1).join(',');
     var ctl=window.AbortController?new AbortController():null, reloj=ctl&&setTimeout(function(){ ctl.abort(); },20000);
-    return fetch('https://formsubmit.co/ajax/'+c.to[0],{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data),signal:ctl?ctl.signal:undefined})
+    var opts={method:'POST',body:JSON.stringify(data),signal:ctl?ctl.signal:undefined};
+    if(!c.endpoint) opts.headers={'Content-Type':'application/json','Accept':'application/json'};
+    return fetch(c.endpoint||('https://formsubmit.co/ajax/'+c.to[0]),opts)
       .then(function(r){ return r.json().catch(function(){ return {}; }); })
       .then(function(j){ clearTimeout(reloj); if(j && (j.success===true || j.success==='true')) return 'sent'; var er=new Error('send'); er.activar=/activat/i.test((j&&j.message)||''); throw er; });
   }
@@ -680,6 +682,6 @@ button[type=submit]:disabled{ opacity:.55; cursor:wait; }
   }
 })();
 </script>
-<script src="xp-i18n.js?v=c5eafbde"></script>
+<script src="xp-i18n.js?v=e2a458ee"></script>
 </body>
 </html>

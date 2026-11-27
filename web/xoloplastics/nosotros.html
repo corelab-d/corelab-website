@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xoloplastics — Nosotros</title>
+<meta name="description" content="Quiénes somos: el emprendimiento socioambiental de Imaginalco en Malinalco. Misión, visión, equipo y aliados.">
+<link rel="canonical" href="https://corelab.mx/web/xoloplastics/nosotros">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Xoloplastics">
+<meta property="og:locale" content="es_MX">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Xoloplastics — Nosotros">
+<meta property="og:description" content="Quiénes somos: el emprendimiento socioambiental de Imaginalco en Malinalco. Misión, visión, equipo y aliados.">
+<meta property="og:url" content="https://corelab.mx/web/xoloplastics/nosotros">
+<meta property="og:image" content="https://corelab.mx/web/xoloplastics/og-xoloplastics.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#141412">
+<meta name="robots" content="noindex">
+<style>
+  *{box-sizing:border-box;}
+  body{ margin:0; background:#FCFCFA; color:#141412; font-family:"Helvetica Neue",Arial,sans-serif; }
+  a{ color:inherit; }
+  .site-top{ position:relative; z-index:2; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:24px 5vw; }
+  .h-logo{ display:flex; align-items:center; }
+  .h-logo img{ height:34px; width:auto; display:block; }
+  .h-nav{ display:flex; align-items:center; gap:30px; font-size:14px; }
+  .h-nav a{ text-decoration:none; }
+  .h-nav a.active{ font-weight:700; border-bottom:1px solid currentColor; padding-bottom:3px; }
+  .h-nav .lang{ font-size:12px; opacity:.8; border:1px solid rgba(20,20,18,.3); border-radius:3px; padding:3px 8px; }
+  .h-nav .mini{ border:1px solid rgba(20,20,18,.5); border-radius:3px; padding:9px 18px; font-weight:700; font-size:13px; }
+
+  /* Quote hero — full-bleed team photo, the quote is the whole point */
+  .nhero{ position:relative; min-height:82vh; display:flex; flex-direction:column; color:#FAFAF7; background:#141412; }
+  .nhero img.bgphoto{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center; }
+  .nhero::after{ content:""; position:absolute; inset:0; background:rgba(0,0,0,.5); }
+  .nhero .site-top{ color:#FAFAF7; }
+  .nhero .site-top .h-logo img{ filter:invert(1) drop-shadow(0 1px 3px rgba(0,0,0,.4)); }
+  .nhero .site-top .h-nav .lang{ border-color:rgba(255,255,255,.4); }
+  .nhero .site-top .h-nav .mini{ border-color:rgba(255,255,255,.6); }
+  .nhero-copy{ margin-top:auto; position:relative; z-index:2; padding:0 5vw 60px; max-width:900px; }
+  .nhero-copy .k{ font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:#B9D9CE; font-weight:700; margin:0 0 20px; }
+  .nhero-copy blockquote{ margin:0; font-family:"Helvetica Neue",Arial,sans-serif; font-weight:800; letter-spacing:-.015em; font-size:clamp(22px,3.4vw,38px); line-height:1.24; text-wrap:balance; }
+
+  /* Timeline — balanced 3x2 grid, no scrolling needed */
+  .timeline{ padding:90px 5vw; border-top:1px solid #E4E2DB; }
+  .timeline .k{ font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:#8C887C; font-weight:700; margin:0 0 8px; }
+  .timeline h2{ font-family:"Helvetica Neue",Arial,sans-serif; font-weight:800; letter-spacing:-.01em; font-size:clamp(24px,2.6vw,30px); margin:0 0 48px; max-width:24ch; }
+  .tl-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:44px 32px; }
+  .tl-item{ position:relative; padding-top:30px; border-top:2px solid #E4E2DB; }
+  .tl-item::before{ content:""; position:absolute; left:0; top:-6px; width:10px; height:10px; border-radius:50%; background:#141412; }
+  .tl-item .yr{ font-family:"Helvetica Neue",Arial,sans-serif; font-weight:800; font-size:20px; letter-spacing:-.01em; margin-bottom:8px; }
+  .tl-item p{ margin:0; font-size:13.5px; line-height:1.6; color:#5C594F; max-width:32ch; }
+  @media (max-width:760px){ .tl-grid{ grid-template-columns:repeat(2,1fr); gap:36px 24px; } }
+  @media (max-width:460px){ .tl-grid{ grid-template-columns:1fr; } }
+
+  /* ADN — misión, visión y valores: banda con fondo sutil para distinguirla del resto */
+  .dna{ background:#F4EFE2; padding:90px 5vw; }
+  .dna + .timeline{ border-top:none; }
+  .dna-head{ display:flex; align-items:flex-end; justify-content:space-between; gap:24px 48px; flex-wrap:wrap; }
+  .dna-logo{ display:block; flex:none; }
+  .dna-logo img{ display:block; height:68px; width:auto; }
+  @media (max-width:700px){ .dna-logo img{ height:56px; } }
+  .dna-head .k{ font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:#8C887C; font-weight:700; margin:0 0 8px; }
+  .dna-head h2{ font-family:"Helvetica Neue",Arial,sans-serif; font-weight:800; letter-spacing:-.01em; font-size:clamp(24px,2.6vw,30px); margin:0; max-width:26ch; }
+  .dna-origin{ display:grid; grid-template-columns:1fr 1fr; gap:0 48px; margin:48px 0 0; }
+  .dna-origin p{ font-size:17px; line-height:1.7; color:#2B2A26; margin:0; max-width:46ch; }
+  .dna-mv{ display:grid; grid-template-columns:1fr 1fr; margin:56px 0 64px; padding-top:48px; border-top:1px solid rgba(20,20,18,.14); }
+  .dna-mv > div{ padding-right:48px; }
+  .dna-mv > div + div{ padding:0 0 0 48px; border-left:1px solid rgba(20,20,18,.14); }
+  .dna-mv .lbl{ font-size:11.5px; letter-spacing:.05em; text-transform:uppercase; color:#8C887C; font-weight:700; margin:0 0 16px; }
+  .dna-mv p{ font-size:17px; line-height:1.7; color:#2B2A26; margin:0; max-width:46ch; }
+  .dna-vals{ display:grid; grid-template-columns:repeat(3,1fr); gap:44px 40px; }
+  .dna-val{ border-top:1px solid rgba(20,20,18,.14); padding-top:24px; }
+  .dna-val h3{ display:flex; align-items:baseline; gap:10px; font-family:"Helvetica Neue",Arial,sans-serif; font-weight:800; font-size:18px; letter-spacing:-.005em; margin:0 0 14px; }
+  .dna-val h3 svg{ flex:none; position:relative; top:-1px; }
+  .dna-val p{ font-size:14px; line-height:1.7; color:#5C594F; margin:0; }
+  @media (max-width:860px){ .dna-vals{ grid-template-columns:1fr; } }
+  @media (max-width:760px){ .dna-origin{ grid-template-columns:1fr; gap:20px; } .dna-mv{ grid-template-columns:1fr; gap:40px; } .dna-mv > div{ padding-right:0; } .dna-mv > div + div{ padding:40px 0 0; border-left:none; border-top:1px solid rgba(20,20,18,.14); } }
+
+  /* Team */
+  .team-sec{ padding:90px 5vw; border-top:1px solid #E4E2DB; }
+  .team-sec .k{ font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:#8C887C; font-weight:700; margin:0 0 8px; }
+  .team-sec h2{ font-family:"Helvetica Neue",Arial,sans-serif; font-weight:800; letter-spacing:-.01em; font-size:clamp(24px,2.6vw,30px); margin:0 0 48px; max-width:24ch; }
+  .team-photo{ margin:0 0 56px; }
+  .team-photo img{ display:block; width:100%; height:auto; }
+  .team-photo figcaption{ font-size:12px; color:#8C887C; padding-top:12px; }
+  .team-sub-k{ font-size:11.5px; letter-spacing:.05em; text-transform:uppercase; color:#8C887C; font-weight:700; margin:0 0 24px; }
+  .team-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:36px; border-top:1px solid #E4E2DB; padding-top:40px; }
+  @media (max-width:760px){ .team-grid{ grid-template-columns:1fr; } }
+  .team-grid b{ display:block; font-size:17px; margin-bottom:6px; }
+  .team-grid span{ display:block; font-size:12.5px; color:#8C887C; }
+  .collab-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:30px 24px; }
+  @media (max-width:860px){ .collab-grid{ grid-template-columns:repeat(3,1fr); } }
+  @media (max-width:600px){ .collab-grid{ grid-template-columns:repeat(2,1fr); gap:24px 16px; } }
+  .collab-card .ph{ aspect-ratio:1; overflow:hidden; margin-bottom:12px; background:#E4E2DB; }
+  .collab-card .ph img{ width:100%; height:100%; object-fit:cover; display:block; filter:grayscale(1); transition:filter .5s ease, transform .5s ease; }
+  .collab-card:hover .ph img{ filter:grayscale(0); transform:scale(1.04); }
+  .collab-card b{ display:block; font-size:13.5px; margin-bottom:3px; }
+  .collab-card span{ display:block; font-size:11px; color:#8C887C; }
+  .team-note{ margin:0 0 84px; font-size:20px; line-height:1.75; color:#3A3733; max-width:58ch; }
+  .board-sec{ margin-top:120px; padding-top:80px; padding-bottom:30px; border-top:1px solid #E4E2DB; }
+  .board-sec .team-sub-k{ margin-bottom:34px; }
+  .board-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:64px 80px; }
+  @media (max-width:760px){ .board-grid{ grid-template-columns:1fr; } }
+  .board-col b{ display:block; font-size:22px; font-weight:800; letter-spacing:-.01em; margin-bottom:28px; padding-bottom:24px; border-bottom:1px solid #E4E2DB; }
+  .board-col ul{ list-style:none; margin:0; padding:0; }
+  .board-col li{ display:flex; align-items:baseline; gap:14px; font-size:18px; line-height:1.4; color:#1A1A18; padding:14px 0; }
+  .board-col li svg{ flex:none; width:10px; height:9px; color:#141412; position:relative; top:-1px; }
+  .board-col li .rl{ font-size:13px; color:#8C887C; letter-spacing:.02em; margin-left:8px; white-space:nowrap; }
+.board-col .sub-k{ font-size:11.5px; letter-spacing:.05em; text-transform:uppercase; color:#8C887C; font-weight:700; margin:0 0 10px; }
+
+  /* Objetivo 2026 */
+  .obj{ padding:90px 5vw; text-align:center; border-top:1px solid #E4E2DB; }
+  .obj .k{ font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:#8C887C; font-weight:700; margin:0 0 22px; }
+  .obj p{ font-family:"Helvetica Neue",Arial,sans-serif; font-weight:800; letter-spacing:-.015em; font-size:clamp(22px,3.2vw,34px); line-height:1.35; margin:0 auto; max-width:26ch; text-wrap:balance; }
+
+  .close{ padding:0 5vw 100px; text-align:center; }
+  .close-cta{ display:flex; justify-content:center; gap:24px; flex-wrap:wrap; }
+  .close a.primary{ display:inline-block; font-size:14px; font-weight:700; color:#FAFAF7; background:#141412; padding:14px 30px; text-decoration:none; }
+  .close a.secondary{ display:inline-flex; align-items:center; font-size:14px; font-weight:700; color:#1A1A18; text-decoration:underline; text-underline-offset:3px; }
+
+  .p-footer{ padding:44px 5vw; display:flex; gap:52px; flex-wrap:wrap; align-items:flex-start; font-size:13px; color:#B0ACA0; background:#141412; border-top:1px solid rgba(255,255,255,.08); }
+  .p-footer .fmark{ height:64px; width:auto; margin-right:32px; opacity:.95; }
+  .p-footer .tagline{ margin-left:auto; max-width:260px; font-size:15.5px; line-height:1.65; color:#FAFAF7; align-self:center; }
+  .p-footer .tagline a{ color:#FAFAF7; }
+  .p-footer .col b{ display:block; color:#FAFAF7; font-size:11.5px; letter-spacing:.05em; text-transform:uppercase; margin-bottom:12px; font-weight:700; }
+  .p-footer .col div{ margin-bottom:7px; }
+  .p-footer a{ text-decoration:none; }
+  .credit-bar{ background:#0E0E0D; padding:16px 5vw; display:flex; align-items:center; justify-content:center; gap:12px; flex-wrap:wrap; border-top:1px solid rgba(255,255,255,.06); }
+  .credit-bar span{ font-size:11px; color:#8A867C; }
+  .credit-bar a{ display:inline-flex; align-items:center; }
+  .credit-bar img{ height:13px; width:auto; opacity:.9; }
+  .soc-ic{ width:15px; height:15px; display:inline-block; vertical-align:-3px; margin-right:6px; }
+
+  /* Sticky nav: fixed, hides on scroll-down, reveals on scroll-up. Keeps original transparent-on-photo styling. */
+  .site-top, .hero-top{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    transition:transform .35s ease;
+  }
+  .site-top.nav-hidden, .hero-top.nav-hidden{ transform:translateY(-100%); }
+
+  /* Las fotos con reveal arrancan ampliadas: recortar cualquier desborde horizontal para que la página nunca scrollee de lado */
+  html, body{ overflow-x:clip; max-width:100%; }
+  @media (max-width:760px){ .site-top, .hero-top{ flex-wrap:wrap; row-gap:10px; } .h-nav{ flex-wrap:wrap; gap:8px 16px; font-size:12.5px; } .h-nav .lang{ display:none; } .h-nav .mini{ padding:7px 12px; } }
+  /* Modal de contacto (compartido por todas las páginas) */
+  .xpm[hidden]{ display:none; }
+  .xpm{ position:fixed; inset:0; z-index:1000; display:flex; align-items:center; justify-content:center; padding:24px 16px; }
+  .xpm-backdrop{ position:absolute; inset:0; background:rgba(20,20,18,.58); opacity:0; transition:opacity .25s ease; }
+  .xpm-dialog{ position:relative; width:100%; max-width:560px; max-height:calc(100vh - 48px); overflow-y:auto; background:#FCFCFA; color:#141412; padding:48px 48px 40px; box-shadow:0 28px 70px rgba(0,0,0,.28); opacity:0; transform:translateY(14px); transition:opacity .25s ease, transform .3s cubic-bezier(.2,.7,.2,1); font-family:"Helvetica Neue",Arial,sans-serif; }
+  .xpm.xpm-open .xpm-backdrop{ opacity:1; }
+  .xpm.xpm-open .xpm-dialog{ opacity:1; transform:none; }
+  .xpm-x{ position:absolute; top:14px; right:16px; width:40px; height:40px; border:0; background:none; font-size:28px; line-height:1; color:#8C887C; cursor:pointer; }
+  .xpm-x:hover{ color:#141412; }
+  .xpm-k{ font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:#8C887C; font-weight:700; margin:0 0 10px; }
+  .xpm-title{ font-weight:800; letter-spacing:-.015em; font-size:clamp(24px,3vw,30px); line-height:1.15; margin:0 0 10px; }
+  .xpm-sub{ font-size:15px; line-height:1.6; color:#5C594F; margin:0 0 30px; }
+  .xpm-frow{ display:grid; grid-template-columns:1fr 1fr; gap:0 24px; }
+  .xpm-field{ display:flex; flex-direction:column; margin-bottom:22px; }
+  .xpm-field label{ font-size:11px; text-transform:uppercase; letter-spacing:.05em; color:#8C887C; font-weight:700; margin-bottom:8px; }
+  .xpm-field input, .xpm-field textarea{ font-family:inherit; font-size:16px; color:#141412; background:transparent; border:0; border-bottom:1px solid #C9C6BA; border-radius:0; padding:8px 0; outline:none; }
+  .xpm-field input:focus, .xpm-field textarea:focus{ border-bottom-color:#141412; }
+  .xpm-field textarea{ resize:vertical; min-height:96px; }
+  .xpm-hp{ position:absolute; left:-9999px; width:1px; height:1px; opacity:0; }
+  .xpm-err{ font-size:13.5px; line-height:1.55; color:#8A2B1F; margin:0 0 16px; }
+  .xpm-err a{ color:inherit; }
+  .xpm-submit{ font-family:inherit; font-size:14px; font-weight:700; color:#FAFAF7; background:#141412; padding:15px 32px; border:0; cursor:pointer; }
+  .xpm-submit[disabled]{ opacity:.6; cursor:default; }
+  .xpm-note{ font-size:12px; color:#8C887C; margin:18px 0 0; }
+  .xpm-done p{ font-size:15px; line-height:1.6; color:#5C594F; margin:0 0 26px; }
+  body.xpm-lock{ overflow:hidden; }
+  .xpm-inline{ font-size:14px; line-height:1.6; margin:16px 0 0; color:#5C594F; }
+  .xpm-inline.xpm-bad{ color:#8A2B1F; }
+  @media (max-width:560px){ .xpm-dialog{ padding:44px 22px 28px; } .xpm-frow{ grid-template-columns:1fr; } .xpm-submit{ width:100%; } }
+  @media (prefers-reduced-motion:reduce){ .xpm-backdrop, .xpm-dialog{ transition:none; } }
+
+  /* Menú sobre fotos: al salir del hero aparece una pleca translúcida para que se lea sobre fondos claros */
+  .site-top, .hero-top{ transition:transform .35s ease, background-color .3s ease, border-color .3s ease; }
+  .site-top.nav-solid, .hero-top.nav-solid{ background:rgba(252,252,250,.9); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); border-bottom:1px solid #E4E2DB; }
+  .nav-solid .h-nav, .nav-solid .h-nav a{ color:#141412 !important; }
+  .nav-solid .h-nav a.active{ border-bottom-color:#141412 !important; }
+  .nav-solid .h-nav .lang{ border-color:rgba(20,20,18,.3) !important; }
+  .nav-solid .h-nav .mini{ border-color:rgba(20,20,18,.5) !important; }
+  .nav-solid .h-logo img{ filter:brightness(0) !important; }
+
+  /* Cintillo de donativos: va pegado al menú fijo (se mueve y se esconde con él) */
+  :root{ --xp-ribbon:36px; }
+  .xp-ribbon{ position:absolute; top:0; left:0; right:0; height:var(--xp-ribbon); z-index:3; display:flex; align-items:center; justify-content:center; gap:6px 22px; padding:0 5vw; background:#F4EFE2; border-bottom:1px solid rgba(20,20,18,.1); font-family:"Helvetica Neue",Arial,sans-serif; font-size:12.5px; line-height:1; color:#3A3733; white-space:nowrap; }
+  .xp-ribbon .xp-rb-txt{ display:inline-flex; align-items:center; gap:10px; }
+  .xp-ribbon .xp-rb-txt svg{ flex:none; color:#141412; }
+  .xp-ribbon a{ color:#141412 !important; font-weight:700; text-decoration:underline; text-underline-offset:3px; border:0 !important; padding:0 !important; }
+  .site-top, .hero-top{ padding-top:calc(var(--xp-ribbon) + 24px) !important; }
+  @media (max-width:900px){ .xp-ribbon .xp-rb-txt{ display:none; } .xp-ribbon{ gap:20px; font-size:12px; } }
+  /* Banda de donativos antes del footer */
+  .xp-dona{ background:#F4EFE2; padding:76px 5vw; display:flex; align-items:center; justify-content:space-between; gap:36px 64px; flex-wrap:wrap; font-family:"Helvetica Neue",Arial,sans-serif; }
+  .xp-dona-k{ font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:#8C887C; font-weight:700; margin:0 0 12px; }
+  .xp-dona h2{ font-weight:800; letter-spacing:-.015em; font-size:clamp(24px,3vw,34px); line-height:1.15; margin:0 0 14px; max-width:24ch; text-wrap:balance; color:#141412; }
+  .xp-dona-sub{ font-size:15px; line-height:1.65; color:#5C594F; margin:0; max-width:54ch; }
+  .xp-dona-cta{ display:flex; align-items:center; flex-wrap:wrap; gap:18px 28px; }
+  .xp-dona-btn{ display:inline-block; font-size:18px; font-weight:700; color:#FAFAF7; background:#141412; padding:22px 56px; text-decoration:none; }
+  .xp-dona-link{ font-size:14px; font-weight:700; color:#1A1A18; text-decoration:underline; text-underline-offset:3px; }
+  @media (max-width:760px){ .xp-dona{ padding:56px 5vw; } }
+  /* Scroll reveal — subtle fade+rise site-wide, minimal by design */
+  .reveal{ opacity:0; transform:translateY(22px); transition:opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
+  .reveal.in{ opacity:1; transform:translateY(0); }
+  .reveal-img{ opacity:0; transform:scale(1.035); transition:opacity .9s cubic-bezier(.2,.7,.2,1), transform 1.1s cubic-bezier(.2,.7,.2,1); }
+  .reveal-img.in{ opacity:1; transform:scale(1); }
+  .reveal-stag > *{ opacity:0; transform:translateY(18px); transition:opacity .6s cubic-bezier(.2,.7,.2,1), transform .6s cubic-bezier(.2,.7,.2,1); }
+  .reveal-stag.in > *{ opacity:1; transform:translateY(0); }
+  .reveal-stag.in > *:nth-child(1){ transition-delay:0s; }
+  .reveal-stag.in > *:nth-child(2){ transition-delay:.06s; }
+  .reveal-stag.in > *:nth-child(3){ transition-delay:.12s; }
+  .reveal-stag.in > *:nth-child(4){ transition-delay:.18s; }
+  .reveal-stag.in > *:nth-child(5){ transition-delay:.24s; }
+  .reveal-stag.in > *:nth-child(6){ transition-delay:.3s; }
+  .reveal-stag.in > *:nth-child(7){ transition-delay:.36s; }
+  .reveal-stag.in > *:nth-child(8){ transition-delay:.42s; }
+  .reveal-stag.in > *:nth-child(9){ transition-delay:.48s; }
+  .reveal-stag.in > *:nth-child(10){ transition-delay:.54s; }
+  .reveal-stag.in > *:nth-child(11){ transition-delay:.6s; }
+  .reveal-stag.in > *:nth-child(12){ transition-delay:.66s; }
+  @media (prefers-reduced-motion:reduce){ .reveal, .reveal-img, .reveal-stag > *{ opacity:1 !important; transform:none !important; transition:none !important; } }
+</style>
+
+<style id="xp-mobile">
+/* Ajustes móvil (v1) */
+.obj .k{ max-width:none; }
+@media (max-width:760px){
+  .p-footer{ display:grid; grid-template-columns:1fr 1fr; gap:28px 24px; padding:40px 5vw; }
+  .p-footer .fmark{ grid-column:1/-1; margin:0; height:56px; }
+  .p-footer .col:nth-of-type(1){ grid-row:span 2; }
+  .p-footer .tagline{ grid-column:1/-1; margin:8px 0 0; max-width:none; align-self:start; }
+  .p-footer .col a{ display:inline-block; padding:5px 0; }
+  .split .txt{ padding:56px 5vw; }
+  .split a, .row a, .close a.secondary, .cases a, .esg a{ display:inline-block; padding:10px 0; }
+  .prod-scroll{ scroll-padding-left:5vw; }
+  .stat-row{ display:grid; grid-template-columns:1fr 1fr; gap:22px 0; }
+  .stat-row div{ min-width:0; padding-left:18px; }
+  .stat-row div:nth-child(odd){ border-left:none; padding-left:0; }
+  .malinalco img.bgphoto{ filter:brightness(.55); }
+  .logo-row, .cases-row{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px 16px; justify-items:center; align-items:center; }
+  .logo-row img, .cases-row img{ max-width:100%; height:auto; max-height:34px; object-fit:contain; }
+  .bento .cell.hero{ grid-row:span 1; }
+  .bento .cell.wide{ grid-column:span 1; }
+  .bento .cell:last-child{ grid-column:span 2; }
+  .ehero .stat{ flex-wrap:wrap; gap:20px 24px; }
+  .ehero .stat span{ font-size:11px; }
+  .esg-item{ flex-wrap:wrap; gap:6px 14px; }
+  .esg-item b{ min-width:0; flex:1 1 calc(100% - 30px); }
+  .esg-item > span:last-child{ flex:1 1 100%; padding-left:25px; }
+  .phero-copy h1, .phero-copy p, .phero-copy .k{ text-shadow:0 1px 14px rgba(0,0,0,.45); }
+}
+</style>
+<style id="xp-nav">
+.h-dd{ position:relative; }
+.h-dd-btn{ font:inherit; color:inherit; background:none; border:0; padding:0; cursor:pointer; display:inline-flex; align-items:center; gap:7px; }
+.h-dd-btn svg{ transition:transform .2s ease; }
+.h-dd.open .h-dd-btn svg{ transform:rotate(180deg); }
+.h-dd-btn.active{ font-weight:700; border-bottom:1px solid currentColor; padding-bottom:3px; }
+.h-dd::before{ content:""; position:absolute; left:-20px; right:-20px; top:100%; height:18px; }
+.h-dd-menu{ position:absolute; top:calc(100% + 14px); left:-20px; min-width:250px; background:#FCFCFA; border:1px solid #E4E2DB; box-shadow:0 18px 40px -16px rgba(20,20,18,.28); padding:8px 0; opacity:0; visibility:hidden; transform:translateY(-4px); transition:opacity .18s ease, transform .18s ease, visibility .18s; z-index:60; }
+.h-dd:hover .h-dd-menu, .h-dd:focus-within .h-dd-menu, .h-dd.open .h-dd-menu{ opacity:1; visibility:visible; transform:none; }
+.h-nav .h-dd-menu a{ display:block; padding:12px 22px; color:#141412 !important; font-size:14px; white-space:nowrap; border:0; }
+.h-nav .h-dd-menu a:hover, .h-nav .h-dd-menu a:focus{ background:#F4EFE2; }
+.h-nav .h-dd-menu a.cur{ font-weight:700; }
+.h-burger, .h-drawer{ display:none; }
+@media (max-width:760px){
+  .site-top, .hero-top{ flex-wrap:nowrap; }
+  .h-nav{ flex-wrap:nowrap; gap:10px; }
+  .h-nav .h-d{ display:none; }
+  .h-burger{ display:inline-flex; flex-direction:column; justify-content:center; gap:5px; width:40px; height:40px; padding:0 8px; background:none; border:0; color:inherit; cursor:pointer; }
+  .h-burger span{ display:block; height:2px; background:currentColor; transition:transform .2s ease, opacity .2s ease; }
+  .h-burger[aria-expanded="true"] span:nth-child(1){ transform:translateY(7px) rotate(45deg); }
+  .h-burger[aria-expanded="true"] span:nth-child(2){ opacity:0; }
+  .h-burger[aria-expanded="true"] span:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
+  .h-drawer{ position:absolute; left:0; right:0; top:100%; background:#FCFCFA; border-bottom:1px solid #E4E2DB; box-shadow:0 22px 40px -22px rgba(20,20,18,.35); padding:10px 5vw 20px; z-index:60; }
+  .h-drawer.open{ display:block; }
+  .h-nav .h-drawer a{ display:block; color:#141412 !important; font-size:16px; font-weight:600; padding:14px 0; border-bottom:1px solid #EEECE5; border-top:0; }
+  .h-nav .h-drawer a.sub{ padding-left:16px; font-weight:400; font-size:15px; }
+  .h-nav .h-drawer a.cur{ font-weight:800; }
+  .h-drawer .dk{ margin:14px 0 2px; font-size:11.5px; letter-spacing:.05em; text-transform:uppercase; color:#8C887C; font-weight:700; }
+}
+</style>
+<style id="xp-foot">
+@media (min-width:761px){ .p-footer{ gap:36px; } .p-footer .fmark{ margin-right:0; } .p-footer .tagline{ flex:1 1 190px; margin-left:auto; } }
+.p-footer .tagline .tg-logo{ display:block; margin:0 0 14px; }
+.p-footer .tagline .tg-logo img{ display:block; height:54px; width:auto; }
+</style>
+<style id="xp-logos">
+.allies{ margin-top:120px; padding-top:80px; border-top:1px solid #E4E2DB; }
+.allies h2{ font-family:"Helvetica Neue",Arial,sans-serif; font-weight:800; letter-spacing:-.01em; font-size:clamp(24px,2.6vw,30px); margin:0 0 56px; max-width:30ch; text-wrap:balance; }
+.allies-grid{ display:grid; grid-template-columns:repeat(6,1fr); gap:72px 48px; align-items:center; justify-items:center; }
+.allies-grid img{ width:100%; max-width:150px; height:56px; object-fit:contain; filter:grayscale(1); opacity:.8; transition:transform .25s ease, filter .25s ease, opacity .25s ease; transform-origin:center; transform:scale(.85); }
+.allies-grid img.wide{ max-width:190px; }
+.allies-grid img:hover{ transform:scale(.8925); filter:none; opacity:1; }
+@media (max-width:1000px){ .allies-grid{ grid-template-columns:repeat(4,1fr); } }
+@media (max-width:760px){ .allies{ margin-top:80px; padding-top:56px; } .allies-grid{ grid-template-columns:repeat(3,1fr); gap:48px 24px; } .allies-grid img{ height:44px; } }
+</style>
+<script id="xp-i18n-head">try{var q=/[?&]lang=(en|es)\b/.exec(location.search);if(q)localStorage.setItem('xp-lang',q[1]);if(localStorage.getItem('xp-lang')==='en'){document.documentElement.className+=' xp-en-wait';setTimeout(function(){document.documentElement.classList.remove('xp-en-wait')},2500)}}catch(e){}</script>
+<style>.xp-en-wait body{visibility:hidden}</style>
+</head>
+<body>
+
+  <div class="nhero">
+    <img class="bgphoto reveal-img" src="img/home-423db6560e.webp" alt="">
+    <div class="site-top">
+    <div class="xp-ribbon">
+      <span class="xp-rb-txt"><svg viewBox="0 0 10 9" width="9" height="8" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg>Tu donativo contribuye directamente a la formación de jóvenes y a la recuperación del medio ambiente.</span>
+      <a href="donativos">Dona aquí</a>
+    </div>
+      <a class="h-logo" href="./"><img src="img/xoloplastics-ab4a99b741.webp" alt="Xoloplastics"></a>
+      <div class="h-nav"><div class="h-dd h-d"><button class="h-dd-btn" type="button" aria-haspopup="true" aria-expanded="false">Qué hacemos<svg width="9" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="h-dd-menu"><a href="murales">Murales</a><a href="placas">Placas</a><a href="reconocimientos">Reconocimientos</a><a href="proyectos">Proyectos a la medida</a></div></div><a class="h-d" href="voluntariados">Voluntariados</a><a class="h-d" href="impacto">Impacto</a>
+        <a class="h-d active" href="nosotros">Nosotros</a>
+        <span class="lang">ES / EN</span>
+        <a class="mini" href="contacto">Escríbenos</a><button class="h-burger" type="button" aria-label="Menú" aria-expanded="false" aria-controls="h-drawer"><span></span><span></span><span></span></button><div class="h-drawer" id="h-drawer"><p class="dk">Qué hacemos</p><a class="sub" href="murales">Murales</a><a class="sub" href="placas">Placas</a><a class="sub" href="reconocimientos">Reconocimientos</a><a class="sub" href="proyectos">Proyectos a la medida</a><a href="voluntariados">Voluntariados</a><a href="impacto">Impacto</a><a class="cur" href="nosotros">Nosotros</a></div></div>
+    </div>
+    <div class="nhero-copy">
+      <p class="k">Nosotros</p>
+      <blockquote>"Ocho años, decenas de manos han pasado por este taller — algunas ya no están, pero cada una dejó algo suyo en lo que hoy es Xoloplastics."</blockquote>
+    </div>
+  </div>
+
+  <div class="dna">
+    <div class="dna-head reveal">
+      <div>
+        <p class="k">Origen y ADN</p>
+        <h2>De dónde venimos y para qué existimos.</h2>
+      </div>
+      <a class="dna-logo" href="http://www.imaginalco.org" target="_blank" rel="noopener" aria-label="Imaginalco, laboratorio de imaginación y acción social"><img src="img/imaginalco-e576456bdb.webp" alt="Imaginalco"></a>
+    </div>
+    <div class="dna-origin reveal-stag">
+      <p>Xoloplastics nace de Imaginalco, Laboratorio de Imaginación y Acción Social A.C., en Malinalco, Estado de México, para dar sostenibilidad financiera a su trabajo con niñas, niños y jóvenes de la región.</p>
+      <p>Con el tiempo, lo que empezó como una fuente de ingresos se convirtió en algo más: un modelo que combina arte, economía circular y desarrollo comunitario — y hoy es la categoría propia de "Arte y Diseño Responsable".</p>
+    </div>
+    <div class="dna-mv reveal-stag">
+      <div>
+        <p class="lbl">Misión</p>
+        <p>Reciclamos plástico y lo transformamos en arte y diseño a través de un proceso de formación para el empleo de jóvenes para lograr un impacto social y ambiental en México.</p>
+      </div>
+      <div>
+        <p class="lbl">Visión</p>
+        <p>Ser un emprendimiento socio ambiental, económicamente sostenible, que genera oportunidades de desarrollo profesional y económico para jóvenes, con excedentes para invertir en otros proyectos de Imaginalco y con potencial de replicarse en otras comunidades.</p>
+      </div>
+    </div>
+    <div class="dna-vals reveal-stag">
+      <div class="dna-val">
+        <h3><svg viewBox="0 0 10 9" width="9" height="8" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg>Innovación</h3>
+        <p>Impulsar modelos de negocio basados en economía circular y ofrecer nuevos servicios, con flexibilidad ante el cambio. Somos un emprendimiento socio-ambiental: nuestras utilidades surgen solo al generar valor para la sociedad y el entorno, frente al desempleo, la exclusión y el desperdicio de recursos.</p>
+      </div>
+      <div class="dna-val">
+        <h3><svg viewBox="0 0 10 9" width="9" height="8" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg>Responsabilidad Ambiental</h3>
+        <p>Generar una reflexión en torno a las afectaciones del plástico en el ecosistema local, así como de la posibilidad de reciclarlo y transformarlo en un producto de valor. Impulsar la economía circular y concientizar acerca de la importancia del cuidado de nuestros recursos.</p>
+      </div>
+      <div class="dna-val">
+        <h3><svg viewBox="0 0 10 9" width="9" height="8" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg>Inclusión social</h3>
+        <p>Respetar y valorar las distintas perspectivas y necesidades de las personas, para reflejar la diversidad de la comunidad en la que operamos. Impulsamos la inclusión de quienes están en riesgo de exclusión, entendiéndola como una condición temporal que aspiramos revertir formando agentes de cambio.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="team-sec">
+    <p class="k">Equipo</p>
+    <h2>Las personas detrás de cada pieza.</h2>
+
+    <figure class="team-photo reveal-img">
+      <img src="img/equipo-de-xoloplastics-en-el-taller-de-m-ca37a61600.webp" alt="Equipo de Xoloplastics en el taller de Malinalco" loading="lazy" decoding="async">
+      <figcaption>El equipo de Xoloplastics, en el taller de Malinalco.</figcaption>
+    </figure>
+
+    <p class="team-sub-k" style="margin-top:56px;">Colaboradoras</p>
+    <div class="collab-grid reveal-stag">
+      <div class="collab-card"><div class="ph"><img src="img/julia-marin-direccion-dacbd7129d.webp" alt="Julia Marín, Dirección" loading="lazy" decoding="async"></div><b>Julia Marín</b><span>Dirección</span></div>
+      <div class="collab-card"><div class="ph"><img src="img/lourdes-escobar-mantenimiento-y-compras-00db43d350.webp" alt="Lourdes Escobar, Mantenimiento y Compras" loading="lazy" decoding="async"></div><b>Lourdes Escobar</b><span>Mantenimiento y Compras</span></div>
+      <div class="collab-card"><div class="ph"><img src="img/liliana-noriega-lider-de-vinculacion-y-a-a2d9e150e9.webp" alt="Liliana Noriega, Líder de Vinculación y Alianzas" loading="lazy" decoding="async"></div><b>Liliana Noriega</b><span>Líder de Vinculación y Alianzas</span></div>
+      <div class="collab-card"><div class="ph"><img src="img/guadalupe-catzin-lider-de-transformacion-7d56127153.webp" alt="Guadalupe Catzin, Líder de Transformación" loading="lazy" decoding="async"></div><b>Guadalupe Catzin</b><span>Líder de Transformación</span></div>
+      <div class="collab-card"><div class="ph"><img src="img/quetzalli-castaneda-lider-de-materia-pri-1a94401adb.webp" alt="Quetzalli Castañeda, Líder de Materia Prima" loading="lazy" decoding="async"></div><b>Quetzalli Castañeda</b><span>Líder de Materia Prima</span></div>
+      <div class="collab-card"><div class="ph"><img src="img/tania-gomez-coordinadora-de-taller-6f01866abc.webp" alt="Tania Gómez, Coordinadora de Taller" loading="lazy" decoding="async"></div><b>Tania Gómez</b><span>Coordinadora de Taller</span></div>
+      <div class="collab-card"><div class="ph"><img src="img/carla-coordinadora-de-promotoras-ambient-38abe8fba1.webp" alt="Carla, Coordinadora de Promotoras Ambientales" loading="lazy" decoding="async"></div><b>Carla</b><span>Coordinadora de Promotoras Ambientales</span></div>
+      <div class="collab-card"><div class="ph"><img src="img/america-tetatzin-promotora-ambiental-73529125f1.webp" alt="América Tetatzin, Promotora Ambiental" loading="lazy" decoding="async"></div><b>América Tetatzin</b><span>Promotora Ambiental</span></div>
+      <div class="collab-card"><div class="ph"><img src="img/esmeralda-soco-promotora-ambiental-ae3622d8e6.webp" alt="Esmeralda Soco, Promotora Ambiental" loading="lazy" decoding="async"></div><b>Esmeralda Soco</b><span>Promotora Ambiental</span></div>
+      <div class="collab-card"><div class="ph"><img src="img/fernanda-promotora-ambiental-264b8a9717.webp" alt="Fernanda, Promotora Ambiental" loading="lazy" decoding="async"></div><b>Fernanda</b><span>Promotora Ambiental</span></div>
+      <div class="collab-card"><div class="ph"><img src="img/gabriela-castaneda-promotora-ambiental-e192f84a2a.webp" alt="Gabriela Castañeda, Promotora Ambiental" loading="lazy" decoding="async"></div><b>Gabriela Castañeda</b><span>Promotora Ambiental</span></div>
+      <div class="collab-card"><div class="ph"><img src="img/hanna-promotora-ambiental-fb1effc7be.webp" alt="Hanna, Promotora Ambiental" loading="lazy" decoding="async"></div><b>Hanna</b><span>Promotora Ambiental</span></div>
+      <div class="collab-card"><div class="ph"><img src="img/julissa-promotora-ambiental-c6ee41f743.webp" alt="Julissa, Promotora Ambiental" loading="lazy" decoding="async"></div><b>Julissa</b><span>Promotora Ambiental</span></div>
+      <div class="collab-card"><div class="ph"><img src="img/karen-promotora-ambiental-4c45638dc9.webp" alt="Karen, Promotora Ambiental" loading="lazy" decoding="async"></div><b>Karen</b><span>Promotora Ambiental</span></div>
+      <div class="collab-card"><div class="ph"><img src="img/karina-pliego-promotora-ambiental-a938617f7d.webp" alt="Karina Pliego, Promotora Ambiental" loading="lazy" decoding="async"></div><b>Karina Pliego</b><span>Promotora Ambiental</span></div>
+      <div class="collab-card"><div class="ph"><img src="img/katen-tetatzin-promotora-ambiental-1817b978e2.webp" alt="Katen Tetatzin, Promotora Ambiental" loading="lazy" decoding="async"></div><b>Katen Tetatzin</b><span>Promotora Ambiental</span></div>
+      <div class="collab-card"><div class="ph"><img src="img/mane-promotora-ambiental-4a8c8e2454.webp" alt="Mane, Promotora Ambiental" loading="lazy" decoding="async"></div><b>Mane</b><span>Promotora Ambiental</span></div>
+      <div class="collab-card"><div class="ph"><img src="img/marcela-garcia-promotora-ambiental-e8708520bf.webp" alt="Marcela García, Promotora Ambiental" loading="lazy" decoding="async"></div><b>Marcela García</b><span>Promotora Ambiental</span></div>
+      <div class="collab-card"><div class="ph"><img src="img/marlen-promotora-ambiental-ac364ed0d4.webp" alt="Marlen, Promotora Ambiental" loading="lazy" decoding="async"></div><b>Marlen</b><span>Promotora Ambiental</span></div>
+    </div>
+
+    <div class="allies reveal">
+      <h2>Clientes, aliados y proyectos que han hecho esto posible:</h2>
+      <div class="allies-grid"><img src="img/ambiente-plastico-9fa3e3b70c.webp" alt="Ambiente Plástico" loading="lazy" decoding="async"><img src="img/anipac-763880e98e.webp" alt="Anipac" loading="lazy" decoding="async"><img src="img/axa-dcd70fe378.webp" alt="AXA" loading="lazy" decoding="async"><img src="img/boteo-59a3456d25.webp" alt="Boteo" loading="lazy" decoding="async"><img src="img/ccm-db6f40ea79.webp" alt="CCM" loading="lazy" decoding="async"><img src="img/cisco-0b928e8003.webp" alt="Cisco" loading="lazy" decoding="async"><img src="img/citrulsa-9a00a2a88f.webp" alt="Citrulsa" loading="lazy" decoding="async"><img src="img/fundacion-coppel-493a50bedf.webp" alt="Fundación Coppel" loading="lazy" decoding="async"><img class="wide" src="img/corelab-03ae5c05fe.webp" alt="CoreLab" loading="lazy" decoding="async"><img src="img/design-week-mexico-1787723a31.webp" alt="Design Week México" loading="lazy" decoding="async"><img src="img/dow-824cf6e19e.webp" alt="Dow" loading="lazy" decoding="async"><img src="img/haitian-77c17e6b35.webp" alt="Haitian" loading="lazy" decoding="async"><img src="img/icaro-b3c6fb74e7.webp" alt="Ícaro" loading="lazy" decoding="async"><img src="img/icf-5797edf11e.webp" alt="ICF" loading="lazy" decoding="async"><img src="img/imagen-22dff407be.webp" alt="Imagen" loading="lazy" decoding="async"><img src="img/imcd-6502dfb989.webp" alt="IMCD" loading="lazy" decoding="async"><img src="img/inplarsa-203d439167.webp" alt="Inplarsa" loading="lazy" decoding="async"><img src="img/inter-american-foundation-0a568178bc.webp" alt="Inter-American Foundation" loading="lazy" decoding="async"><img src="img/fundacion-javier-marin-b6832b9faa.webp" alt="Fundación Javier Marín" loading="lazy" decoding="async"><img src="img/fundacion-kaluz-f22d870e2c.webp" alt="Fundación Kaluz" loading="lazy" decoding="async"><img src="img/kilometro-1-0c86c89aed.webp" alt="Kilómetro 1" loading="lazy" decoding="async"><img src="img/lagarto-colectivo-e5b4c2bb22.webp" alt="Lagarto Colectivo" loading="lazy" decoding="async"><img src="img/lemonaid-charitea-f7e153b02e.webp" alt="Lemonaid ChariTea" loading="lazy" decoding="async"><img src="img/fundacion-maelva-7e28d76204.webp" alt="Fundación Maelva" loading="lazy" decoding="async"><img src="img/make-sense-bf1e7a596f.webp" alt="make.sense" loading="lazy" decoding="async"><img src="img/petstar-1e8cdb03fc.webp" alt="PetStar" loading="lazy" decoding="async"><img src="img/plastics-recycling-latam-83c562a563.webp" alt="Plastics Recycling Latam" loading="lazy" decoding="async"><img src="img/plastimagen-7b036e705b.webp" alt="Plastimagen" loading="lazy" decoding="async"><img src="img/poliflex-2c5adeaeaf.webp" alt="Poliflex" loading="lazy" decoding="async"><img src="img/proyecto-cantera-00aa7262f3.webp" alt="Proyecto Cantera" loading="lazy" decoding="async"><img src="img/si-vale-4cf7c6b64e.webp" alt="Sí Vale" loading="lazy" decoding="async"><img src="img/suema-6448771cc5.webp" alt="Suema" loading="lazy" decoding="async"><img src="img/tuux-5c9c8c543e.webp" alt="Tuux" loading="lazy" decoding="async"><img src="img/united-way-mexico-d881744147.webp" alt="United Way México" loading="lazy" decoding="async"><img src="img/walmart-8db285b608.webp" alt="Walmart" loading="lazy" decoding="async"><img src="img/xentro-c9c778b04a.webp" alt="Xentro" loading="lazy" decoding="async"></div>
+    </div>
+
+    <div class="board-sec">
+      <p class="team-sub-k">Consejo, asesores y comité</p>
+      <p class="team-note">Con el respaldo de un consejo voluntario de más de 10 personas y un grupo de asesores externos — entre ellos, arquitectos, directivos de fundaciones y especialistas en sostenibilidad — que comparten su tiempo para apoyar la transparencia y profesionalización de Imaginalco.</p>
+      <div class="board-grid reveal-stag">
+        <div class="board-col"><b>Consejo Directivo Imaginalco</b><ul><li><svg viewBox="0 0 10 9" width="8" height="7" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg><span>Daniel Kuri Breña<span class="rl">Presidente</span></span></li><li><svg viewBox="0 0 10 9" width="8" height="7" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg><span>Francisco Ibañez Cortina<span class="rl">Tesorero</span></span></li><li><svg viewBox="0 0 10 9" width="8" height="7" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg>Alfonso Fierro Garza</li><li><svg viewBox="0 0 10 9" width="8" height="7" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg>Columba Suinaga Romero de Terreros</li><li><svg viewBox="0 0 10 9" width="8" height="7" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg>Jorge Crosswell</li><li><svg viewBox="0 0 10 9" width="8" height="7" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg>María Reyes Retana</li><li><svg viewBox="0 0 10 9" width="8" height="7" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg>Milagros Fernández Fernández</li></ul></div>
+        <div class="board-col"><b>Asesores</b><ul><li><svg viewBox="0 0 10 9" width="8" height="7" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg>Ana Romero de Terreros Gómez Morin</li><li><svg viewBox="0 0 10 9" width="8" height="7" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg>Hernán Sabau García</li><li><svg viewBox="0 0 10 9" width="8" height="7" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg>Ivo Palafox Padilla</li></ul></div>
+        <div class="board-col"><b>Comité Xoloplastics</b><ul><li><svg viewBox="0 0 10 9" width="8" height="7" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg>Daniel Kuri Breña</li><li><svg viewBox="0 0 10 9" width="8" height="7" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg>Francisco Ibañez Cortina</li><li><svg viewBox="0 0 10 9" width="8" height="7" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg>Marcela Orraca</li><li><svg viewBox="0 0 10 9" width="8" height="7" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg>Miguel Aguirre</li><li><svg viewBox="0 0 10 9" width="8" height="7" aria-hidden="true"><path d="M5 0L10 9H0Z" fill="currentColor"/></svg>Omar Jorge Kuri</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="obj">
+    <p class="k">Objetivo 2026</p>
+    <p>Poner a las mujeres de Malinalco en el centro del proyecto, a través de trabajo digno y comercio justo.</p>
+  </div>
+
+  <div class="close" id="contacto">
+    <div class="close-cta">
+      <a class="primary" href="contacto" data-contact="Nosotros · Voluntariado">Súmate como voluntario →</a>
+      <a class="secondary" href="./">O conoce el proyecto completo</a>
+    </div>
+  </div>
+
+  <div class="xp-dona reveal">
+    <div>
+      <p class="xp-dona-k">Donativos</p>
+      <h2>Ayúdanos a recuperar más plástico y a formar a más jóvenes.</h2>
+      <p class="xp-dona-sub">Puedes donar como persona o como institución. Cada aportación es trazable: kilos recuperados, horas de formación y piezas concretas.</p>
+    </div>
+    <div class="xp-dona-cta">
+      <a class="xp-dona-btn" href="donativos">Dona aquí</a>
+    </div>
+  </div>
+
+  <div class="p-footer">
+    <img class="fmark" src="img/xoloplastics-fd2dbab3d4.webp" alt="Xoloplastics">
+    <div class="col"><b>Sitio</b><div><a href="empresas">Empresas</a></div><div><a href="murales">Arte y Diseño</a></div><div><a href="voluntariados">Voluntariados</a></div><div><a href="impacto">Impacto</a></div><div><a href="nosotros">Nosotros</a></div><div><a href="donativos">Donativos</a></div><div><a href="contacto">Contacto</a></div></div>
+    <div class="col"><b>Comunidad</b><div><a href="https://www.facebook.com/xoloplastics" target="_blank" rel="noopener"><svg class="soc-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M13.8 8.2h-1.3c-.9 0-1.6.7-1.6 1.6v2h2.8l-.4 2.6h-2.4v6.4"/></svg>Facebook</a></div><div><a href="https://www.instagram.com/xoloplastics" target="_blank" rel="noopener"><svg class="soc-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor" stroke="none"/></svg>Instagram</a></div><div><a href="https://www.linkedin.com/company/xoloplastics/" target="_blank" rel="noopener"><svg class="soc-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.5v.1M12 17v-6M12 13.5c0-1.5 1-2.5 2.3-2.5S16.5 12 16.5 13.5V17"/></svg>LinkedIn</a></div><div>Imaginalco.org</div></div>
+    <div class="col"><b>Taller</b><div>Malinalco, Edo. Méx.</div><div>ES / EN</div><div><a href="aviso-de-privacidad">Aviso de privacidad</a></div></div>
+    <div class="tagline"><a class="tg-logo" href="http://www.imaginalco.org" target="_blank" rel="noopener" aria-label="Imaginalco"><img src="img/imaginalco-65127cabba.webp" alt="Imaginalco" loading="lazy" decoding="async"></a>Xoloplastics es una iniciativa de <a href="http://www.imaginalco.org" target="_blank" rel="noopener">imaginalco.org</a></div>
+  </div>
+
+  <div class="credit-bar">
+    <span>Sitio y proyecto en apoyo de</span>
+    <a href="https://corelab.mx" target="_blank" rel="noopener"><img src="img/corelab-dcb822654a.webp" alt="CoreLab" loading="lazy" decoding="async"></a>
+  </div>
+
+<script>
+(function(){
+  var nav = document.querySelector('.site-top, .hero-top');
+  if(!nav) return;
+  var lastY = window.scrollY;
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(!ticking){
+      window.requestAnimationFrame(function(){
+        var y = window.scrollY;
+        if(y > lastY && y > 80){ nav.classList.add('nav-hidden'); }
+        else { nav.classList.remove('nav-hidden'); }
+        lastY = y;
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }, {passive:true});
+})();
+</script>
+<script>
+(function(){
+  var els = document.querySelectorAll('.reveal, .reveal-img, .reveal-stag');
+  if(!els.length) return;
+  if(!('IntersectionObserver' in window)){ els.forEach(function(e){ e.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){ entry.target.classList.add('in'); io.unobserve(entry.target); }
+    });
+  }, {threshold:.15, rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){ io.observe(e); });
+})();
+</script>
+
+  <div class="xpm" id="xpm" hidden>
+    <div class="xpm-backdrop" data-xpm-close></div>
+    <div class="xpm-dialog" role="dialog" aria-modal="true" aria-labelledby="xpm-title">
+      <button class="xpm-x" type="button" data-xpm-close aria-label="Cerrar">&times;</button>
+      <div id="xpm-form-view">
+        <p class="xpm-k">Escríbenos</p>
+        <h2 class="xpm-title" id="xpm-title">Cuéntanos tu proyecto</h2>
+        <p class="xpm-sub" id="xpm-sub">Déjanos tus datos y te respondemos pronto.</p>
+        <form id="xpm-form" novalidate>
+          <div class="xpm-field"><label for="xpm-nombre">Nombre</label><input id="xpm-nombre" name="nombre" type="text" required autocomplete="name"></div>
+          <div class="xpm-frow">
+            <div class="xpm-field"><label for="xpm-email">Email</label><input id="xpm-email" name="email" type="email" required autocomplete="email"></div>
+            <div class="xpm-field"><label for="xpm-tel">Teléfono (opcional)</label><input id="xpm-tel" name="telefono" type="tel" autocomplete="tel"></div>
+          </div>
+          <div class="xpm-field"><label for="xpm-msg">Mensaje</label><textarea id="xpm-msg" name="mensaje" rows="4" required></textarea></div>
+          <input class="xpm-hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="xpm-err" id="xpm-err" role="alert" hidden></p>
+          <button class="xpm-submit" id="xpm-send" type="submit">Enviar →</button>
+          <p class="xpm-note">Usaremos tus datos solo para responderte. <a href="aviso-de-privacidad" target="_blank" rel="noopener">Aviso de privacidad</a></p>
+        </form>
+      </div>
+      <div class="xpm-done" id="xpm-done" hidden>
+        <p class="xpm-k">Mensaje enviado</p>
+        <h2 class="xpm-title" id="xpm-done-title">Gracias.</h2>
+        <p id="xpm-done-text">Recibimos tu mensaje y te respondemos pronto.</p>
+        <button class="xpm-submit" type="button" data-xpm-close>Cerrar</button>
+      </div>
+    </div>
+  </div>
+<script src="xp-form-config.js?v=b6131c75"></script>
+<script>
+(function(){
+  var DEFAULT_TO=['xoloplastics@imaginalco.org'];
+  function cfg(){ var c=window.XP_FORM||{}; return {enabled:!!c.enabled, to:(c.to&&c.to.length)?c.to:DEFAULT_TO}; }
+  var root=document.getElementById('xpm');
+  if(!root) return;
+  var formView=document.getElementById('xpm-form-view'), doneView=document.getElementById('xpm-done');
+  var form=document.getElementById('xpm-form'), err=document.getElementById('xpm-err'), btn=document.getElementById('xpm-send');
+  var title=document.getElementById('xpm-title'), doneTitle=document.getElementById('xpm-done-title'), doneText=document.getElementById('xpm-done-text');
+  var tag='', lastFocus=null, esDonativo=false;
+
+  function failMsg(){
+    var to=cfg().to;
+    return 'No pudimos enviar tu mensaje. Inténtalo de nuevo o escríbenos a '+to.map(function(a){ return '<a href="mailto:'+a+'">'+a+'</a>'; }).join(' o ')+'.';
+  }
+  function subjectFor(section){ return '['+section+'] Nuevo mensaje desde el sitio de Xoloplastics'; }
+
+  function openMail(section, x){
+    var c=cfg();
+    var body='Nombre: '+x.name+'\nEmail: '+x.email+'\nTeléfono: '+(x.phone||'—')+(x.interes?'\nInterés: '+x.interes:'')+'\n\nMensaje:\n'+x.message+'\n\n— Enviado desde '+location.href;
+    var a=document.createElement('a');
+    a.href='mailto:'+c.to.join(',')+'?subject='+encodeURIComponent(subjectFor(section))+'&body='+encodeURIComponent(body);
+    document.body.appendChild(a); a.click(); a.remove();
+    return Promise.resolve('mailto');
+  }
+
+  function send(section, x){
+    var c=cfg();
+    if(!c.enabled) return openMail(section, x);
+    var data={
+      'name': x.name, 'email': x.email, 'Teléfono': x.phone || '—', 'Mensaje': x.message,
+      'Sección': section, 'Página': location.href,
+      '_subject': subjectFor(section), '_template': 'table', '_captcha': 'false', '_honey': x.honey || ''
+    };
+    if(x.interes) data['Interés']=x.interes;
+    if(c.to.length>1) data['_cc']=c.to.slice(1).join(',');
+    return fetch('https://formsubmit.co/ajax/'+c.to[0],{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){ return r.json().catch(function(){ return {}; }); })
+      .then(function(j){ if(j && (j.success===true || j.success==='true')) return 'sent'; throw new Error('send'); });
+  }
+
+  function focusables(){ return root.querySelectorAll('button:not([disabled]), input:not(.xpm-hp), textarea, a[href]'); }
+  function open(trigger){
+    tag=trigger.getAttribute('data-contact')||'Sitio';
+    var t=trigger.getAttribute('data-contact-title') || (trigger.textContent||'').replace(/\s*→\s*$/,'').trim() || 'Escríbenos';
+    title.textContent=t;
+    esDonativo=/^Donativos · (Persona|Empresa)/.test(tag);
+    var sub=document.getElementById('xpm-sub'), msg=document.getElementById('xpm-msg'), lbl=root.querySelector('label[for="xpm-msg"]');
+    sub.textContent=esDonativo?'Déjanos tus datos y te contactaremos para completar tu donativo. En este paso no se hace ningún cobro.':'Déjanos tus datos y te respondemos pronto.';
+    msg.required=!esDonativo;
+    lbl.textContent=esDonativo?'Mensaje (opcional)':'Mensaje';
+    err.hidden=true; formView.hidden=false; doneView.hidden=true;
+    btn.disabled=false; btn.textContent='Enviar →';
+    lastFocus=document.activeElement;
+    root.hidden=false; document.body.classList.add('xpm-lock');
+    requestAnimationFrame(function(){ root.classList.add('xpm-open'); });
+    setTimeout(function(){ var n=document.getElementById('xpm-nombre'); if(n) n.focus(); }, 60);
+  }
+  function close(){
+    root.classList.remove('xpm-open');
+    document.body.classList.remove('xpm-lock');
+    setTimeout(function(){ root.hidden=true; }, 230);
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  document.addEventListener('click', function(e){
+    var t=e.target.closest && e.target.closest('[data-contact]');
+    if(t){ e.preventDefault(); open(t); return; }
+    if(e.target.closest && e.target.closest('[data-xpm-close]') && !root.hidden){ close(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(root.hidden) return;
+    if(e.key==='Escape'){ close(); return; }
+    if(e.key==='Tab'){
+      var f=focusables(); if(!f.length) return;
+      var first=f[0], last=f[f.length-1];
+      if(e.shiftKey && document.activeElement===first){ e.preventDefault(); last.focus(); }
+      else if(!e.shiftKey && document.activeElement===last){ e.preventDefault(); first.focus(); }
+    }
+  });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){ form.reportValidity(); return; }
+    var v=function(n){ return (form.elements[n]||{}).value||''; };
+    var first=v('nombre').trim().split(' ')[0];
+    btn.disabled=true; btn.textContent='Enviando…'; err.hidden=true;
+    send(tag, {name:v('nombre').trim(), email:v('email').trim(), phone:v('telefono').trim(), message:v('mensaje').trim(), honey:v('_honey')})
+      .then(function(mode){
+        if(mode==='mailto'){ doneTitle.textContent='Casi listo.'; doneText.textContent='Abrimos tu correo con el mensaje ya redactado. Solo falta que lo envíes.'; }
+        else { doneTitle.textContent='Gracias'+(first?', '+first:'')+'.'; doneText.textContent=esDonativo?'Recibimos tu información. Te contactaremos para completar tu donativo.':'Recibimos tu mensaje y te respondemos pronto.'; }
+        form.reset(); formView.hidden=true; doneView.hidden=false;
+        var c=doneView.querySelector('button'); if(c) c.focus();
+      })
+      .catch(function(){ err.innerHTML=failMsg(); err.hidden=false; btn.disabled=false; btn.textContent='Enviar →'; });
+  });
+
+  document.querySelectorAll('form[data-xp-form]').forEach(function(pf){
+    var status=document.createElement('p'); status.className='xpm-inline'; status.hidden=true; pf.appendChild(status);
+    pf.addEventListener('submit', function(e){
+      e.preventDefault();
+      if(!pf.checkValidity()){ pf.reportValidity(); return; }
+      var g=function(n){ return (pf.elements[n]||{}).value||''; };
+      var sb=pf.querySelector('[type=submit]'); sb.disabled=true; status.hidden=true;
+      var full=(g('Nombre')+' '+g('Apellido')).trim();
+      var interes=g('Interes');
+      var first=(g('Nombre')||'').trim().split(' ')[0];
+      send(pf.getAttribute('data-xp-form')+(interes?' · '+interes:''), {name:full, email:g('Email'), phone:g('Telefono'), message:g('Mensaje'), honey:g('_honey'), interes:interes})
+        .then(function(mode){
+          pf.reset(); status.className='xpm-inline';
+          status.textContent = mode==='mailto' ? 'Abrimos tu correo con el mensaje ya redactado. Solo falta que lo envíes.' : 'Gracias'+(first?', '+first:'')+'. Recibimos tu mensaje y te respondemos pronto.';
+          status.hidden=false; sb.disabled=false;
+        })
+        .catch(function(){ status.className='xpm-inline xpm-bad'; status.innerHTML=failMsg(); status.hidden=false; sb.disabled=false; });
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var nav=document.querySelector('.site-top, .hero-top');
+  var hero=document.querySelector('.hero, .mhero, .phero, .nhero, .ihero');
+  if(!nav || !hero) return;
+  function upd(){ nav.classList.toggle('nav-solid', window.scrollY > hero.offsetHeight - nav.offsetHeight); }
+  window.addEventListener('scroll', upd, {passive:true});
+  window.addEventListener('resize', upd);
+  upd();
+})();
+</script>
+<script id="xp-nav-js">
+(function(){
+  var dd=document.querySelector('.h-dd'), btn=document.querySelector('.h-dd-btn');
+  var bur=document.querySelector('.h-burger'), dr=document.querySelector('.h-drawer');
+  if(dd&&btn){
+    btn.addEventListener('click',function(e){ e.stopPropagation(); var o=dd.classList.toggle('open'); btn.setAttribute('aria-expanded',o?'true':'false'); });
+    document.addEventListener('click',function(e){ if(!dd.contains(e.target)){ dd.classList.remove('open'); btn.setAttribute('aria-expanded','false'); } });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ dd.classList.remove('open'); btn.setAttribute('aria-expanded','false'); if(dr){ dr.classList.remove('open'); if(bur) bur.setAttribute('aria-expanded','false'); } } });
+  }
+  if(bur&&dr){
+    bur.addEventListener('click',function(e){ e.stopPropagation(); var o=dr.classList.toggle('open'); bur.setAttribute('aria-expanded',o?'true':'false'); });
+    document.addEventListener('click',function(e){ if(!dr.contains(e.target)&&!bur.contains(e.target)){ dr.classList.remove('open'); bur.setAttribute('aria-expanded','false'); } });
+  }
+})();
+</script>
+<script src="xp-i18n.js?v=19767f3c"></script>
+</body>
+</html>

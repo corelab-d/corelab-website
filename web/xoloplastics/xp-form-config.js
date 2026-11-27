@@ -4,6 +4,6 @@
 //                  La primera vez, FormSubmit manda un correo de activación al PRIMER correo de la lista:
 //                  alguien con acceso a esa bandeja debe confirmarlo (si prefieres activar info@, ponlo primero).
 window.XP_FORM = {
-  enabled: false,
-  to: ['xoloplastics@imaginalco.org', 'info@xoloplastics.com']
+  enabled: true,
+  to: ['xoloplastics@imaginalco.org']
 };

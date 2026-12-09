@@ -18,21 +18,30 @@
   document.querySelectorAll('[data-goto-form]').forEach(b=>b.addEventListener('click',e=>{
     e.preventDefault();
     const forms=[...document.querySelectorAll('.lf')];
-    // el formulario visible más cercano; si no, el primero
-    const target=forms.find(f=>{const r=f.getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight})||forms[0];
+    // el formulario más cercano a donde está la persona
+    const mid=innerHeight/2;
+    const target=forms.slice().sort((a,b)=>Math.abs(a.getBoundingClientRect().top-mid)-Math.abs(b.getBoundingClientRect().top-mid))[0];
     target.scrollIntoView({behavior:'smooth',block:'center'});
-    setTimeout(()=>{const f=target.querySelector('.lf-step:not([hidden]) input:not([type=hidden]):not(.hp), input[type=text]');f&&f.focus({preventScroll:true})},600);
+    setTimeout(()=>{const f=target.querySelector('.lf-step:not([hidden]) input:not([type=hidden]):not(.hp), input[type=text]');f&&f.focus({preventScroll:true})},700);
   }));
 
-  /* ---------- Barra fija en móvil: aparece cuando no hay formulario a la vista ---------- */
-  const mbar=document.querySelector('.mbar');
-  if(mbar){
+  /* ---------- Botón flotante / barra móvil: aparecen cuando no hay formulario a la vista ---------- */
+  const floats=[...document.querySelectorAll('.mbar,.lp-dock')];
+  if(floats.length){
     const vis=new Map();
-    const hero=document.querySelector('.hero,.a-hero');
-    const watch=[...document.querySelectorAll('.lf')];if(hero)watch.push(hero);
-    const mo=new IntersectionObserver(es=>{es.forEach(e=>vis.set(e.target,e.isIntersecting));mbar.classList.toggle('show',![...vis.values()].some(Boolean))},{threshold:.15});
+    const watch=[...document.querySelectorAll('.lf,.learn-card')];const hero=document.querySelector('.hero');if(hero)watch.push(hero);
+    const mo=new IntersectionObserver(es=>{es.forEach(e=>vis.set(e.target,e.isIntersecting));const show=![...vis.values()].some(Boolean);floats.forEach(f=>f.classList.toggle('show',show))},{threshold:.15});
     watch.forEach(w=>mo.observe(w));
   }
+
+  /* ---------- Carrusel de inmuebles (igual que el home) ---------- */
+  document.querySelectorAll('.props').forEach(p=>{
+    const t=p.querySelector('.props-track');
+    p.querySelectorAll('.props-btn').forEach(b=>b.addEventListener('click',()=>{
+      const card=t.querySelector('.prop');const step=card?card.getBoundingClientRect().width+20:320;
+      t.scrollBy({left:step*Number(b.dataset.dir),behavior:'smooth'});
+    }));
+  });
 
   /* ---------- Cuenta regresiva (diseño evento) ---------- */
   document.querySelectorAll('[data-countdown]').forEach(cd=>{

@@ -3,64 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inversión patrimonial en remates hipotecarios · CIMAC</title>
-<meta name="description" content="Un esquema que tu asesor puede revisar de principio a fin: contratos ante notario, expediente jurídico completo y trato directo con el equipo legal y financiero de CIMAC.">
+<title>Inversión patrimonial en remates bancarios · CIMAC</title>
+<meta name="description" content="Remates bancarios con una estructura que tu asesor puede revisar de principio a fin: contratos ante notario, expediente completo y trato directo con el equipo legal y financiero.">
 <meta name="robots" content="noindex, nofollow">
-<!-- Landing G3 · Capital estructurado (Patrimonial bursátil + Empresario) · Diseño A: formulario que te acompaña -->
+<!-- Landing G3 · Capital estructurado (Patrimonial bursátil + Empresario) · diseño A · formulario que acompaña · generada desde las secciones del home (styles.css) -->
 <!-- GTM / Meta Pixel: pegar aquí cuando estén los IDs -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,200;9..40,300;9..40,400;9..40,500;9..40,600&family=DM+Mono&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/css/landing.css?v=1">
+<link rel="stylesheet" href="../../assets/css/styles.css?v=94">
+<link rel="stylesheet" href="../../assets/css/landing.css?v=2">
 </head>
-<body>
+<body class="lp">
 
-<header class="lp-top">
+<header class="nav scrolled lp-nav" id="nav">
   <div class="wrap">
     <span class="logo"><img src="../../assets/img/cimac-logo-blanco.png" alt="CIMAC Cartera Inmobiliaria" width="600" height="498"></span>
-    <div class="lp-top-r">
+    <div class="lp-nav-r">
       <a class="tel" href="tel:5597243090">55 9724 3090</a>
       <a href="#registro" class="btn btn-primary" data-goto-form>Agenda una reunión</a>
     </div>
   </div>
 </header>
 
-<div class="wrap a-grid">
-
-  <!-- HERO (columna izquierda) -->
-  <section class="a-hero bleed">
-    <div class="a-hero-bg"></div>
-    <p class="eyebrow">Para patrimonio personal y excedentes de empresa</p>
-    <h1>Un esquema que tu asesor puede <em>revisar de principio a fin.</em></h1>
-    <p class="lead">Remates hipotecarios con contratos ante notario, expediente jurídico completo y trato directo con nuestro equipo legal y financiero. Para personas físicas y empresas.</p>
-    <ul class="hero-bullets">
-      <li>Carpeta lista para el <em>due diligence</em> de tu abogado o contador.</li>
-      <li>Operaciones de uno o varios inmuebles.</li>
-      <li>Plazo máximo de 18 meses, comunicado al firmar.</li>
-    </ul>
-    <div class="stats">
-      <div><b>$500M+</b><span>pesos invertidos</span></div>
-      <div><b>20+</b><span>años en el sector</span></div>
-      <div><b>22</b><span>abogados especializados</span></div>
-      <div><b>400</b><span>activos en una sola compra a Fortress</span></div>
+<!-- HERO (video del home) -->
+<section class="hero hero-video on-dark">
+  <video class="hero-media" autoplay muted loop playsinline preload="metadata" poster="../../assets/video/cimac-hero-poster.jpg" aria-hidden="true">
+    <source src="../../assets/video/cimac-hero-540.mp4" type="video/mp4" media="(max-width: 760px)">
+    <source src="../../assets/video/cimac-hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero-shade"></div>
+  <div class="wrap lp-hero">
+    <div>
+      <span class="lp-tag"><i></i>Para patrimonio personal y excedentes de empresa</span>
+      <h1>Remates bancarios con una estructura que <em>tu asesor puede revisar.</em></h1>
+      <p class="hero-sub">Contratos ante notario, expediente completo y trato directo con nuestro equipo legal y financiero.</p>
+      <p class="lead">Compramos la cartera hipotecaria de bancos con nuestro propio capital, revisamos cada inmueble a profundidad, lo regularizamos y lo volvemos a vender, para que recibas tu retorno en un máximo de 18 meses y sin complicaciones.</p>
+      <ul class="lp-checks">
+        <li>Carpeta lista para el due diligence de tu abogado o contador.</li>
+        <li>Para personas físicas y empresas, en uno o varios inmuebles.</li>
+        <li>Plazo máximo de 18 meses, comunicado al firmar.</li>
+      </ul>
     </div>
-  </section>
-
-  <!-- FORMULARIO QUE ACOMPAÑA (columna derecha, fijo al bajar) -->
-  <aside class="a-side">
     <div class="lf" id="registro">
-      <div class="lf-head">
-        <h3>Agenda una reunión con nuestro equipo</h3>
-        <p>Llamada inicial o reunión en oficinas, con el equipo legal y financiero.</p>
-      </div>
+      <div class="lf-head"><h3>Agenda una reunión con nuestro equipo</h3><p>Llamada inicial o reunión en oficinas, con el equipo legal y financiero.</p></div>
       <form class="lf-form" novalidate data-landing="inversion-patrimonial" data-segmento="Capital estructurado" data-objetivo="Reunión / Asesoría 1:1" data-thanks="gracias/">
         <div class="lf-row"><label>Nombre completo<input name="nombre" type="text" autocomplete="name" required></label></div>
         <div class="lf-row two">
           <label>WhatsApp<input name="telefono" type="tel" autocomplete="tel" inputmode="tel" placeholder="10 dígitos" required pattern="[\d\s+\(\)\-]{10,}"></label>
           <label>Correo<input name="correo" type="email" autocomplete="email" required></label>
         </div>
-        <div class="lf-row">
-          <label>Monto que te gustaría invertir
+        <div class="lf-row"><label>¿Cuánto te gustaría invertir?
             <select name="monto" required>
               <option value="">Selecciona un rango</option>
               <option>Menos de $500 mil</option>
@@ -69,191 +62,406 @@
               <option>$3 – $5 millones</option>
               <option>Más de $5 millones</option>
             </select>
-          </label>
-        </div>
-        <fieldset class="lf-row lf-chips">
-          <legend>¿Cómo prefieres empezar?</legend>
-          <label><input type="radio" name="interes" value="Llamada inicial" checked><span>Llamada inicial</span></label>
-          <label><input type="radio" name="interes" value="Reunión en oficinas"><span>Reunión en oficinas</span></label>
-        </fieldset>
-        <fieldset class="lf-row lf-chips">
-          <legend>Invierto como</legend>
-          <label><input type="radio" name="tipo_inversionista" value="Persona física" checked><span>Persona física</span></label>
-          <label><input type="radio" name="tipo_inversionista" value="Empresa"><span>Empresa</span></label>
-        </fieldset>
+          </label></div>
+        <fieldset class="lf-row lf-chips"><legend>¿Cómo prefieres empezar?</legend><label><input type="radio" name="interes" value="Llamada inicial" checked><span>Llamada inicial</span></label><label><input type="radio" name="interes" value="Reunión en oficinas"><span>Reunión en oficinas</span></label></fieldset>
+        <fieldset class="lf-row lf-chips"><legend>Invierto como</legend><label><input type="radio" name="tipo_inversionista" value="Persona física" checked><span>Persona física</span></label><label><input type="radio" name="tipo_inversionista" value="Empresa"><span>Empresa</span></label></fieldset>
         <input type="text" name="_hp" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <label class="lf-check"><input type="checkbox" name="privacidad" value="Sí" required><span>Acepto el <a href="#" target="_blank" rel="noopener">aviso de privacidad</a> y que CIMAC me contacte.</span></label>
+        <label class="lf-check"><input type="checkbox" name="privacidad" value="Sí" required><span>Acepto el <a href="#" target="_blank" rel="noopener">aviso de privacidad</a> y que un asesor de CIMAC me contacte.</span></label>
         <p class="lf-err" role="alert" hidden></p>
         <button type="submit" class="btn btn-primary lf-send">Agendar <span class="arrow">→</span></button>
-        <p class="lf-safe"><svg viewBox="0 0 16 16" fill="none"><rect x="3" y="7" width="10" height="7" rx="1.5" stroke="#97A3B6"/><path d="M5.5 7V5a2.5 2.5 0 015 0v2" stroke="#97A3B6"/></svg>Información confidencial.</p>
+        <p class="lf-safe"><svg viewBox="0 0 16 16" fill="none"><rect x="3" y="7" width="10" height="7" rx="1.5" stroke="#97A3B6"/><path d="M5.5 7V5a2.5 2.5 0 015 0v2" stroke="#97A3B6"/></svg>Tus datos solo los usa CIMAC para contactarte.</p>
       </form>
     </div>
-  </aside>
+  </div>
+<div class="proof">
+    <div class="wrap">
+      <div class="item"><div class="num">$500M+</div><p>pesos invertidos a través de CIMAC</p></div>
+      <div class="item"><div class="num">250+</div><p>activos recuperados y entregados en regla</p></div>
+      <div class="item"><div class="num">150+</div><p>inversionistas confían en nuestro método</p></div>
+      <div class="item"><div class="num">80%</div><p>de nuestros inversionistas reinvierte con nosotros</p></div>
+    </div>
+  </div>
 
-  <!-- CONTENIDO (columna izquierda) -->
-  <div class="a-rest">
+</section>
 
-    <!-- CARPETA DUE DILIGENCE -->
-    <section>
-      <div class="sec-head reveal">
-        <p class="eyebrow">Due diligence</p>
-        <h2>Lo que recibe tu asesor, <b>antes de cualquier firma.</b></h2>
-        <p class="lead">Tu abogado, tu contador o tu asesor patrimonial pueden revisar cada pieza de la operación. Te mostramos los papeles antes de pedirte una firma.</p>
-      </div>
-      <div class="docs reveal">
-        <div class="doc"><svg viewBox="0 0 28 28" fill="none"><rect x="5" y="3" width="18" height="22" rx="2" stroke="#305ABF" stroke-width="1.5"/><path d="M9 9h10M9 13h10M9 17h6" stroke="#305ABF" stroke-width="1.5"/></svg><div><h3>Expediente jurídico de origen</h3><p>La documentación completa del crédito y del inmueble en remate.</p></div></div>
-        <div class="doc"><svg viewBox="0 0 28 28" fill="none"><rect x="5" y="3" width="18" height="22" rx="2" stroke="#305ABF" stroke-width="1.5"/><path d="M9 18l3 3 7-8" stroke="#305ABF" stroke-width="1.5"/></svg><div><h3>Protocolo de 14 puntos</h3><p>La evaluación que pasó el inmueble antes de que invirtiéramos nuestro capital.</p></div></div>
-        <div class="doc"><svg viewBox="0 0 28 28" fill="none"><rect x="5" y="3" width="18" height="22" rx="2" stroke="#305ABF" stroke-width="1.5"/><circle cx="14" cy="13" r="4" stroke="#305ABF" stroke-width="1.5"/><path d="M11 21h6" stroke="#305ABF" stroke-width="1.5"/></svg><div><h3>Cesión de derechos ante notario</h3><p>Contrato inscrito en el juzgado del remate: desde ahí eres el nuevo tenedor de los derechos.</p></div></div>
-        <div class="doc"><svg viewBox="0 0 28 28" fill="none"><rect x="5" y="3" width="18" height="22" rx="2" stroke="#305ABF" stroke-width="1.5"/><path d="M9 9h10M9 13h10M9 17h10" stroke="#305ABF" stroke-width="1.5"/></svg><div><h3>Contrato de servicios jurídicos</h3><p>Nuestro equipo legal queda obligado a llevar el proceso hasta obtener la posesión.</p></div></div>
-        <div class="doc"><svg viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="10" stroke="#305ABF" stroke-width="1.5"/><path d="M14 8v6l4 3" stroke="#305ABF" stroke-width="1.5"/></svg><div><h3>Cronograma y plazo máximo</h3><p>Etapas, tiempos estimados y plazo máximo de 18 meses desde la firma.</p></div></div>
-        <div class="doc"><svg viewBox="0 0 28 28" fill="none"><path d="M5 22l6-7 4 4 8-10" stroke="#305ABF" stroke-width="1.5"/><path d="M18 9h5v5" stroke="#305ABF" stroke-width="1.5"/></svg><div><h3>Rendimiento por escrito</h3><p>Costo de inversión, valor comercial y rendimiento esperado de cada inmueble.</p></div></div>
-      </div>
-    </section>
+<!-- MENCIONES -->
+<section class="mentions">
+  <div class="wrap mentions-row">
+    <p class="mentions-label">Publicaciones<br>en Medios</p>
+    <div class="marquee" aria-label="Publicaciones en medios"><div class="marquee-track"><div class="marquee-set"><a href="https://heraldodemexico.com.mx/economia/2023/2/11/la-formula-del-exito-inmobiliario-el-empresario-miguel-alvarez-revela-como-duplicar-las-ganancias-480680.html" target="_blank" rel="noopener" aria-label="Leer la publicación en El Heraldo de México"><span class="logo-box" style="width:calc(183.0px*var(--ls));height:calc(26.2px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_1a9d8971a01244f5bf268b7760bf777e~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="El Heraldo de México" style="width:calc(184.3px*var(--ls));height:calc(27.6px*var(--ls));left:calc(0.0px*var(--ls));top:calc(-0.7px*var(--ls))" loading="lazy"></span></a><a href="https://expansion.mx/finanzas-personales/2024/11/28/amparo-es-riesgo-real-remate-bancario" target="_blank" rel="noopener" aria-label="Leer la publicación en Expansión"><span class="logo-box" style="width:calc(155.1px*var(--ls));height:calc(31.0px*var(--ls))"><img src="https://static.wixstatic.com/media/6a65f0_8d162b53f2304e808ebe3b20555aa651~mv2.png/v1/fit/w_600,h_600,q_90/6a65f0.png" alt="Expansión" style="width:calc(161.5px*var(--ls));height:calc(89.6px*var(--ls));left:calc(-3.2px*var(--ls));top:calc(-29.3px*var(--ls))" loading="lazy"></span></a><a href="https://www.eluniversalpuebla.com.mx/entrevistas/asi-es-miguel-alvarez-del-castillo-el-empresario-que-ensena-invertir-en-inmuebles-y/" target="_blank" rel="noopener" aria-label="Leer la publicación en El Universal"><span class="logo-box" style="width:calc(125.3px*var(--ls));height:calc(38.3px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_81b6fd50f5a043eb851c69d7047c7e72~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="El Universal" style="width:calc(125.3px*var(--ls));height:calc(38.3px*var(--ls));left:calc(0.0px*var(--ls));top:calc(0.0px*var(--ls))" loading="lazy"></span></a><a href="https://www.eleconomista.com.mx/econohabitat/Temen-que-aumente-el-mercado-negro-de-rentas-de-vivienda-por-regulacion-en-la-Ciudad-de-Mexico-20240827-0132.html" target="_blank" rel="noopener" aria-label="Leer la publicación en El Economista"><span class="logo-box" style="width:calc(190.0px*var(--ls));height:calc(18.1px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_852959c3d124431a90c7f1cec790b396~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="El Economista" style="width:calc(192.2px*var(--ls));height:calc(36.3px*var(--ls));left:calc(-1.5px*var(--ls));top:calc(-10.2px*var(--ls))" loading="lazy"></span></a><a href="https://forbescentroamerica.com/2025/10/09/mexico-y-centroamerica-ante-el-riesgo-de-una-burbuja-inmobiliaria-global-mito-inminente-o-amenaza-latente/" target="_blank" rel="noopener" aria-label="Leer la publicación en Forbes Centroamérica"><span class="logo-box" style="width:calc(127.7px*var(--ls));height:calc(37.6px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_d16151001433420c8180c044851d8937~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="Forbes Centroamérica" style="width:calc(130.3px*var(--ls));height:calc(40.1px*var(--ls));left:calc(-0.8px*var(--ls));top:calc(-0.8px*var(--ls))" loading="lazy"></span></a><a href="https://www.reforma.com/enfrentan-jovenes-mision-imposible-para-comprar-vivienda/ar2983319" target="_blank" rel="noopener" aria-label="Leer la publicación en Reforma"><span class="logo-box" style="width:calc(187.7px*var(--ls));height:calc(25.6px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_468c5dbdd3ff45fc913d1c8fd3938147~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="Reforma" style="width:calc(193.6px*var(--ls));height:calc(36.5px*var(--ls));left:calc(-2.9px*var(--ls));top:calc(-5.8px*var(--ls))" loading="lazy"></span></a><a href="https://www.milenio.com/negocios/emprendedores/una-de-las-mejores-inversiones-del-2023" target="_blank" rel="noopener" aria-label="Leer la publicación en Milenio"><span class="logo-box" style="width:calc(162.5px*var(--ls));height:calc(29.5px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_e5322752fa364b259f915e6f948c5a60~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="Milenio" style="width:calc(163.1px*var(--ls));height:calc(30.2px*var(--ls));left:calc(0.0px*var(--ls));top:calc(0.0px*var(--ls))" loading="lazy"></span></a><a href="https://oem.com.mx/diariodequeretaro/gossip/miguel-alvarez-del-castillo-te-ensena-a-invertir-en-bienes-raices-18810531" target="_blank" rel="noopener" aria-label="Leer la publicación en Diario de Querétaro"><span class="logo-box" style="width:calc(190.0px*var(--ls));height:calc(23.7px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_2831c2b216bf4ecab36c8aa3a677c490~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="Diario de Querétaro" style="width:calc(190.7px*var(--ls));height:calc(34.4px*var(--ls));left:calc(0.0px*var(--ls));top:calc(-5.0px*var(--ls))" loading="lazy"></span></a><a href="https://www.diariolasamericas.com/videos/asi-funciona-el-negocio-inmobiliario-que-promete-40-ganancias-15-meses-n4247840" target="_blank" rel="noopener" aria-label="Leer la publicación en Diario Las Américas"><span class="logo-box" style="width:calc(162.2px*var(--ls));height:calc(29.6px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_db5b244eea004d8399a983acb518daf8~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="Diario Las Américas" style="width:calc(163.4px*var(--ls));height:calc(30.2px*var(--ls));left:calc(-0.6px*var(--ls));top:calc(0.0px*var(--ls))" loading="lazy"></span></a><a href="https://www.diariodemexico.com/virales/miguel-alvarez-del-castillo-te-ensena-el-negocio-de-las-bienes-raices" target="_blank" rel="noopener" aria-label="Leer la publicación en Diario de México"><span class="logo-box" style="width:calc(132.9px*var(--ls));height:calc(36.1px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_bea21a01e7bb47adabdde0514ea32eb6~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="Diario de México" style="width:calc(132.9px*var(--ls));height:calc(48.2px*var(--ls));left:calc(0.0px*var(--ls));top:calc(-3.5px*var(--ls))" loading="lazy"></span></a><a href="https://elceo.com/bienes-raices/tope-de-rentas-no-preocupa-a-sector-inmobiliario-de-cdmx-y-regulacion-de-airbnb/" target="_blank" rel="noopener" aria-label="Leer la publicación en El CEO"><span class="logo-box" style="width:calc(97.4px*var(--ls));height:calc(49.3px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_fe4df8cbf7154840bb3038be4c0d5481~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="El CEO" style="width:calc(100.8px*var(--ls));height:calc(52.7px*var(--ls));left:calc(-1.1px*var(--ls));top:calc(-1.1px*var(--ls))" loading="lazy"></span></a></div><div class="marquee-set" aria-hidden="true"><a href="https://heraldodemexico.com.mx/economia/2023/2/11/la-formula-del-exito-inmobiliario-el-empresario-miguel-alvarez-revela-como-duplicar-las-ganancias-480680.html" target="_blank" rel="noopener" tabindex="-1"><span class="logo-box" style="width:calc(183.0px*var(--ls));height:calc(26.2px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_1a9d8971a01244f5bf268b7760bf777e~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="" style="width:calc(184.3px*var(--ls));height:calc(27.6px*var(--ls));left:calc(0.0px*var(--ls));top:calc(-0.7px*var(--ls))" loading="lazy"></span></a><a href="https://expansion.mx/finanzas-personales/2024/11/28/amparo-es-riesgo-real-remate-bancario" target="_blank" rel="noopener" tabindex="-1"><span class="logo-box" style="width:calc(155.1px*var(--ls));height:calc(31.0px*var(--ls))"><img src="https://static.wixstatic.com/media/6a65f0_8d162b53f2304e808ebe3b20555aa651~mv2.png/v1/fit/w_600,h_600,q_90/6a65f0.png" alt="" style="width:calc(161.5px*var(--ls));height:calc(89.6px*var(--ls));left:calc(-3.2px*var(--ls));top:calc(-29.3px*var(--ls))" loading="lazy"></span></a><a href="https://www.eluniversalpuebla.com.mx/entrevistas/asi-es-miguel-alvarez-del-castillo-el-empresario-que-ensena-invertir-en-inmuebles-y/" target="_blank" rel="noopener" tabindex="-1"><span class="logo-box" style="width:calc(125.3px*var(--ls));height:calc(38.3px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_81b6fd50f5a043eb851c69d7047c7e72~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="" style="width:calc(125.3px*var(--ls));height:calc(38.3px*var(--ls));left:calc(0.0px*var(--ls));top:calc(0.0px*var(--ls))" loading="lazy"></span></a><a href="https://www.eleconomista.com.mx/econohabitat/Temen-que-aumente-el-mercado-negro-de-rentas-de-vivienda-por-regulacion-en-la-Ciudad-de-Mexico-20240827-0132.html" target="_blank" rel="noopener" tabindex="-1"><span class="logo-box" style="width:calc(190.0px*var(--ls));height:calc(18.1px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_852959c3d124431a90c7f1cec790b396~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="" style="width:calc(192.2px*var(--ls));height:calc(36.3px*var(--ls));left:calc(-1.5px*var(--ls));top:calc(-10.2px*var(--ls))" loading="lazy"></span></a><a href="https://forbescentroamerica.com/2025/10/09/mexico-y-centroamerica-ante-el-riesgo-de-una-burbuja-inmobiliaria-global-mito-inminente-o-amenaza-latente/" target="_blank" rel="noopener" tabindex="-1"><span class="logo-box" style="width:calc(127.7px*var(--ls));height:calc(37.6px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_d16151001433420c8180c044851d8937~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="" style="width:calc(130.3px*var(--ls));height:calc(40.1px*var(--ls));left:calc(-0.8px*var(--ls));top:calc(-0.8px*var(--ls))" loading="lazy"></span></a><a href="https://www.reforma.com/enfrentan-jovenes-mision-imposible-para-comprar-vivienda/ar2983319" target="_blank" rel="noopener" tabindex="-1"><span class="logo-box" style="width:calc(187.7px*var(--ls));height:calc(25.6px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_468c5dbdd3ff45fc913d1c8fd3938147~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="" style="width:calc(193.6px*var(--ls));height:calc(36.5px*var(--ls));left:calc(-2.9px*var(--ls));top:calc(-5.8px*var(--ls))" loading="lazy"></span></a><a href="https://www.milenio.com/negocios/emprendedores/una-de-las-mejores-inversiones-del-2023" target="_blank" rel="noopener" tabindex="-1"><span class="logo-box" style="width:calc(162.5px*var(--ls));height:calc(29.5px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_e5322752fa364b259f915e6f948c5a60~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="" style="width:calc(163.1px*var(--ls));height:calc(30.2px*var(--ls));left:calc(0.0px*var(--ls));top:calc(0.0px*var(--ls))" loading="lazy"></span></a><a href="https://oem.com.mx/diariodequeretaro/gossip/miguel-alvarez-del-castillo-te-ensena-a-invertir-en-bienes-raices-18810531" target="_blank" rel="noopener" tabindex="-1"><span class="logo-box" style="width:calc(190.0px*var(--ls));height:calc(23.7px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_2831c2b216bf4ecab36c8aa3a677c490~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="" style="width:calc(190.7px*var(--ls));height:calc(34.4px*var(--ls));left:calc(0.0px*var(--ls));top:calc(-5.0px*var(--ls))" loading="lazy"></span></a><a href="https://www.diariolasamericas.com/videos/asi-funciona-el-negocio-inmobiliario-que-promete-40-ganancias-15-meses-n4247840" target="_blank" rel="noopener" tabindex="-1"><span class="logo-box" style="width:calc(162.2px*var(--ls));height:calc(29.6px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_db5b244eea004d8399a983acb518daf8~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="" style="width:calc(163.4px*var(--ls));height:calc(30.2px*var(--ls));left:calc(-0.6px*var(--ls));top:calc(0.0px*var(--ls))" loading="lazy"></span></a><a href="https://www.diariodemexico.com/virales/miguel-alvarez-del-castillo-te-ensena-el-negocio-de-las-bienes-raices" target="_blank" rel="noopener" tabindex="-1"><span class="logo-box" style="width:calc(132.9px*var(--ls));height:calc(36.1px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_bea21a01e7bb47adabdde0514ea32eb6~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="" style="width:calc(132.9px*var(--ls));height:calc(48.2px*var(--ls));left:calc(0.0px*var(--ls));top:calc(-3.5px*var(--ls))" loading="lazy"></span></a><a href="https://elceo.com/bienes-raices/tope-de-rentas-no-preocupa-a-sector-inmobiliario-de-cdmx-y-regulacion-de-airbnb/" target="_blank" rel="noopener" tabindex="-1"><span class="logo-box" style="width:calc(97.4px*var(--ls));height:calc(49.3px*var(--ls))"><img src="https://static.wixstatic.com/media/c98f0b_fe4df8cbf7154840bb3038be4c0d5481~mv2.png/v1/fit/w_600,h_600,q_90/c98f0b.png" alt="" style="width:calc(100.8px*var(--ls));height:calc(52.7px*var(--ls));left:calc(-1.1px*var(--ls));top:calc(-1.1px*var(--ls))" loading="lazy"></span></a></div></div></div>
+  </div>
+</section>
 
-    <!-- ESTRUCTURA LEGAL, FISCAL Y PLD -->
-    <section class="bleed d">
-      <div class="sec-head reveal">
-        <p class="eyebrow">Estructura legal y fiscal</p>
-        <h2>Las preguntas que hará tu asesor, <b>respondidas antes.</b></h2>
-      </div>
-      <div class="honest two reveal">
-        <div><h3>Tratamiento fiscal</h3><p>Tu rendimiento causa impuestos, como cualquier inversión. Te entregamos la documentación de la operación para que tu contador defina el tratamiento según tu caso, como persona física o empresa.</p></div>
-        <div><h3>Prevención de lavado de dinero</h3><p>Integramos el expediente de identificación de cada inversionista y el origen de los recursos antes de firmar. Protege tu reputación y la de tu empresa.</p></div>
-        <div><h3>Juicios y tiempos legales</h3><p>Los tiempos dependen de los juzgados. Te explicamos cada etapa, sus riesgos y te informamos del avance del juicio, la posesión y la venta.</p></div>
-        <div><h3>Uno o varios inmuebles</h3><p>Puedes estructurar la operación en un inmueble o diversificar en varios, y reinvertir capital y rendimiento al terminar.</p></div>
-      </div>
-    </section>
 
-    <!-- RESPALDO -->
-    <section>
-      <div class="sec-head reveal">
-        <p class="eyebrow">Track record</p>
-        <h2>Compramos cartera a bancos y fondos, <b>con nuestro capital.</b></h2>
-        <p class="lead">Solo te ofrecemos inmuebles que ya compramos. Lo que no pasa el protocolo, no se compra ni se ofrece.</p>
+<!-- QUÉ ES -->
+<section class="what" id="que-es">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Qué es CIMAC</p>
+      <h2 class="what-title">No somos intermediarios. <strong>Compramos primero, con nuestro dinero,</strong> y solo después te invitamos a participar.</h2>
+    </div>
+    <div class="reveal">
+      <p class="body">Somos una empresa 100% mexicana. Evaluamos cartera hipotecaria de bancos y fondos, como Santander, BBVA y Fortress, y compramos solo lo que pasa nuestro protocolo. Después llevamos el proceso legal, lo regularizamos y te ayudamos a venderlo. Tú solo inviertes; nuestro equipo de 22 abogados especializados, notarías asociadas, valuadores y gestores resuelve lo jurídico, lo operativo y la venta.</p>
+    </div>
+    <div class="trio trio-wide reveal">
+        <div><h3>Capital propio</h3><p>Si te ofrecemos un inmueble, es porque nosotros ya apostamos por él.</p></div>
+        <div><h3>Activo resuelto</h3><p>Te entregamos un inmueble en regla, no un problema con descuento.</p></div>
+        <div><h3>Tiempos claros</h3><p>Sabes desde el día uno cuándo recibes tu retorno.</p></div>
       </div>
-      <div class="logos reveal" style="margin-bottom:44px">
-        <img src="../../assets/img/logos/web/santander.png" alt="Santander" style="height:20px" loading="lazy">
-        <img src="../../assets/img/logos/web/bbva.png" alt="BBVA" style="height:26px" loading="lazy">
-        <img src="../../assets/img/logos/web/fortress.png" alt="Fortress" style="height:44px" loading="lazy">
-        <img src="../../assets/img/logos/web/pendulum.png" alt="Pendulum" style="height:34px" loading="lazy">
-        <img src="../../assets/img/logos/web/adamantine.png" alt="Adamantine" style="height:18px" loading="lazy">
-        <img src="../../assets/img/logos/web/secorse.png" alt="Secorse" style="height:18px" loading="lazy">
-      </div>
-      <div class="stats light reveal" style="margin-top:0">
-        <div><b>150+</b><span>inversionistas, personas y empresas</span></div>
-        <div><b>250+</b><span>activos recuperados y entregados en regla</span></div>
-        <div><b>15+</b><span>asesores expertos</span></div>
-        <div><b>8 de 10</b><span>inversionistas reinvierten</span></div>
-      </div>
-    </section>
+  </div>
+</section>
 
-    <!-- CASO -->
-    <section class="bleed m">
-      <div class="sec-head reveal">
-        <p class="eyebrow">Una operación con números</p>
-        <h2>Así se ve un remate de principio a fin.</h2>
+<!-- CARPETA DE DUE DILIGENCE -->
+<section class="process">
+  <div class="wrap">
+    <div class="process-head reveal">
+      <div><p class="eyebrow">Due diligence</p><h2>Lo que recibe tu asesor, antes de cualquier firma.</h2></div>
+      <p class="lead">Tu abogado, tu contador o tu asesor patrimonial pueden revisar cada pieza de la operación. Te mostramos los papeles antes de pedirte una firma.</p>
+    </div>
+    <div class="lp-docs reveal">
+      <div class="lp-doc"><small>01</small><h3>Expediente jurídico de origen</h3><p>La documentación completa del crédito y del inmueble en remate.</p></div>
+      <div class="lp-doc"><small>02</small><h3>Protocolo de 14 puntos</h3><p>La evaluación que pasó el inmueble antes de que invirtiéramos nuestro capital.</p></div>
+      <div class="lp-doc"><small>03</small><h3>Cesión de derechos ante notario</h3><p>Se inscribe en el juzgado del remate: desde ahí eres el nuevo tenedor de los derechos.</p></div>
+      <div class="lp-doc"><small>04</small><h3>Contrato de servicios jurídicos</h3><p>Nuestro equipo legal queda obligado a llevar el proceso hasta obtener la posesión.</p></div>
+      <div class="lp-doc"><small>05</small><h3>Cronograma y plazo máximo</h3><p>Etapas, tiempos estimados y plazo máximo de 18 meses desde la firma.</p></div>
+      <div class="lp-doc"><small>06</small><h3>Rendimiento por escrito</h3><p>Costo de inversión, valor comercial y rendimiento esperado de cada inmueble.</p></div>
+    </div>
+  </div>
+</section>
+<!-- FRASE -->
+<section class="band band-bright band-texture">
+  <div class="wrap band-split reveal">
+    <p class="say">Un esquema que tu asesor puede revisar <b>de principio a fin.</b></p>
+    <p>Dos contratos, un inmueble real y un expediente abierto. Sin estructuras que no se puedan explicar.</p>
+  </div>
+</section>
+<!-- MIEDOS -->
+<section class="lp-fears-sec">
+  <div class="wrap">
+    <div class="lp-fears-head reveal"><div><p class="eyebrow">Las preguntas de tu asesor</p><h2>Lo que va a preguntar tu asesor, <b>respondido antes.</b></h2></div><p class="lead">Patrimonio y empresa exigen estructura. Así respondemos a las dudas legales, fiscales y de reputación.</p></div>
+    <div class="lp-fears reveal"><article class="lp-fear"><div class="lp-fear-q"><small>Te preocupa</small><h3>“¿Lo va a aprobar mi asesor?”</h3></div><div class="lp-fear-a"><small>Así lo resolvemos</small><p>Le entregamos la carpeta completa: expediente de origen, contratos y cronograma. Puede revisarla de principio a fin antes de que firmes y tener trato directo con nuestro equipo legal.</p></div></article><article class="lp-fear"><div class="lp-fear-q"><small>Te preocupa</small><h3>“¿Cómo se trata fiscalmente?”</h3></div><div class="lp-fear-a"><small>Así lo resolvemos</small><p>Tu rendimiento causa impuestos, como cualquier inversión. Te entregamos la documentación de la operación para que tu contador defina el tratamiento según inviertas como persona física o empresa.</p></div></article><article class="lp-fear"><div class="lp-fear-q"><small>Te preocupa</small><h3>“¿Y si el juicio se alarga?”</h3></div><div class="lp-fear-a"><small>Así lo resolvemos</small><p>Los tiempos dependen de los juzgados. Te explicamos cada etapa y sus riesgos, el plazo máximo se comunica al firmar y te informamos del avance del juicio, la posesión y la venta.</p></div></article><article class="lp-fear"><div class="lp-fear-q"><small>Te preocupa</small><h3>“¿Cuida mi reputación y la de mi empresa?”</h3></div><div class="lp-fear-a"><small>Así lo resolvemos</small><p>Integramos el expediente de identificación del inversionista y el origen de los recursos antes de firmar, y nuestro fundador encabeza la AMPCOR, que trabaja para estandarizar el sector.</p></div></article></div>
+  </div>
+</section>
+<!-- MÉTODO -->
+<section class="method" id="metodo">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Metodología</p>
+      <h2>Solo compramos lo que pasa nuestro protocolo.</h2>
+      <p class="lead" style="margin-top:22px">Evaluamos cada cartera antes de comprarla. Solo invertimos nuestro capital en lo que pasa nuestro protocolo, y solo eso te ofrecemos.</p>
+      <ul class="checklist">
+        <li><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#305ABF"/><path d="M6 10.5l2.6 2.5L14 7.5" stroke="#305ABF" stroke-width="1.5"/></svg>Cada inmueble pasa por 14 puntos de revisión antes de llegar a ti.</li>
+        <li><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#305ABF"/><path d="M6 10.5l2.6 2.5L14 7.5" stroke="#305ABF" stroke-width="1.5"/></svg>Expediente jurídico abierto: ves los papeles antes de que te pidamos una firma.</li>
+        <li><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#305ABF"/><path d="M6 10.5l2.6 2.5L14 7.5" stroke="#305ABF" stroke-width="1.5"/></svg>Lo que no cumple, no se compra.</li>
+      </ul>
+      <a href="#registro" data-goto-form class="btn btn-outline" style="margin-top:24px">Revisa el protocolo con nuestro equipo <span class="arrow">→</span></a>
+      
+    </div>
+    <div class="reveal">
+      <div class="flow" aria-label="Cómo evaluamos la cartera antes de comprarla">
+        <div class="flow-step fs1"><span class="flow-n">1</span><div><b>El banco ofrece su cartera</b><span>Paquetes de créditos hipotecarios vencidos de bancos y fondos.</span></div></div>
+        <div class="flow-arrow" aria-hidden="true"></div>
+        <div class="flow-step fs2"><span class="flow-n">2</span><div><b>Evaluamos la cartera</b><span>Cada inmueble pasa nuestro protocolo de 14 puntos antes de decidir.</span><em class="flow-no">✕ No cumple → no se compra</em></div></div>
+        <div class="flow-arrow" aria-hidden="true"></div>
+        <div class="flow-step fs3"><span class="flow-n">3</span><div><b>Compramos con capital propio</b><span>Solo invertimos nuestro dinero en lo que sí pasó la evaluación.</span></div></div>
+        <div class="flow-arrow" aria-hidden="true"></div>
+        <div class="flow-step fs4"><span class="flow-n">4</span><div><b>Te ofrecemos un remate claro y evaluado</b><span>Ves los papeles completos antes de firmar.</span></div></div>
       </div>
-      <div class="case-card reveal">
-        <small>Remate hipotecario · caso de referencia · protocolo 14/14</small>
+      <p class="funnel-note">Evaluamos antes de invertir nuestro capital. El protocolo completo de 14 puntos se revisa a detalle en la reunión con nuestro equipo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TIEMPOS (de Metodología) -->
+<section class="process" id="proceso">
+  <div class="wrap">
+    <div class="process-head reveal">
+      <div>
+        <p class="eyebrow">Estructura y tiempos</p>
+        <h2>Dos contratos y un plazo máximo.</h2>
+      </div>
+      <p class="lead">Cesión de derechos ante notario y contrato de servicios jurídicos. Recibes capital y rendimiento en un máximo de 18 meses contados desde la firma.</p>
+    </div>
+    <div class="timeline reveal" aria-label="Tiempos del proceso">
+      <div class="tl-summary">
+        <div><span class="tl-k">Fase 1 · Conoce e invierte</span><b>15 días <small>a</small> 3 meses</b></div>
+        <div><span class="tl-k">Fase 2 · Nosotros operamos</span><b>14 <small>a</small> 18 meses</b></div>
+        <div class="tl-total"><span class="tl-k">Recibes tu retorno</span><b><small>Máximo</small> 18 meses</b><em>contados desde la firma</em></div>
+      </div>
+      <div class="tl-bar">
+        <div class="tl-seg tl-p1"></div>
+        <div class="tl-seg tl-p2">
+          <i class="tl-range tl-pos" style="left:44.4%;width:11.1%"></i>
+          <i class="tl-range tl-ret" style="left:77.8%;width:22.2%"></i>
+        </div>
+      </div>
+      <div class="tl-marks">
+        <span style="left:0%">Primer contacto</span>
+        <span style="left:14.3%" class="mid">Firma · mes 0</span>
+        <span style="left:57.1%" class="mid">Posesión · mes 8 a 10</span>
+        <span style="left:100%" class="end">Retorno · mes 14 a 18</span>
+      </div>
+    </div>
+
+    
+    <div class="minis reveal">
+      <div class="mini mini-dark"><small>Contrato 1</small><h3>Cesión de derechos ante notario</h3><p>Se inscribe en el juzgado del remate: desde ahí eres el nuevo tenedor de los derechos.</p></div>
+      <div class="mini mini-dark"><small>Contrato 2</small><h3>Servicios jurídicos</h3><p>Nuestro equipo legal queda obligado a llevar el proceso hasta la posesión.</p></div>
+      <div class="mini mini-light"><small>Tú</small><h3>Inviertes y das seguimiento</h3><p>Revisas papeles y recibes informes de avance.</p></div>
+      <div class="mini mini-bright"><small>CIMAC</small><h3>Resolvemos todo lo demás</h3><p>Lo jurídico, lo operativo y la venta.</p></div>
+    </div>
+  
+  </div>
+</section>
+<!-- CARTERAS -->
+<section class="portfolios" id="carteras">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Capital propio</p>
+      <h2>Compramos activos de las mejores carteras de México.</h2>
+    </div>
+    <div class="logo-row reveal">
+      <div class="logo-slot"><img src="../../assets/img/logos/web/santander.png" alt="Santander" style="width:calc(122px*var(--ps));height:calc(21px*var(--ps))"></div>
+      <div class="logo-slot"><img src="../../assets/img/logos/web/bbva.png" alt="BBVA" style="width:calc(93px*var(--ps));height:calc(28px*var(--ps))"></div>
+      <div class="logo-slot"><img src="../../assets/img/logos/web/fortress.png" alt="Fortress" style="width:calc(60px*var(--ps));height:calc(73px*var(--ps))"></div>
+      <div class="logo-slot"><img src="../../assets/img/logos/web/pendulum.png" alt="Pendulum Associates" style="width:calc(97px*var(--ps));height:calc(46px*var(--ps))"></div>
+      <div class="logo-slot"><img src="../../assets/img/logos/web/adamantine.png" alt="Adamantine" style="width:calc(123px*var(--ps));height:calc(21px*var(--ps))"></div>
+      <div class="logo-slot"><img src="../../assets/img/logos/web/secorse.png" alt="Secorse" style="width:calc(125px*var(--ps));height:calc(21px*var(--ps))"></div>
+    </div>
+      <div class="props reveal" aria-label="Inmuebles adquiridos por CIMAC">
+      <div class="props-head">
+        <div>
+          <p class="eyebrow">Inmuebles adquiridos</p>
+          <h3>Algunos de los inmuebles que hemos comprado.</h3>
+        </div>
+        <div class="props-nav"><button type="button" class="props-btn" data-dir="-1" aria-label="Anterior">←</button><button type="button" class="props-btn" data-dir="1" aria-label="Siguiente">→</button></div>
+      </div>
+      <div class="props-track" tabindex="0">
+        <article class="prop">
+          <div class="prop-photo"><img src="https://static.wixstatic.com/media/c98f0b_2725bdae3aa24732ae511ab6ddfe8578~mv2.png/v1/crop/x_10,y_548,w_1380,h_630/fill/w_720,h_480,q_85/casa-huixquilucan.jpg" alt="Casa en Huixquilucan, Estado de México" loading="lazy" width="720" height="480"><span class="prop-tag">Remate hipotecario</span></div>
+          <div class="prop-body">
+            <p class="prop-type">Casa</p>
+            <p class="prop-loc">Huixquilucan, Estado de México</p>
+            <div class="prop-price"><div><span>Costo de inversión</span><b>$5,500,000</b></div><div class="pp-val"><span>Valor comercial</span><b>$9,500,000</b></div></div>
+            <div class="prop-stats one"><div><b>44%</b><span>Rendimiento esperado<br><em>al final de la operación</em></span></div></div>
+            <div class="prop-ctas"><a href="#registro" data-goto-form class="btn btn-outline">Conoce más</a><a href="#registro" data-goto-form class="btn btn-primary">Quiero invertir</a></div>
+          </div>
+        </article>
+        <article class="prop">
+          <div class="prop-photo"><img src="https://static.wixstatic.com/media/c98f0b_94781c027b304ddd9a896aa27df5bf53~mv2.png/v1/crop/x_10,y_548,w_1380,h_630/fill/w_720,h_480,q_85/depto-del-valle.jpg" alt="Departamento en Del Valle Sur, Benito Juárez, CDMX" loading="lazy" width="720" height="480"><span class="prop-tag">Remate hipotecario</span></div>
+          <div class="prop-body">
+            <p class="prop-type">Departamento</p>
+            <p class="prop-loc">Del Valle Sur, Benito Juárez, CDMX</p>
+            <div class="prop-price"><div><span>Costo de inversión</span><b>$3,700,000</b></div><div class="pp-val"><span>Valor comercial</span><b>$5,700,000</b></div></div>
+            <div class="prop-stats one"><div><b>35%</b><span>Rendimiento esperado<br><em>al final de la operación</em></span></div></div>
+            <div class="prop-ctas"><a href="#registro" data-goto-form class="btn btn-outline">Conoce más</a><a href="#registro" data-goto-form class="btn btn-primary">Quiero invertir</a></div>
+          </div>
+        </article>
+        <article class="prop">
+          <div class="prop-photo"><img src="https://static.wixstatic.com/media/c98f0b_f1282ea7081c4c8ab0bbba061872b6f4~mv2.png/v1/crop/x_10,y_548,w_1380,h_630/fill/w_720,h_480,q_85/casa-ecatepec.jpg" alt="Casa en Las Américas, Ecatepec, Estado de México" loading="lazy" width="720" height="480"><span class="prop-tag">Remate hipotecario</span></div>
+          <div class="prop-body">
+            <p class="prop-type">Casa</p>
+            <p class="prop-loc">Las Américas, Ecatepec, Estado de México</p>
+            <div class="prop-price"><div><span>Costo de inversión</span><b>$800,000</b></div><div class="pp-val"><span>Valor comercial</span><b>$1,350,000</b></div></div>
+            <div class="prop-stats one"><div><b>39%</b><span>Rendimiento esperado<br><em>al final de la operación</em></span></div></div>
+            <div class="prop-ctas"><a href="#registro" data-goto-form class="btn btn-outline">Conoce más</a><a href="#registro" data-goto-form class="btn btn-primary">Quiero invertir</a></div>
+          </div>
+        </article>
+        <article class="prop">
+          <div class="prop-photo"><img src="https://static.wixstatic.com/media/c98f0b_60037259dcb04942b8be3a7aa0901037~mv2.png/v1/crop/x_10,y_548,w_1380,h_630/fill/w_720,h_480,q_85/casa-acolman.jpg" alt="Casa en Real del Valle, Acolman, Estado de México" loading="lazy" width="720" height="480"><span class="prop-tag">Remate hipotecario</span></div>
+          <div class="prop-body">
+            <p class="prop-type">Casa</p>
+            <p class="prop-loc">Real del Valle, Acolman, Estado de México</p>
+            <div class="prop-price"><div><span>Costo de inversión</span><b>$340,000</b></div><div class="pp-val"><span>Valor comercial</span><b>$600,000</b></div></div>
+            <div class="prop-stats one"><div><b>36%</b><span>Rendimiento esperado<br><em>al final de la operación</em></span></div></div>
+            <div class="prop-ctas"><a href="#registro" data-goto-form class="btn btn-outline">Conoce más</a><a href="#registro" data-goto-form class="btn btn-primary">Quiero invertir</a></div>
+          </div>
+        </article>
+        <article class="prop prop-case">
+          <div class="prop-photo prop-photo-case"><span class="prop-tag">Operación cerrada</span><div class="prop-case-big"><b>38.3%</b><span>rendimiento neto al final de la operación</span></div></div>
+          <div class="prop-body">
+            <p class="prop-type">Caso de referencia</p>
+            <p class="prop-loc">Posesión en 8 meses · retorno en el mes 17</p>
+            <div class="prop-price"><div><span>Costo de inversión</span><b>$545,000</b></div><div class="pp-val"><span>Valor comercial</span><b>$830,000</b></div></div>
+            <div class="prop-stats one"><div><b>38.3%</b><span>Rendimiento neto<br><em>utilidad de $208,735</em></span></div></div>
+            <div class="prop-ctas"><a href="#caso" class="btn btn-outline">Ver el caso</a><a href="#registro" data-goto-form class="btn btn-primary">Quiero invertir</a></div>
+          </div>
+        </article>
+        <article class="prop prop-more">
+          <div>
+            <p class="eyebrow">Oportunidades disponibles</p>
+            <h3>Hay más inmuebles que ya pasaron nuestro protocolo.</h3>
+            <p>Un asesor te muestra las opciones disponibles y su expediente jurídico completo.</p>
+          </div>
+          <a href="#registro" data-goto-form class="btn btn-primary">Agenda una asesoría <span class="arrow">→</span></a>
+        </article>
+      </div>
+      <p class="props-note">Ejemplos ilustrativos de inmuebles adquiridos por CIMAC. Disponibilidad, precios y rendimiento de cada operación se confirman por escrito antes de firmar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CASO -->
+<section class="case" id="caso">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Un caso con números</p>
+      <h2>Así se ve una operación de principio a fin.</h2>
+      <p class="lead" style="margin-top:22px">Preferimos mostrarte una operación real que prometerte una tasa. Estos son los números de un remate hipotecario ofrecido por CIMAC, del costo de inversión a la venta.</p>
+      <a href="#registro" data-goto-form class="btn btn-outline" style="margin-top:32px">Ver oportunidades disponibles <span class="arrow">→</span></a>
+    </div>
+    <div class="reveal">
+      <div class="case-card">
+        <div class="case-top"><small>Remate hipotecario · caso de referencia</small><span class="tag" style="color:var(--blue);border-color:rgba(48,90,191,.4)">Protocolo 14/14</span></div>
         <div class="case-rows">
           <div><span>Costo de inversión</span><b class="mono">$545,000</b></div>
           <div><span>Valor comercial</span><b class="mono">$830,000</b></div>
-          <div><span>Posesión</span><b>8 meses</b></div>
+          <div><span>Tiempo de posesión</span><b>8 meses</b></div>
           <div><span>Retorno de tu capital</span><b>17 meses</b></div>
+          <div><span>Utilidad bruta</span><b class="mono">$285,000</b></div>
           <div><span>Utilidad neta</span><b class="mono">$208,735</b></div>
         </div>
-        <div class="case-result"><b>38.3%</b><span>de rendimiento neto al final de la operación. No es una tasa anual. Rango de un remate completo: 25% a 40% en 18 meses.</span></div>
+        <div class="case-result"><b>38.3%</b><span>de rendimiento neto al final de la operación. No es una tasa anual.</span></div>
       </div>
-      <p class="footnote">Caso ilustrativo con cifras publicadas por CIMAC. Cada operación tiene su propio expediente, costos y tiempos, que te presentamos por escrito antes de firmar.</p>
-    </section>
+      <p class="case-note">Caso ilustrativo con cifras publicadas por CIMAC. Cada operación tiene su propio expediente, costos y tiempos, que te presentamos por escrito antes de firmar.</p>
+    </div>
+  </div>
+</section>
 
-    <!-- RESPALDO INSTITUCIONAL -->
-    <section>
-      <div class="founder reveal">
-        <img src="../../assets/img/miguel-web/miguel-alvarez-del-castillo-traje.jpg" alt="Miguel Álvarez del Castillo" loading="lazy">
-        <div>
-          <p class="eyebrow">Respaldo y reputación</p>
-          <h3 style="margin-top:10px">Miguel Álvarez del Castillo</h3>
-          <p class="role">Fundador y Director General · Fundador de la AMPCOR · Imparte Remates Bancarios en el ITAM</p>
-          <blockquote>La AMPCOR reúne a las empresas del sector para regular y estandarizar el mercado de remates y eliminar los fraudes.</blockquote>
-          <div class="logos tall" style="margin-top:22px">
-            <img src="../../assets/img/logos/web/ampcor-color.png" alt="AMPCOR" loading="lazy">
-            <img src="../../assets/img/logos/web/itam-color.png" alt="ITAM" style="height:30px" loading="lazy">
-          </div>
-        </div>
+<!-- QUIÉNES SOMOS (adelanto) -->
+<section class="about-team on-dark">
+  <div class="wrap">
+    <div class="team-head reveal">
+      <div>
+        <p class="eyebrow">Quiénes somos</p>
+        <h2>Un equipo de especialistas detrás de cada inversión.</h2>
       </div>
-      <div class="logos reveal" style="margin-top:36px">
-        <img src="../../assets/img/logos/medios/expansion.png" alt="Expansión" loading="lazy">
-        <img src="../../assets/img/logos/medios/eleconomista.png" alt="El Economista" style="height:18px" loading="lazy">
-        <img src="../../assets/img/logos/medios/forbescentroamerica.png" alt="Forbes Centroamérica" style="height:30px" loading="lazy">
-        <img src="../../assets/img/logos/medios/elceo.png" alt="El CEO" style="height:30px" loading="lazy">
-        <img src="../../assets/img/logos/medios/reforma.png" alt="Reforma" style="height:22px" loading="lazy">
-      </div>
-    </section>
+      <p class="lead">CIMAC es una empresa 100% mexicana respaldada por más de 20 años de experiencia en el sector. Cada operación pasa por abogados, notarías, valuadores, gestores y asesores que trabajan en orden para que tu inversión llegue a buen término.</p>
+    </div>
 
-    <!-- CÓMO ES EL PROCESO -->
-    <section class="bleed m">
-      <div class="sec-head reveal">
-        <p class="eyebrow">Trato directo</p>
-        <h2>Del primer contacto a la firma, con el equipo legal y financiero.</h2>
-      </div>
-      <ol class="vsteps reveal">
-        <li><h3>Llamada inicial</h3><p>Conocemos tu objetivo, el monto y si inviertes como persona física o empresa.</p></li>
-        <li><h3>Reunión en nuestras oficinas</h3><p>Asesoría uno a uno con el equipo legal y financiero. Puedes traer a tu asesor.</p></li>
-        <li><h3>Revisión de la carpeta</h3><p>Tu abogado o contador revisa el expediente, los contratos y el cronograma.</p></li>
-        <li><h3>Firma ante notario</h3><p>Cesión de derechos inscrita en el juzgado. Desde ese día sabes cuándo recibes tu retorno.</p></li>
-      </ol>
-    </section>
+    <div class="team-cards reveal">
+      <div class="tcard tcard-main"><b>22</b><h3>Abogados especializados</h3><p>Dedicados en exclusiva a CIMAC. Llevan el juicio de cada crédito y el expediente que revisas antes de firmar.</p></div>
+      <div class="tcard"><b>15+</b><h3>Asesores expertos</h3><p>Te acompañan desde la primera llamada hasta que recibes tu retorno.</p></div>
+      <div class="tcard"><b>150+</b><h3>Inversionistas</h3><p>Personas y empresas que ya invirtieron con CIMAC.</p></div>
+      <div class="tcard tcard-list"><h3>También en el equipo</h3><ul><li>Notarías asociadas</li><li>Valuadores</li><li>Gestores de regularización</li><li>Comercialización inmobiliaria</li></ul></div>
+    </div>
 
-    <!-- TESTIMONIOS (de ejemplo, por reemplazar) -->
-    <section>
-      <div class="sec-head reveal"><p class="eyebrow">Quienes ya lo revisaron</p><h2>Inversionistas y asesores.</h2></div>
-      <div class="testis two reveal">
-        <article class="testi" data-sample><span class="q">“</span><p>Invertimos excedentes de la empresa. Nuestro contador revisó la carpeta completa antes de firmar y supimos desde el inicio el plazo de retorno.</p><footer><span class="av">E</span><div><b>Eduardo T.</b><small>Director general · empresa de manufactura</small></div></footer></article>
-        <article class="testi" data-sample><span class="q">“</span><p>Como asesor patrimonial, lo que pido es poder revisar todo. Aquí tuve acceso al expediente y trato directo con su equipo legal.</p><footer><span class="av">M</span><div><b>Mariana F.</b><small>Asesora patrimonial · CDMX</small></div></footer></article>
+    <div class="founder-card reveal">
+      <img src="../../assets/img/miguel-web/miguel-alvarez-del-castillo-retrato.jpg" alt="Miguel Álvarez del Castillo, Fundador y Director General de CIMAC" loading="lazy" width="1070" height="1604">
+      <div class="founder-card-copy">
+        <p class="eyebrow">Fundada por</p>
+        <h3>Miguel Álvarez del Castillo</h3>
+        <p class="founder-card-role">Fundador y Director General · Fundador de la AMPCOR · Más de 20 años en el sector</p>
+        <blockquote>“Lo que vendemos no es un solo remate, sino un todo: cómo funciona y cómo llevar el negocio de manera exitosa a término.”</blockquote>
       </div>
-    </section>
+      
+    </div>
+  </div>
+</section>
 
-    <!-- FAQ -->
-    <section class="bleed m">
-      <div class="sec-head reveal"><p class="eyebrow">Preguntas frecuentes</p><h2>Para ti y para tu asesor.</h2></div>
-      <div class="faq reveal">
-        <details><summary>¿Puede invertir mi empresa?</summary><p>Sí. Pueden invertir personas físicas mayores de edad y también empresas o personas morales. Si eres extranjero o vives fuera del país, tu asesor revisará tu caso en particular.</p></details>
-        <details><summary>¿Qué respaldo tiene la inversión?</summary><p>Un inmueble real, un contrato de cesión de derechos ante notario inscrito en el juzgado y un contrato de servicios jurídicos con nuestro equipo legal. La inversión está ligada a un activo físico, no a una promesa.</p></details>
-        <details><summary>¿Tengo que pagar impuestos por mi rendimiento?</summary><p>Sí, como en cualquier inversión. El tratamiento fiscal depende de tu situación particular, por lo que te recomendamos revisarlo con tu contador. Tu asesor te orienta sobre la documentación que recibirás.</p></details>
-        <details><summary>¿Puede mi abogado revisar el expediente antes de invertir?</summary><p>Sí, y te lo recomendamos. Antes de firmar puedes revisar la documentación de origen del remate con tu propio abogado.</p></details>
-        <details><summary>¿Cuándo recupero el capital?</summary><p>Al final de la operación, cuando el inmueble se vende. Recibes capital y rendimiento juntos, en un plazo máximo de 18 meses contados desde la firma.</p></details>
-        <details><summary>¿Cuál es la inversión mínima?</summary><p>La inversión en un remate completo empieza desde $500,000 pesos. Puedes estructurar operaciones de uno o varios inmuebles.</p></details>
+<!-- APRENDE -->
+<section class="learn" id="aprende">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Enseñamos antes de vender</p>
+      <p class="quote">“Un inversionista informado es un inversionista convencido.”</p>
+      <p class="lead" style="margin-top:22px">Miguel Álvarez del Castillo, nuestro fundador, conduce un programa de radio y televisión en algunas de las principales difusoras de México, donde explica cómo funciona el mercado de remates. También imparte la materia de Remates Bancarios en el ITAM y fundó la AMPCOR, la asociación que reúne a las empresas del sector para regular y estandarizar el mercado y eliminar los fraudes.</p>
+      <div class="learn-logos">
+        <img src="../../assets/img/logos/web/ampcor-color.png" alt="AMPCOR" style="height:112px">
+        <img src="../../assets/img/logos/web/heraldo-radio-color.png" alt="Heraldo Radio" class="logo-boxed" style="height:120px">
+        <img src="../../assets/img/logos/web/imagen-radio-color.png" alt="Imagen Radio" style="height:104px">
+        <img src="../../assets/img/logos/web/itam-color.png" alt="ITAM" style="height:48px">
       </div>
-    </section>
+    </div>
+    <div class="learn-card reveal">
+      <div>
+        <p class="mc-badge">Trato directo · uno a uno</p>
+        <h3 class="mc-title">Reunión con el equipo legal y financiero</h3>
+        <p class="mc-sub">En nuestras oficinas o por llamada. Puedes traer a tu asesor.</p>
+      </div>
+      <ul><li>Tu objetivo, monto y estructura: persona física o empresa</li><li>Revisión del expediente y de los contratos</li><li>Tratamiento fiscal y documentación que recibirás</li><li>Operaciones de uno o varios inmuebles</li></ul>
+      <div class="mc-cta">
+        <a href="#registro" class="btn btn-mc" data-goto-form>Agenda tu reunión <span class="arrow">→</span></a>
+        <p>Te contactamos para confirmar fecha y lugar.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <!-- CTA FINAL -->
-    <section class="bleed d final">
+<!-- TESTIMONIOS (de ejemplo, por reemplazar) -->
+<section class="lp-testis-sec">
+  <div class="wrap">
+    <div class="reveal"><p class="eyebrow">Quienes ya lo revisaron</p><h2>Inversionistas y asesores.</h2></div>
+    <div class="lp-testis two reveal"><article class="lp-testi" data-sample><p>Invertimos excedentes de la empresa. Nuestro contador revisó la carpeta completa antes de firmar y supimos desde el inicio el plazo de retorno.</p><div class="who"><span class="av">E</span><div><b>Eduardo T.</b><small>Director general · empresa de manufactura</small></div></div></article><article class="lp-testi" data-sample><p>Como asesora patrimonial, lo que pido es poder revisar todo. Aquí tuve acceso al expediente y trato directo con su equipo legal.</p><div class="who"><span class="av">M</span><div><b>Mariana F.</b><small>Asesora patrimonial · CDMX</small></div></div></article></div>
+  </div>
+</section>
+<!-- PREGUNTAS FRECUENTES -->
+<section class="faq">
+  <div class="wrap" style="max-width:920px">
+    <div class="reveal" style="margin-bottom:36px"><p class="eyebrow">Preguntas frecuentes</p><h2>Para ti y para tu asesor.</h2></div>
+    <div class="reveal"><details class="faq-item"><summary><span>¿Qué es un remate bancario?</span><i aria-hidden="true"></i></summary><div class="faq-a"><p>Es un inmueble cuyo crédito hipotecario dejó de pagarse y que entra a un proceso judicial para recuperarlo. Se adquiere por debajo de su valor comercial, y la diferencia genera la oportunidad de inversión una vez que el inmueble se regulariza y se vende.</p></div></details><details class="faq-item"><summary><span>¿Puede invertir mi empresa?</span><i aria-hidden="true"></i></summary><div class="faq-a"><p>Sí. Pueden invertir personas físicas mayores de edad y también empresas o personas morales. Si eres extranjero o vives fuera del país, tu asesor revisará tu caso en particular.</p></div></details><details class="faq-item"><summary><span>¿Qué respaldo tiene la inversión?</span><i aria-hidden="true"></i></summary><div class="faq-a"><p>Un inmueble real, un contrato de cesión de derechos ante notario inscrito en el juzgado y un contrato de servicios jurídicos con nuestro equipo legal.</p></div></details><details class="faq-item"><summary><span>¿Tengo que pagar impuestos por mi rendimiento?</span><i aria-hidden="true"></i></summary><div class="faq-a"><p>Sí, como en cualquier inversión. El tratamiento fiscal depende de tu situación particular, por lo que te recomendamos revisarlo con tu contador.</p></div></details><details class="faq-item"><summary><span>¿Puede mi abogado revisar el expediente antes de invertir?</span><i aria-hidden="true"></i></summary><div class="faq-a"><p>Sí, y te lo recomendamos. Antes de firmar puedes revisar la documentación de origen del remate con tu propio abogado.</p></div></details><details class="faq-item"><summary><span>¿Cuándo recupero el capital?</span><i aria-hidden="true"></i></summary><div class="faq-a"><p>Al final de la operación, cuando el inmueble se vende. Recibes capital y rendimiento juntos, en un plazo máximo de 18 meses contados desde la firma.</p></div></details></div>
+  </div>
+</section>
+<!-- CIERRE CON FORMULARIO -->
+<section class="lp-close on-dark">
+  <div class="wrap">
+    <div class="reveal">
       <p class="eyebrow">Siguiente paso</p>
       <h2>Lleva la operación a revisión con tu asesor.</h2>
       <p class="lead">Agenda una llamada inicial o una reunión en nuestras oficinas con el equipo legal y financiero.</p>
-      <div class="ctas">
-        <a href="#registro" class="btn btn-primary" data-goto-form>Agenda una reunión <span class="arrow">→</span></a>
-        <a href="https://wa.link/ek17t0" target="_blank" rel="noopener" class="btn btn-ghost">WhatsApp</a>
-      </div>
-      <div class="contact"><a href="tel:5597243090">55 9724 3090</a><a href="mailto:contacto@cimaccarterainmobiliaria.com">contacto@cimaccarterainmobiliaria.com</a></div>
-    </section>
+      <ul class="lp-checks"><li>Carpeta completa para tu due diligence</li><li>Persona física o empresa</li><li>Uno o varios inmuebles</li></ul>
+      <div class="contact-row"><a href="tel:5597243090">55 9724 3090</a><a href="https://wa.link/ek17t0" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:contacto@cimaccarterainmobiliaria.com">contacto@cimaccarterainmobiliaria.com</a></div>
+    </div>
+    <div class="reveal"><div class="lf">
+      <div class="lf-head"><h3>Agenda una reunión</h3><p>Te contactamos para confirmar fecha y lugar.</p></div>
+      <form class="lf-form" novalidate data-landing="inversion-patrimonial" data-segmento="Capital estructurado" data-objetivo="Reunión / Asesoría 1:1" data-thanks="gracias/">
+        <div class="lf-row"><label>Nombre completo<input name="nombre" type="text" autocomplete="name" required></label></div>
+        <div class="lf-row two">
+          <label>WhatsApp<input name="telefono" type="tel" autocomplete="tel" inputmode="tel" placeholder="10 dígitos" required pattern="[\d\s+\(\)\-]{10,}"></label>
+          <label>Correo<input name="correo" type="email" autocomplete="email" required></label>
+        </div>
+        <div class="lf-row"><label>¿Cuánto te gustaría invertir?
+            <select name="monto" required>
+              <option value="">Selecciona un rango</option>
+              <option>Menos de $500 mil</option>
+              <option>$500 mil – $1 millón</option>
+              <option>$1 – $3 millones</option>
+              <option>$3 – $5 millones</option>
+              <option>Más de $5 millones</option>
+            </select>
+          </label></div>
+        <fieldset class="lf-row lf-chips"><legend>¿Cómo prefieres empezar?</legend><label><input type="radio" name="interes" value="Llamada inicial" checked><span>Llamada inicial</span></label><label><input type="radio" name="interes" value="Reunión en oficinas"><span>Reunión en oficinas</span></label></fieldset>
+        <fieldset class="lf-row lf-chips"><legend>Invierto como</legend><label><input type="radio" name="tipo_inversionista" value="Persona física" checked><span>Persona física</span></label><label><input type="radio" name="tipo_inversionista" value="Empresa"><span>Empresa</span></label></fieldset>
+        <input type="text" name="_hp" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="lf-check"><input type="checkbox" name="privacidad" value="Sí" required><span>Acepto el <a href="#" target="_blank" rel="noopener">aviso de privacidad</a> y que un asesor de CIMAC me contacte.</span></label>
+        <p class="lf-err" role="alert" hidden></p>
+        <button type="submit" class="btn btn-primary lf-send">Agendar <span class="arrow">→</span></button>
+        <p class="lf-safe"><svg viewBox="0 0 16 16" fill="none"><rect x="3" y="7" width="10" height="7" rx="1.5" stroke="#97A3B6"/><path d="M5.5 7V5a2.5 2.5 0 015 0v2" stroke="#97A3B6"/></svg>Tus datos solo los usa CIMAC para contactarte.</p>
+      </form>
+    </div></div>
   </div>
-</div>
+</section>
 
 <footer class="lp-foot">
   <div class="wrap">
-    <img src="../../assets/img/cimac-logo-blanco.png" alt="CIMAC" width="600" height="498">
-    <p>Invertir en inmuebles provenientes de cartera hipotecaria implica plazos legales y riesgos que te explicamos antes de firmar. Los resultados de operaciones anteriores no aseguran resultados futuros. Consulta el contrato y el expediente de cada operación. <a href="#">Aviso de privacidad</a> · © 2026 CIMAC Cartera Inmobiliaria</p>
+    <div class="legal">
+      <span class="logo"><img src="../../assets/img/cimac-logo-blanco.png" alt="CIMAC Cartera Inmobiliaria" width="600" height="498"></span>
+      <p>Invertir en inmuebles provenientes de cartera hipotecaria implica plazos legales y riesgos que te explicamos antes de firmar. Los resultados de operaciones anteriores no aseguran resultados futuros. Consulta el contrato y el expediente de cada operación. <a href="#" style="text-decoration:underline">Aviso de privacidad</a></p>
+      <span>© 2026 CIMAC Cartera Inmobiliaria</span>
+    </div>
   </div>
 </footer>
 
+<div class="lp-dock">
+  <a href="#registro" class="btn btn-primary" data-goto-form>Agenda una reunión <span class="arrow">→</span></a>
+  <a href="https://wa.link/ek17t0" target="_blank" rel="noopener" class="btn btn-wa" aria-label="WhatsApp"><svg class="wa-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.2c0-.1-.2-.2-.5-.3z"/></svg></a>
+</div>
 <div class="mbar">
   <a href="#registro" class="btn btn-primary" data-goto-form>Agenda una reunión <span class="arrow">→</span></a>
-  <a href="https://wa.link/ek17t0" target="_blank" rel="noopener" class="btn btn-wa" aria-label="WhatsApp"><svg class="wa-ic" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.2c0-.1-.2-.2-.5-.3z"/></svg></a>
+  <a href="https://wa.link/ek17t0" target="_blank" rel="noopener" class="btn btn-wa" aria-label="WhatsApp"><svg class="wa-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.2c0-.1-.2-.2-.5-.3z"/></svg></a>
 </div>
 
-<script src="../../assets/js/lp-config.js?v=1"></script>
-<script src="../../assets/js/landing.js?v=1"></script>
+<script src="../../assets/js/lp-config.js?v=2"></script>
+<script src="../../assets/js/landing.js?v=2"></script>
 </body>
 </html>

@@ -1,0 +1,146 @@
+/* CIMAC · Landings: formularios, pasos, UTMs, barra móvil, cuenta regresiva */
+(function(){
+  const CFG = window.CIMAC_LP || {crm:{},emailCopy:{}};
+  const qs = new URLSearchParams(location.search);
+
+  /* ---------- Atribución: guarda la primera visita con UTMs en la sesión ---------- */
+  const KEYS=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','fbclid'];
+  let attr={};
+  try{attr=JSON.parse(sessionStorage.getItem('cimac_attr')||'{}')}catch(e){}
+  if(KEYS.some(k=>qs.get(k))){attr={};KEYS.forEach(k=>{if(qs.get(k))attr[k]=qs.get(k)});attr.referrer=document.referrer||'';sessionStorage.setItem('cimac_attr',JSON.stringify(attr))}
+  else if(!attr.referrer&&document.referrer&&!document.referrer.includes(location.host)){attr.referrer=document.referrer;sessionStorage.setItem('cimac_attr',JSON.stringify(attr))}
+
+  /* ---------- Aparición suave ---------- */
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  /* ---------- Botones que llevan al formulario ---------- */
+  document.querySelectorAll('[data-goto-form]').forEach(b=>b.addEventListener('click',e=>{
+    e.preventDefault();
+    const forms=[...document.querySelectorAll('.lf')];
+    // el formulario visible más cercano; si no, el primero
+    const target=forms.find(f=>{const r=f.getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight})||forms[0];
+    target.scrollIntoView({behavior:'smooth',block:'center'});
+    setTimeout(()=>{const f=target.querySelector('.lf-step:not([hidden]) input:not([type=hidden]):not(.hp), input[type=text]');f&&f.focus({preventScroll:true})},600);
+  }));
+
+  /* ---------- Barra fija en móvil: aparece cuando no hay formulario a la vista ---------- */
+  const mbar=document.querySelector('.mbar');
+  if(mbar){
+    const vis=new Map();
+    const hero=document.querySelector('.hero,.a-hero');
+    const watch=[...document.querySelectorAll('.lf')];if(hero)watch.push(hero);
+    const mo=new IntersectionObserver(es=>{es.forEach(e=>vis.set(e.target,e.isIntersecting));mbar.classList.toggle('show',![...vis.values()].some(Boolean))},{threshold:.15});
+    watch.forEach(w=>mo.observe(w));
+  }
+
+  /* ---------- Cuenta regresiva (diseño evento) ---------- */
+  document.querySelectorAll('[data-countdown]').forEach(cd=>{
+    const t=Date.parse(cd.dataset.countdown);
+    if(!t||t<Date.now()){cd.hidden=true;return}
+    const set=(k,v)=>{const el=cd.querySelector('[data-'+k+']');if(el)el.textContent=String(v).padStart(2,'0')};
+    const tick=()=>{let s=Math.max(0,Math.floor((t-Date.now())/1000));set('d',Math.floor(s/86400));s%=86400;set('h',Math.floor(s/3600));s%=3600;set('m',Math.floor(s/60));set('s',s%60)};
+    tick();setInterval(tick,1000);
+  });
+
+  /* ---------- Validación ---------- */
+  function validate(scope){
+    let ok=true;
+    scope.querySelectorAll('input[required],select[required]').forEach(f=>{
+      if(f.type==='radio'){
+        const group=scope.querySelectorAll('input[name="'+f.name+'"]');
+        const v=[...group].some(r=>r.checked);
+        const box=f.closest('.lf-opts,.lf-chips');box&&box.classList.toggle('bad',!v);
+        if(!v)ok=false;return;
+      }
+      const v=f.checkValidity();
+      const l=f.closest('label');l&&l.classList.toggle('bad',!v);
+      if(!v)ok=false;
+    });
+    return ok;
+  }
+
+  /* ---------- Formularios ---------- */
+  document.querySelectorAll('form.lf-form').forEach(form=>{
+    const err=form.querySelector('.lf-err');
+    const steps=[...form.querySelectorAll('.lf-step')];
+    const card=form.closest('.lf');
+    const bars=card?[...card.querySelectorAll('.lf-progress i')]:[];
+    const stepn=card&&card.querySelector('.lf-stepn');
+    let cur=0;
+    const show=i=>{
+      cur=i;steps.forEach((s,j)=>s.hidden=j!==i);
+      bars.forEach((b,j)=>b.classList.toggle('on',j<=i));
+      if(stepn)stepn.textContent='Paso '+(i+1)+' de '+steps.length;
+      if(err)err.hidden=true;
+    };
+    if(steps.length)show(0);
+    form.querySelectorAll('[data-next]').forEach(b=>b.addEventListener('click',()=>{
+      if(!validate(steps[cur])){if(err){err.textContent='Elige una opción para continuar.';err.hidden=false}return}
+      show(Math.min(cur+1,steps.length-1));
+      const f=steps[cur].querySelector('input[type=text],input[type=radio]');f&&f.focus({preventScroll:true});
+    }));
+    form.querySelectorAll('[data-back]').forEach(b=>b.addEventListener('click',()=>show(Math.max(cur-1,0))));
+
+    // Mensajes que responden a la preocupación elegida
+    form.querySelectorAll('input[data-calm]').forEach(r=>r.addEventListener('change',()=>{
+      const box=form.querySelector('.lf-calm');if(!box)return;
+      box.textContent=r.dataset.calm;box.classList.remove('on');void box.offsetWidth;box.classList.add('on');
+    }));
+    form.querySelectorAll('input,select').forEach(f=>f.addEventListener('input',()=>{f.closest('label')?.classList.remove('bad');f.closest('.lf-opts,.lf-chips')?.classList.remove('bad')}));
+
+    form.addEventListener('submit',async e=>{
+      e.preventDefault();
+      if(!validate(form)){
+        if(err){err.textContent='Revisa los campos marcados.';err.hidden=false}
+        // si el error está en un paso anterior, vuelve a él
+        if(steps.length){const i=steps.findIndex(s=>s.querySelector('.bad'));if(i>-1&&i!==cur)show(i)}
+        form.querySelector('.bad input,.bad select')?.focus();return;
+      }
+      const fd=Object.fromEntries(new FormData(form));
+      if(fd._hp){go(fd);return} // bot
+      delete fd._hp;
+      const btn=form.querySelector('[type=submit]');const label=btn.innerHTML;
+      btn.disabled=true;btn.textContent='Enviando…';
+      const lead=Object.assign({},fd,{
+        landing:form.dataset.landing,segmento:form.dataset.segmento,
+        variante:qs.get('v')||form.dataset.variante||'a',
+        objetivo_campana:form.dataset.objetivo||'',
+        pagina:location.origin+location.pathname,fecha:new Date().toISOString()
+      },attr);
+      try{
+        const jobs=[];
+        if(CFG.crm&&CFG.crm.endpoint){
+          const isForm=CFG.crm.format==='form';
+          jobs.push(fetch(CFG.crm.endpoint,{method:'POST',headers:Object.assign({'Content-Type':isForm?'application/x-www-form-urlencoded':'application/json','Accept':'application/json'},CFG.crm.headers||{}),body:isForm?new URLSearchParams(lead).toString():JSON.stringify(lead)})
+            .then(r=>{if(!r.ok)throw new Error('CRM '+r.status)}));
+        }else{
+          console.warn('[CIMAC] Sin endpoint de CRM (assets/js/lp-config.js): el lead no se envió.',lead);
+        }
+        if(CFG.emailCopy&&CFG.emailCopy.enabled&&CFG.emailCopy.to){
+          const mail=Object.assign({},lead,{_subject:'Nuevo lead · '+lead.segmento+' · '+lead.nombre,_replyto:lead.correo,_template:'table',_captcha:'false'});
+          if(CFG.emailCopy.cc)mail._cc=CFG.emailCopy.cc;
+          // la copia por correo no bloquea: si falla, el lead ya está en el CRM
+          jobs.push(fetch('https://formsubmit.co/ajax/'+CFG.emailCopy.to,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(mail)}).catch(()=>{}));
+        }
+        await Promise.all(jobs);
+        (window.dataLayer=window.dataLayer||[]).push({event:'generate_lead',lead_landing:lead.landing,lead_segmento:lead.segmento,lead_interes:lead.interes||'',lead_monto:lead.monto||'',lead_variante:lead.variante});
+        go(lead);
+      }catch(ex){
+        if(err){err.textContent='No pudimos enviar tus datos. Intenta de nuevo o escríbenos por WhatsApp.';err.hidden=false}
+        btn.disabled=false;btn.innerHTML=label;
+      }
+    });
+
+    function go(lead){
+      try{sessionStorage.setItem('cimac_lead',JSON.stringify({nombre:(lead.nombre||'').split(' ')[0],interes:lead.interes||''}))}catch(e){}
+      const v=qs.get('v');location.href=(form.dataset.thanks||'gracias/')+(v?'?v='+encodeURIComponent(v):'');
+    }
+  });
+
+  /* ---------- Página de gracias: personaliza con el nombre ---------- */
+  const tyName=document.querySelector('[data-ty-name]');
+  if(tyName){try{const l=JSON.parse(sessionStorage.getItem('cimac_lead')||'{}');if(l.nombre)tyName.textContent=', '+l.nombre;
+    document.querySelectorAll('[data-ty-if]').forEach(el=>{el.hidden=!!l.interes&&l.interes!==el.dataset.tyIf});
+    (window.dataLayer=window.dataLayer||[]).push({event:'lead_thankyou_view'});}catch(e){}}
+})();

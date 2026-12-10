@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,200;9..40,300;9..40,400;9..40,500;9..40,600&family=DM+Mono&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/css/styles.css?v=94">
-<link rel="stylesheet" href="../../assets/css/landing.css?v=4">
+<link rel="stylesheet" href="../../assets/css/landing.css?v=5">
 </head>
 <body class="lp">
 
@@ -21,7 +21,7 @@
     <span class="logo"><img src="../../assets/img/cimac-logo-blanco.png" alt="CIMAC Cartera Inmobiliaria" width="600" height="498"></span>
     <div class="lp-nav-r">
       <a class="tel" href="tel:5597243090">55 9724 3090</a>
-      <a href="#registro" class="btn btn-primary" data-goto-form>Reserva tu lugar</a>
+      <a href="#registro" class="btn btn-primary" data-goto-form>Habla con un asesor</a>
     </div>
   </div>
 </header>
@@ -35,25 +35,33 @@
   <div class="hero-shade"></div>
   <div class="wrap lp-hero">
     <div>
-      <span class="lp-tag"><i></i>Masterclass en vivo · febrero 2027</span>
+      <span class="lp-tag"><i></i>Un asesor te acompaña de principio a fin</span>
       <h1>Comienza a invertir en remates bancarios <em>con certeza.</em></h1>
       <p class="hero-sub">Sabes qué compras, cuándo regresa tu dinero y quién te acompaña.</p>
       <ul class="lp-checks"><li>Ves el expediente completo antes de firmar</li><li>Contrato ante notario</li><li>Retorno en un máximo de 18 meses</li></ul>
     </div>
     <div class="lf" id="registro">
       <div class="lf-head">
-        <h3>Empieza por entender cómo funciona</h3>
-        <p>Tres preguntas rápidas y un asesor te contacta.</p>
+        <h3>Habla con un asesor</h3>
+        <p>Cuéntanos qué buscas y te contactamos.</p>
         <div class="lf-progress" aria-hidden="true"><i></i><i></i><i></i></div>
         <p class="lf-stepn">Paso 1 de 3</p>
       </div>
-      <form class="lf-form" novalidate data-landing="invierte-con-certeza" data-segmento="Inversionista de certeza" data-objetivo="Masterclass / Asesor" data-thanks="gracias/">
+      <form class="lf-form" novalidate data-landing="invierte-con-certeza" data-segmento="Inversionista de certeza" data-objetivo="Hablar con un asesor" data-thanks="gracias/">
         <div class="lf-step">
-          <h4>¿Qué te gustaría hacer primero?</h4>
+          <h4>¿Qué es lo que más te preocupa al invertir?</h4>
           <div class="lf-opts">
-            <label class="lf-opt"><input type="radio" name="interes" value="Masterclass" required><span><span>Reservar mi lugar en la Masterclass<small>En vivo, febrero 2027. Un asesor te da seguimiento.</small></span></span></label>
-            <label class="lf-opt"><input type="radio" name="interes" value="Asesor"><span><span>Hablar con un asesor<small>Te llamamos o escribimos por WhatsApp.</small></span></span></label>
+            <label class="lf-opt"><input type="radio" name="preocupacion" value="Que sea un fraude" required data-calm="Por eso te mostramos los papeles antes de pedirte una firma, y el contrato se firma ante notario."><span>Que sea un fraude</span></label>
+            <label class="lf-opt"><input type="radio" name="preocupacion" value="Perder mi ahorro" data-calm="Tu inversión está ligada a un inmueble real que nosotros compramos primero, con nuestro capital."><span>Perder mi ahorro</span></label>
+            <label class="lf-opt"><input type="radio" name="preocupacion" value="Que los tiempos se alarguen" data-calm="Te decimos el plazo máximo al firmar y te informamos del avance en cada etapa."><span>Que los tiempos se alarguen</span></label>
+            <label class="lf-opt"><input type="radio" name="preocupacion" value="No entender lo legal" data-calm="Tu asesor te lo explica paso a paso, y 22 abogados especializados llevan el proceso."><span>No entender el proceso legal</span></label>
           </div>
+          <p class="lf-calm" aria-live="polite"></p>
+          <p class="lf-err" role="alert" hidden></p>
+          <div class="lf-nav"><button type="button" class="btn btn-primary" data-next>Continuar <span class="arrow">→</span></button></div>
+        </div>
+        <div class="lf-step" hidden>
+          <h4>¿Cómo te podemos ayudar mejor?</h4>
           <div class="lf-row"><label>¿Cuánto te gustaría invertir?
             <select name="monto" required>
               <option value="">Selecciona un rango</option>
@@ -64,23 +72,12 @@
               <option>Más de $5 millones</option>
             </select>
           </label></div>
-          <p class="lf-err" role="alert" hidden></p>
-          <div class="lf-nav"><button type="button" class="btn btn-primary" data-next>Continuar <span class="arrow">→</span></button></div>
-        </div>
-        <div class="lf-step" hidden>
-          <h4>¿Qué es lo que más te preocupa al invertir?</h4>
-          <div class="lf-opts">
-            <label class="lf-opt"><input type="radio" name="preocupacion" value="Que sea un fraude" required data-calm="Por eso te mostramos los papeles antes de pedirte una firma, y el contrato se firma ante notario."><span>Que sea un fraude</span></label>
-            <label class="lf-opt"><input type="radio" name="preocupacion" value="Perder mi ahorro" data-calm="Tu inversión está ligada a un inmueble real que nosotros compramos primero, con nuestro capital."><span>Perder mi ahorro</span></label>
-            <label class="lf-opt"><input type="radio" name="preocupacion" value="Que los tiempos se alarguen" data-calm="Te decimos el plazo máximo al firmar y te informamos del avance en cada etapa."><span>Que los tiempos se alarguen</span></label>
-            <label class="lf-opt"><input type="radio" name="preocupacion" value="No entender lo legal" data-calm="Para eso está la Masterclass y tu asesor: te explicamos todo antes de invertir."><span>No entender el proceso legal</span></label>
-          </div>
-          <p class="lf-calm" aria-live="polite"></p>
+          <fieldset class="lf-row lf-chips"><legend>¿Cómo prefieres que te contactemos?</legend><label><input type="radio" name="interes" value="WhatsApp" checked><span>WhatsApp</span></label><label><input type="radio" name="interes" value="Llamada"><span>Llamada</span></label></fieldset>
           <p class="lf-err" role="alert" hidden></p>
           <div class="lf-nav"><button type="button" class="btn lf-back" data-back aria-label="Regresar">←</button><button type="button" class="btn btn-primary" data-next>Continuar <span class="arrow">→</span></button></div>
         </div>
         <div class="lf-step" hidden>
-          <h4>¿A quién le escribimos?</h4>
+          <h4>¿A quién contactamos?</h4>
           <div class="lf-row"><label>Nombre completo<input name="nombre" type="text" autocomplete="name" required></label></div>
           <div class="lf-row two">
             <label>WhatsApp<input name="telefono" type="tel" autocomplete="tel" inputmode="tel" placeholder="10 dígitos" required pattern="[\d\s+\(\)\-]{10,}"></label>
@@ -89,7 +86,7 @@
           <input type="text" name="_hp" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
           <label class="lf-check"><input type="checkbox" name="privacidad" value="Sí" required><span>Acepto el <a href="#" target="_blank" rel="noopener">aviso de privacidad</a> y que un asesor de CIMAC me contacte.</span></label>
           <p class="lf-err" role="alert" hidden></p>
-          <div class="lf-nav"><button type="button" class="btn lf-back" data-back aria-label="Regresar">←</button><button type="submit" class="btn btn-primary lf-send">Enviar <span class="arrow">→</span></button></div>
+          <div class="lf-nav"><button type="button" class="btn lf-back" data-back aria-label="Regresar">←</button><button type="submit" class="btn btn-primary lf-send">Quiero hablar con un asesor <span class="arrow">→</span></button></div>
         </div>
         <p class="lf-safe"><svg viewBox="0 0 16 16" fill="none"><rect x="3" y="7" width="10" height="7" rx="1.5" stroke="#97A3B6"/><path d="M5.5 7V5a2.5 2.5 0 015 0v2" stroke="#97A3B6"/></svg>Tus datos solo los usa CIMAC para contactarte.</p>
       </form>
@@ -128,14 +125,31 @@
     <div class="trio trio-wide reveal"><div><h3>1. Compramos primero</h3><p>Con nuestro capital, y solo lo que pasa un protocolo de 14 puntos.</p></div><div><h3>2. Resolvemos lo difícil</h3><p>22 abogados especializados llevan el juicio, la posesión y la regularización.</p></div><div><h3>3. Recibes tu retorno</h3><p>Al venderse el inmueble, en un máximo de 18 meses desde la firma.</p></div></div>
   </div>
 </section>
+<!-- CARTERAS (bancos y fondos) -->
+<section class="lp-banks">
+  <div class="wrap">
+    <div class="lp-sec-head reveal">
+      <div><p class="eyebrow">De quién compramos</p><h2>Compramos activos de las mejores carteras de México.</h2></div>
+      <p class="lead">Adquirimos cartera hipotecaria de bancos, fondos y administradoras, como Santander, BBVA y Fortress, a quien compramos 400 activos en una sola operación.</p>
+    </div>
+    <div class="logo-row reveal">
+      <div class="logo-slot"><img src="../../assets/img/logos/web/santander.png" alt="Santander" style="width:calc(122px*var(--ps));height:calc(21px*var(--ps))"></div>
+      <div class="logo-slot"><img src="../../assets/img/logos/web/bbva.png" alt="BBVA" style="width:calc(93px*var(--ps));height:calc(28px*var(--ps))"></div>
+      <div class="logo-slot"><img src="../../assets/img/logos/web/fortress.png" alt="Fortress" style="width:calc(60px*var(--ps));height:calc(73px*var(--ps))"></div>
+      <div class="logo-slot"><img src="../../assets/img/logos/web/pendulum.png" alt="Pendulum Associates" style="width:calc(97px*var(--ps));height:calc(46px*var(--ps))"></div>
+      <div class="logo-slot"><img src="../../assets/img/logos/web/adamantine.png" alt="Adamantine" style="width:calc(123px*var(--ps));height:calc(21px*var(--ps))"></div>
+      <div class="logo-slot"><img src="../../assets/img/logos/web/secorse.png" alt="Secorse" style="width:calc(125px*var(--ps));height:calc(21px*var(--ps))"></div>
+    </div>
+  </div>
+</section>
 <!-- DESEO -->
 <section class="case" id="caso">
   <div class="wrap">
     <div class="reveal">
       <p class="eyebrow">Un caso con números</p>
       <h2>Tu ahorro, ligado a un inmueble real.</h2>
-      <ul class="lp-why"><li><h3>¿Y si es un fraude?</h3><p>Revisas los papeles antes de firmar, incluso con tu propio abogado.</p></li><li><h3>¿Y si pierdo mi ahorro?</h3><p>Toda inversión tiene riesgos, y te los explicamos antes. Detrás de la tuya hay un inmueble que nosotros compramos primero.</p></li><li><h3>¿Y si se alarga?</h3><p>El plazo máximo queda claro al firmar y te informamos cada avance.</p></li></ul>
-      <a href="#registro" class="btn btn-primary" data-goto-form>Reserva tu lugar <span class="arrow">→</span></a>
+      <ul class="lp-why"><li><h3>¿Y si es un fraude?</h3><p>Te mostramos los papeles antes de pedirte una firma, y el contrato se firma ante notario.</p></li><li><h3>¿Y si pierdo mi ahorro?</h3><p>Toda inversión tiene riesgos, y te los explicamos antes. Detrás de la tuya hay un inmueble que nosotros compramos primero.</p></li><li><h3>¿Y si se alarga?</h3><p>El plazo máximo queda claro al firmar y te informamos cada avance.</p></li></ul>
+      <a href="#registro" class="btn btn-primary" data-goto-form>Habla con un asesor <span class="arrow">→</span></a>
     </div>
     <div class="reveal">
       <div class="case-card">
@@ -155,18 +169,47 @@
     </div>
   </div>
 </section>
+<!-- EN MEDIOS -->
+<section class="lp-media">
+  <div class="wrap">
+    <div class="lp-sec-head reveal">
+      <div><p class="eyebrow">CIMAC en medios</p><h2>Damos la cara en los medios.</h2></div>
+      <p class="lead">En 2025 tuvimos 12 apariciones en Grupo Imagen. Escucha cómo explicamos los remates bancarios antes de hablar con nosotros.</p>
+    </div>
+    <div class="lp-vids reveal"><button type="button" class="lp-vid" data-yt="CKY1Bu9vTZs" aria-label="Ver video: Entrevista: inversiones inmobiliarias con Karim Goudiaby">
+        <span class="pr-img"><img src="../../assets/img/prensa/yt-CKY1Bu9vTZs.jpg" alt="" loading="lazy" width="480" height="270"><span class="pr-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></span>
+        <b>Entrevista: inversiones inmobiliarias con Karim Goudiaby</b><small>Grupo Imagen · enero 2025</small>
+      </button><button type="button" class="lp-vid" data-yt="b1cBv2n0b2g" aria-label="Ver video: CIMAC en Grupo Imagen">
+        <span class="pr-img"><img src="../../assets/img/prensa/yt-b1cBv2n0b2g.jpg" alt="" loading="lazy" width="480" height="270"><span class="pr-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></span>
+        <b>CIMAC en Grupo Imagen</b><small>Grupo Imagen · abril 2025</small>
+      </button><button type="button" class="lp-vid" data-yt="sImUneN07AM" aria-label="Ver video: Programa especial de remates">
+        <span class="pr-img"><img src="../../assets/img/prensa/yt-sImUneN07AM.jpg" alt="" loading="lazy" width="480" height="270"><span class="pr-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></span>
+        <b>Programa especial de remates</b><small>Grupo Imagen · abril 2025 · 1 hora</small>
+      </button></div>
+    <div class="lp-notas reveal"><a class="lp-nota" href="https://www.milenio.com/negocios/emprendedores/una-de-las-mejores-inversiones-del-2023" target="_blank" rel="noopener">
+        <span class="pr-logo"><img src="../../assets/img/logos/medios/milenio.png" alt="Milenio" style="height:22px;width:120px" loading="lazy"></span>
+        <span class="t">El experto en real estate Miguel Álvarez del Castillo explica cómo funciona la inversión en remates.</span><small>Mayo 2023</small>
+      </a><a class="lp-nota" href="https://www.eluniversalpuebla.com.mx/entrevistas/asi-es-miguel-alvarez-del-castillo-el-empresario-que-ensena-invertir-en-inmuebles-y/" target="_blank" rel="noopener">
+        <span class="pr-logo"><img src="../../assets/img/logos/medios/eluniversal.png" alt="El Universal Puebla" style="height:27px;width:90px" loading="lazy"></span>
+        <span class="t">Así es Miguel Álvarez del Castillo, el empresario que enseña a invertir en inmuebles.</span><small>Enero 2023</small>
+      </a><a class="lp-nota" href="https://forbescentroamerica.com/2025/10/09/mexico-y-centroamerica-ante-el-riesgo-de-una-burbuja-inmobiliaria-global-mito-inminente-o-amenaza-latente/" target="_blank" rel="noopener">
+        <span class="pr-logo"><img src="../../assets/img/logos/medios/forbescentroamerica.png" alt="Forbes Centroamérica" style="height:27px;width:88px" loading="lazy"></span>
+        <span class="t">México y Centroamérica ante el riesgo de una burbuja inmobiliaria global.</span><small>Octubre 2025</small>
+      </a></div>
+  </div>
+</section>
 <!-- ACCIÓN -->
 <section class="lp-close on-dark">
   <div class="wrap">
     <div class="reveal">
-      <p class="eyebrow">Masterclass CIMAC · febrero 2027</p>
-      <h2>Primero entiende cómo funciona. Después decides.</h2>
-      <p class="lead">Aparta tu lugar en la Masterclass o pide que te llame un asesor.</p>
+      <p class="eyebrow">Da el primer paso</p>
+      <h2>Resuelve tus dudas con un asesor.</h2>
+      <p class="lead">Pregunta lo que quieras. Te explicamos cómo funciona y qué opciones hay para tu monto, sin compromiso de invertir.</p>
       <div class="contact-row"><a href="tel:5597243090">55 9724 3090</a><a href="https://wa.link/ek17t0" target="_blank" rel="noopener">WhatsApp</a></div>
     </div>
     <div class="reveal"><div class="lf">
-      <div class="lf-head"><h3>Reserva tu lugar</h3><p>Te confirmamos fecha y hora por WhatsApp.</p></div>
-      <form class="lf-form" novalidate data-landing="invierte-con-certeza" data-segmento="Inversionista de certeza" data-objetivo="Masterclass / Asesor" data-thanks="gracias/">
+      <div class="lf-head"><h3>Habla con un asesor</h3><p>Te contactamos por el medio que prefieras.</p></div>
+      <form class="lf-form" novalidate data-landing="invierte-con-certeza" data-segmento="Inversionista de certeza" data-objetivo="Hablar con un asesor" data-thanks="gracias/">
         <div class="lf-row"><label>Nombre completo<input name="nombre" type="text" autocomplete="name" required></label></div>
         <div class="lf-row two">
           <label>WhatsApp<input name="telefono" type="tel" autocomplete="tel" inputmode="tel" placeholder="10 dígitos" required pattern="[\d\s+\(\)\-]{10,}"></label>
@@ -182,12 +225,12 @@
               <option>Más de $5 millones</option>
             </select>
           </label></div>
-        <fieldset class="lf-row lf-chips"><legend>¿Qué prefieres?</legend><label><input type="radio" name="interes" value="Masterclass" checked><span>Masterclass</span></label><label><input type="radio" name="interes" value="Asesor"><span>Asesor</span></label></fieldset>
+        <fieldset class="lf-row lf-chips"><legend>¿Cómo prefieres que te contactemos?</legend><label><input type="radio" name="interes" value="WhatsApp" checked><span>WhatsApp</span></label><label><input type="radio" name="interes" value="Llamada"><span>Llamada</span></label></fieldset>
         
         <input type="text" name="_hp" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <label class="lf-check"><input type="checkbox" name="privacidad" value="Sí" required><span>Acepto el <a href="#" target="_blank" rel="noopener">aviso de privacidad</a> y que un asesor de CIMAC me contacte.</span></label>
         <p class="lf-err" role="alert" hidden></p>
-        <button type="submit" class="btn btn-primary lf-send">Quiero mi lugar <span class="arrow">→</span></button>
+        <button type="submit" class="btn btn-primary lf-send">Quiero hablar con un asesor <span class="arrow">→</span></button>
         <p class="lf-safe"><svg viewBox="0 0 16 16" fill="none"><rect x="3" y="7" width="10" height="7" rx="1.5" stroke="#97A3B6"/><path d="M5.5 7V5a2.5 2.5 0 015 0v2" stroke="#97A3B6"/></svg>Tus datos solo los usa CIMAC para contactarte.</p>
       </form>
     </div></div>
@@ -205,11 +248,11 @@
 </footer>
 
 <div class="mbar">
-  <a href="#registro" class="btn btn-primary" data-goto-form>Reserva tu lugar <span class="arrow">→</span></a>
+  <a href="#registro" class="btn btn-primary" data-goto-form>Habla con un asesor <span class="arrow">→</span></a>
   <a href="https://wa.link/ek17t0" target="_blank" rel="noopener" class="btn btn-wa" aria-label="WhatsApp"><svg class="wa-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.2c0-.1-.2-.2-.5-.3z"/></svg></a>
 </div>
 
 <script src="../../assets/js/lp-config.js?v=3"></script>
-<script src="../../assets/js/landing.js?v=3"></script>
+<script src="../../assets/js/landing.js?v=4"></script>
 </body>
 </html>

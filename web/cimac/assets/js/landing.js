@@ -43,6 +43,20 @@
     }));
   });
 
+  /* ---------- Entrevistas: el video se reproduce aquí mismo, sin sacar a la persona de la página ---------- */
+  document.querySelectorAll('.lp-vid[data-yt]').forEach(b=>b.addEventListener('click',()=>{
+    const box=b.querySelector('.pr-img');if(!box||box.querySelector('iframe'))return;
+    // solo un video a la vez
+    document.querySelectorAll('.lp-vid iframe').forEach(f=>{const p=f.parentNode;p.innerHTML=p.dataset.poster||''});
+    box.dataset.poster=box.innerHTML;
+    const f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0&playsinline=1';
+    f.title=b.getAttribute('aria-label')||'Video';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
+    f.referrerPolicy='strict-origin-when-cross-origin';
+    box.innerHTML='';box.appendChild(f);
+    (window.dataLayer=window.dataLayer||[]).push({event:'video_play',video_id:b.dataset.yt});
+  }));
+
   /* ---------- Cuenta regresiva (diseño evento) ---------- */
   document.querySelectorAll('[data-countdown]').forEach(cd=>{
     const t=Date.parse(cd.dataset.countdown);

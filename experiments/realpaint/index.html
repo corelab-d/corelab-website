@@ -49,13 +49,14 @@ input[type=range]{width:100%;height:36px;margin:0;accent-color:#d8d8d6}
 <style>
 #start{position:relative;min-height:calc(100svh - 64px);display:flex;align-items:flex-end;overflow:hidden}
 #hero{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
-#start::after{content:"";position:absolute;inset:0;background:linear-gradient(#0d0d0d1a,#0d0d0d33 18%,#0d0d0dc7 40%,#0d0d0df2 74%)}
-#start>div{position:relative;z-index:1;padding:24px 24px max(40px,env(safe-area-inset-bottom));width:100%;max-width:1280px;margin:0 auto}
+/* Foto partida: un tramo limpio y otro con negro transparente, donde va el texto. */
+#start>div{position:relative;z-index:1;padding:20px 24px max(20px,env(safe-area-inset-bottom));width:100%;background:#0d0d0dc4}
 h1{font-size:clamp(37px,5vw,62px);margin:18px 0 20px}
 #start p.soft{color:#cfcfcd;max-width:44ch}
 #with{margin:24px 0 8px;color:#cfcfcd}.st{max-width:320px}
 #cta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px}
-@media(min-width:861px){#start>div{padding:48px 48px 72px}#nav{padding:0 48px}#start::after{background:linear-gradient(90deg,#0d0d0deb,#0d0d0dc7 32%,#0d0d0d00 66%),linear-gradient(#0d0d0d1a 50%,#0d0d0db3)}}
+@media(min-width:861px){#start{align-items:stretch}#start>div{padding:48px 48px 72px;width:max(440px,42%);display:flex;flex-direction:column;justify-content:flex-end}#start .st{width:320px}#nav{padding:0 48px}}
+@media(max-width:860px){h1{font-size:34px;margin:8px 0 10px}#start p.soft{font-size:15px;line-height:1.5}#with{margin:14px 0 6px}#cta{margin-top:14px}}
 </style>
 <section id="start">
   <img id="hero" src="portada.webp" width="512" height="512" alt="">

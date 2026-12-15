@@ -1704,3 +1704,13 @@
     .am-row.two{grid-template-columns:1fr}
   }
   .am{margin:auto;position:fixed;inset:0;height:fit-content}
+
+/* v97 · correcciones de CIMAC: nota de tiempos aproximados y 7 cifras centradas */
+  .time-note{font-size:14px;color:var(--text-soft);margin:20px 0 0}
+  .conviccion .stats{display:flex;flex-wrap:wrap;justify-content:center}
+  .conviccion .stats > div{flex:0 0 25%}
+  @media(max-width:900px){.conviccion .stats > div{flex-basis:50%}}
+  .on-dark .time-note{color:rgba(255,255,255,.72);margin-top:12px}
+  .hero .lead:has(+ .time-note){margin-bottom:0}
+  .hero .lead + .time-note{margin-bottom:34px}
+  @media(max-width:1000px){.lp-hero .time-note{display:none}}

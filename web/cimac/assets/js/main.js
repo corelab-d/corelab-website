@@ -17,9 +17,9 @@
 
   // ===== Modal "Agenda una asesoría" =====
   // Envío por correo vía FormSubmit (sin servidor). Destinatario principal + copia.
-  // La primera solicitud dispara un correo de activación a rjennifer@… que hay que confirmar una sola vez.
-  const ASESORIA_ENDPOINT='https://formsubmit.co/ajax/rjennifer@cimaccarterainmobiliaria.com';
-  const ASESORIA_CC='hola@corelab.mx';
+  // La primera solicitud dispara un correo de activación a leads.corelab@gmail.com que hay que confirmar una sola vez.
+  const ASESORIA_ENDPOINT='https://formsubmit.co/ajax/leads.corelab@gmail.com';
+  const ASESORIA_CC='rjennifer@cimaccarterainmobiliaria.com';
   (function(){
     const html=`
 <dialog class="am" id="asesoriaModal" aria-labelledby="amTitle">

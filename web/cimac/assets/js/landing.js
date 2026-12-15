@@ -107,7 +107,7 @@
 
   /* ---------- Formularios ---------- */
   document.querySelectorAll('form.lf-form').forEach(form=>{
-    const err=form.querySelector('.lf-err');
+    let err=form.querySelector('.lf-err');
     const steps=[...form.querySelectorAll('.lf-step')];
     const card=form.closest('.lf');
     const bars=card?[...card.querySelectorAll('.lf-progress i')]:[];
@@ -117,6 +117,7 @@
       cur=i;steps.forEach((s,j)=>s.hidden=j!==i);
       bars.forEach((b,j)=>b.classList.toggle('on',j<=i));
       if(stepn)stepn.textContent='Paso '+(i+1)+' de '+steps.length;
+      err=(steps[i]&&steps[i].querySelector('.lf-err'))||err; // el aviso del paso visible
       if(err)err.hidden=true;
     };
     if(steps.length)show(0);
@@ -139,7 +140,7 @@
       if(!validate(form)){
         if(err){err.textContent='Revisa los campos marcados.';err.hidden=false}
         // si el error está en un paso anterior, vuelve a él
-        if(steps.length){const i=steps.findIndex(s=>s.querySelector('.bad'));if(i>-1&&i!==cur)show(i)}
+        if(steps.length){const i=steps.findIndex(s=>s.querySelector('.bad'));if(i>-1&&i!==cur){show(i);if(err){err.textContent='Revisa los campos marcados.';err.hidden=false}}}
         form.querySelector('.bad input,.bad select')?.focus();return;
       }
       const fd=Object.fromEntries(new FormData(form));
@@ -155,18 +156,21 @@
       },attr);
       try{
         const jobs=[];
-        if(CFG.crm&&CFG.crm.endpoint){
+        const hasCrm=!!(CFG.crm&&CFG.crm.endpoint), hasMail=!!(CFG.emailCopy&&CFG.emailCopy.enabled&&CFG.emailCopy.to);
+        if(hasCrm){
           const isForm=CFG.crm.format==='form';
           jobs.push(fetch(CFG.crm.endpoint,{method:'POST',headers:Object.assign({'Content-Type':isForm?'application/x-www-form-urlencoded':'application/json','Accept':'application/json'},CFG.crm.headers||{}),body:isForm?new URLSearchParams(lead).toString():JSON.stringify(lead)})
             .then(r=>{if(!r.ok)throw new Error('CRM '+r.status)}));
-        }else{
-          console.warn('[CIMAC] Sin endpoint de CRM (assets/js/lp-config.js): el lead no se envió.',lead);
+        }else if(!hasMail){
+          console.warn('[CIMAC] Sin CRM ni correo (assets/js/lp-config.js): el lead no se envió.',lead);
         }
-        if(CFG.emailCopy&&CFG.emailCopy.enabled&&CFG.emailCopy.to){
+        if(hasMail){
           const mail=Object.assign({},lead,{_subject:'Nuevo lead · '+lead.segmento+' · '+lead.nombre,_replyto:lead.correo,_template:'table',_captcha:'false'});
           if(CFG.emailCopy.cc)mail._cc=CFG.emailCopy.cc;
-          // la copia por correo no bloquea: si falla, el lead ya está en el CRM
-          jobs.push(fetch('https://formsubmit.co/ajax/'+CFG.emailCopy.to,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(mail)}).catch(()=>{}));
+          // con CRM el correo es solo copia y no bloquea; sin CRM es el único destino y un fallo debe verse
+          const send=fetch('https://formsubmit.co/ajax/'+CFG.emailCopy.to,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(mail)})
+            .then(async r=>{const j=await r.json().catch(()=>({}));if(!r.ok||j.success==='false'||j.success===false)throw new Error('Correo: '+(j.message||r.status))});
+          jobs.push(hasCrm?send.catch(()=>{}):send);
         }
         await Promise.all(jobs);
         (window.dataLayer=window.dataLayer||[]).push({event:'generate_lead',lead_landing:lead.landing,lead_segmento:lead.segmento,lead_interes:lead.interes||'',lead_monto:lead.monto||'',lead_variante:lead.variante});

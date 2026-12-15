@@ -264,3 +264,31 @@ html{scroll-padding-top:96px}
   .lp-nota{padding:18px 20px}
   .lp-nota .t{font-size:15px;margin:8px 0 6px}
 }
+
+/* ---------- v5 · conversiones por segmento ---------- */
+.lf-tabs{border:0;padding:0;margin:0 0 18px;display:flex;gap:4px;background:#F4F6FA;border-radius:12px;padding:4px}
+.lf-tabs legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.lf .lf-tabs label{flex:1 1 auto;cursor:pointer;text-align:center}
+.lf-tabs input{position:absolute;opacity:0;pointer-events:none}
+.lf-tabs span{display:block;padding:10px 8px;border-radius:9px;font-size:14px;font-weight:500;line-height:1.2;color:var(--text-soft);transition:background .2s,color .2s,box-shadow .2s}
+.lf-tabs input:checked+span{background:#fff;color:var(--bright);box-shadow:0 2px 8px rgba(23,35,61,.12)}
+.lf-tabs input:focus-visible+span{box-shadow:0 0 0 3px rgba(48,90,191,.3)}
+.lp-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:16px 26px}
+.lp-link{font-size:16px;font-weight:500;color:var(--bright);text-decoration:underline;text-underline-offset:4px}
+.lp-goals{display:grid;gap:12px;margin:30px 0 28px;max-width:520px}
+.lp-goal{display:block;text-align:left;font:inherit;color:#fff;cursor:pointer;padding:18px 22px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.16);transition:background .2s,border-color .2s}
+.lp-goal:hover{background:rgba(255,255,255,.09)}
+.lp-goal b{display:block;font-size:18px;font-weight:500}
+.lp-goal span{display:block;font-size:15px;line-height:1.45;color:rgba(244,246,250,.75);margin-top:4px}
+.lp-goal[aria-pressed=true]{background:var(--bright);border-color:var(--bright)}
+.lp-goal[aria-pressed=true] span{color:rgba(255,255,255,.9)}
+.lp-goal:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+.lp .case-result b{white-space:nowrap}
+@media (max-width:640px){
+  .lf-tabs span{font-size:13.5px;padding:10px 4px}
+  .lp .case-result b{font-size:30px}
+  .lp .case-rows b{font-size:19px}
+  .lp-ctas{margin-top:20px}
+  .lp-goals{margin:22px 0}
+  .lp-goal{padding:15px 18px}
+}

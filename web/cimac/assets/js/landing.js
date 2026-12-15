@@ -14,9 +14,31 @@
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
   document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
+  /* ---------- Conversión elegida (Masterclass, webinar, asesor…): cambia título y botón de los formularios ----------
+     La elige la persona, un botón con data-goal, o el anuncio con ?cta=webinar */
+  function setGoal(key){
+    let on=null;
+    document.querySelectorAll('.lf-tabs input').forEach(r=>{if(r.dataset.key===key){r.checked=true;on=r}});
+    if(!on)return;
+    const d=on.dataset;
+    document.querySelectorAll('.lf').forEach(c=>{
+      if(!c.querySelector('.lf-tabs'))return;
+      c.querySelector('.lf-head h3').textContent=d.h;c.querySelector('.lf-head p').textContent=d.p;
+      const l=c.querySelector('[data-btn-label]');if(l)l.textContent=d.btn;
+    });
+    document.querySelectorAll('[data-main-cta]').forEach(e=>e.textContent=d.btn);
+    document.querySelectorAll('.lp-goal').forEach(b=>b.setAttribute('aria-pressed',b.dataset.goal===key));
+  }
+  document.querySelectorAll('.lf-tabs input').forEach(r=>r.addEventListener('change',()=>setGoal(r.dataset.key)));
+  {
+    const first=document.querySelector('.lf-tabs input:checked');
+    if(first){setGoal(first.dataset.key);const q=(qs.get('cta')||'').toLowerCase();if(q)setGoal(q)}
+  }
+
   /* ---------- Botones que llevan al formulario ---------- */
   document.querySelectorAll('[data-goto-form]').forEach(b=>b.addEventListener('click',e=>{
     e.preventDefault();
+    if(b.dataset.goal)setGoal(b.dataset.goal);
     const forms=[...document.querySelectorAll('.lf')];
     // el formulario más cercano a donde está la persona
     const mid=innerHeight/2;

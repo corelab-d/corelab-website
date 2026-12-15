@@ -48,17 +48,17 @@ input[type=range]{width:100%;height:36px;margin:0;accent-color:#d8d8d6}
 
 <style>
 #start{position:relative;min-height:calc(100svh - 64px);display:flex;align-items:flex-end;overflow:hidden}
-#hero{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:20% 30%}
-#start::after{content:"";position:absolute;inset:0;background:linear-gradient(#0d0d0d33,#0d0d0d80 40%,#0d0d0df2 74%)}
+#hero{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+#start::after{content:"";position:absolute;inset:0;background:linear-gradient(#0d0d0d1a,#0d0d0d33 18%,#0d0d0dc7 40%,#0d0d0df2 74%)}
 #start>div{position:relative;z-index:1;padding:24px 24px max(40px,env(safe-area-inset-bottom));width:100%;max-width:1280px;margin:0 auto}
 h1{font-size:clamp(37px,5vw,62px);margin:18px 0 20px}
 #start p.soft{color:#cfcfcd;max-width:44ch}
 #with{margin:24px 0 8px;color:#cfcfcd}.st{max-width:320px}
 #cta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px}
-@media(min-width:861px){#start>div{padding:48px 48px 72px}#hero{object-position:50% 30%;transform:scaleX(-1)}#nav{padding:0 48px}#start::after{background:linear-gradient(#0d0d0d33,#0d0d0de6 92%)}}
+@media(min-width:861px){#start>div{padding:48px 48px 72px}#nav{padding:0 48px}#start::after{background:linear-gradient(90deg,#0d0d0deb,#0d0d0dc7 32%,#0d0d0d00 66%),linear-gradient(#0d0d0d1a 50%,#0d0d0db3)}}
 </style>
 <section id="start">
-  <canvas id="hero" width="1800" height="1280" aria-hidden="true"></canvas>
+  <img id="hero" src="portada.webp" width="512" height="512" alt="">
   <div><p class="eb">Experimento 01 · Color</p><h1>De una foto<br>a <em>tu paleta.</em></h1><p class="soft">Toca cualquier color y te decimos cuántas partes mezclar de cada tubo.</p>
   <p class="lb" id="with">¿Con qué vas a pintar?</p><div class="br st" role="group" aria-label="Tipo de pintura"><button data-b="politec">Acrílico<small>Politec</small></button><button data-b="winton">Óleo<small>Winton</small></button></div>
   <div id="cta"><button class="y" id="up">Subir foto</button><button class="q" id="demo">Ver ejemplo →</button><button class="q" id="cont" hidden>Continuar la última →</button></div></div>
@@ -284,7 +284,6 @@ $('forget').onclick=()=>{put('mezclas2',null);mine=false;$('cont').hidden=true;t
 $('mx').value=S.mx;$('mx').onchange=()=>{S.mx=+$('mx').value;save();redo()};
 $('w').value=S.sz.w;$('h').value=S.sz.h;for(const i of['w','h','k','cov'])$(i).oninput=()=>{S.sz={w:+$('w').value||50,h:+$('h').value||70};save();ml()};
 $('copy').onclick=async()=>{const T=tubes(),t=real().map(c=>hex(c.rgb).toUpperCase()+': '+c.r.pct.map((p,j)=>[p,j]).filter(v=>v[0]).sort((a,b)=>b[0]-a[0]).map(([p,j])=>c.r.parts[j]+' de '+T[j].n+' ('+p+'%)').join(' + ')).join('\n');try{await navigator.clipboard.writeText(t);$('copy').textContent='Copiado'}catch(e){$('copy').textContent='No se pudo copiar'}setTimeout(()=>$('copy').textContent='Copiar recetas',1800)};
-{const h=$('hero'),c=h.getContext('2d');example(c,h,2);const d=c.getImageData(0,0,h.width,h.height),a=d.data;for(let i=0;i<a.length;i+=4){const r=a[i],g=a[i+1],b=a[i+2];if(r>200&&g>145&&b<80)continue;const v=(.3*r+.59*g+.11*b)*.72;a[i]=a[i+1]=a[i+2]=v}c.putImageData(d,0,0)}
 tub();defaults();
 }
 </script>

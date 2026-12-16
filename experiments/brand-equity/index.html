@@ -385,6 +385,14 @@ function drawBranches(){
   $('br').children[0].textContent=`Sucursales encontradas en Google Maps (${g.br.filter(x=>x.on).length} de ${g.br.length})`;
   $('br').children[2].innerHTML=g.br.map((x,i)=>`<label><input type="checkbox" data-br="${i}"${x.on?' checked':''}><span>${esc(x.name)}<small>${esc(x.address)} · ${x.rating==null?'sin calificación':esc(x.rating)+' ★'} · ${nf.format(x.reviews)} reseñas</small></span></label>`).join('');
 }
+async function fillCaptures(brands){                          // datos ya investigados con fuente; nunca pisa lo que escribiste
+  let any=false;
+  for(const b of brands){
+    const r=await post('captures',code,{name:b.name}).catch(()=>null),j=r&&r.ok?await r.json().catch(()=>null):null;
+    for(const [k,c] of Object.entries(j&&j.captures||{}))if(['s0','s1','sent','prof'].includes(k)&&b.d[k].s!=='you'){b.d[k]=f(c.v,c.s,c.u,c.t);any=true}
+  }
+  if(any){drawRes();drawForm();save()}
+}
 let busy=false;
 async function enrich(brands){
   if(busy||!brands.length)return;
@@ -430,7 +438,7 @@ $('pick').addEventListener('submit',e=>{
   e.preventDefault();if(busy)return;const a=$('m1').value,b=$('m2').value;
   if(!norm(a)){$('m1').focus();return}
   S.sel=[pick(a)];if(norm(b)&&norm(b)!==norm(a))S.sel.push(pick(b));
-  S.tab=0;status('');all();save();enrich(pending());if(document.activeElement)document.activeElement.blur();
+  S.tab=0;status('');all();save();fillCaptures(S.sel.map(i=>S.lib[i]));enrich(pending());if(document.activeElement)document.activeElement.blur();
   ($('st').hidden?$('res'):$('st')).scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 });
 document.addEventListener('input',e=>{

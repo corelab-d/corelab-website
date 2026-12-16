@@ -122,7 +122,7 @@ footer{border-top:1px solid #333;padding:24px;color:var(--soft);font-size:14px;d
     <button class="go" id="go">Analizar</button><datalist id="lib"></datalist>
   </form>
   <div class="tabs"><p class="lb" style="margin-bottom:8px">Industria</p><div class="seg" id="ind" role="group" aria-label="Industria"></div><p class="src" id="indnote" style="margin-top:8px"></p></div>
-  <p class="note"><span><span class="dot d-ver"></span> Dato con fuente · <span class="dot d-est"></span> Supuesto inicial · <span class="dot d-you"></span> Capturado por ti. Lo que no tiene dato no cuenta en el índice.</span></p>
+  <p class="note"><span><span class="dot d-ver"></span> Dato con fuente · <span class="dot d-est"></span> Estimado · <span class="dot d-you"></span> Capturado por ti. Lo que no tiene dato no cuenta en el índice.</span></p>
 
   <p class="note" id="st" role="status" hidden></p>
   <div class="vs" id="res"></div>
@@ -132,7 +132,7 @@ footer{border-top:1px solid #333;padding:24px;color:var(--soft);font-size:14px;d
 <section id="datos">
   <p class="eb">Datos de entrada</p>
   <h2 id="ftitle"></h2>
-  <p class="lead">Google Maps se llena solo al analizar. Lo demás búscalo en cada fuente y escríbelo aquí; el resultado cambia al momento. Se guarda solo en tu navegador.</p>
+  <p class="lead">Google Maps, sucursales y ticket se llenan solos al analizar. Lo demás búscalo en cada fuente y escríbelo aquí; el resultado cambia al momento. Se guarda solo en tu navegador.</p>
   <div class="tabs"><div class="seg" id="bt" role="group" aria-label="Marca"></div></div>
   <div class="grid" id="form"></div>
   <details id="br" hidden><summary></summary><p class="src">Quita las que no sean de la marca; los datos se recalculan.</p><div></div></details>
@@ -160,7 +160,7 @@ m reseñas que "pesa" el promedio</code></li>
     <li><h3>Velocidad</h3><p>Qué tan rápido crece la conversación. Las reseñas de los últimos 12 meses contra las acumuladas antes. Es el termómetro que llega antes que las ventas.</p></li>
     <li><h3>Conversación</h3><p>Alcance en redes (seguidores de Instagram y TikTok) y el tono de lo que dicen sin que se lo pidan: el porcentaje de menciones positivas.</p></li>
     <li><h3>Confianza</h3><p>Quejas formales en el Buró Comercial de Profeco por sucursal. Quien se toma la molestia de quejarse ahí manda una señal fuerte.</p></li>
-    <li><h3>Precio premium</h3><p>Cuánto más cobra la marca que el promedio de su categoría. Una marca fuerte cobra más por el mismo corte.</p></li>
+    <li><h3>Precio premium</h3><p>Cuánto más cobra la marca que lugares del mismo tipo en su zona. Una marca fuerte cobra más por el mismo corte.</p></li>
     <li><h3>Índice</h3><p>Promedio ponderado de los seis componentes, de 0 a 100. Los pesos cambian por industria. Si falta un componente, su peso se reparte entre los demás y el análisis se marca como preliminar.</p></li>
     <li><h3>Valor en pesos</h3><p>El índice fija la regalía que pagaría alguien por esa marca. Se aplica a las ventas, se quita la parte de sistema y los impuestos, y se trae a valor presente.</p><code>regalía = mín + (máx − mín) · índice/100
 ahorro = ventas · regalía · %marca · (1 − ISR)
@@ -194,7 +194,7 @@ const COMP=[['q','Calidad con respaldo'],['vol','Volumen'],['vel','Velocidad'],[
 const f=(v,s='est',u,t)=>({v,s,u,t});
 const KEYS=['units','sales','ticket',...IND.rest.srcs.flatMap(s=>[s.k+'_r',s.k+'_v',s.k+'_n']),'s0','s1','sent','prof'];
 const brand=name=>({name,sub:'',d:Object.fromEntries(KEYS.map(k=>[k,f('','')]))});
-const ASEED=()=>({ref:f(600),rmin:f(2),rmax:f(9),share:f(60),tax:f(30),r:f(14),g:f(3)});
+const ASEED=()=>({ref:f('',''),rmin:f(2),rmax:f(9),share:f(60),tax:f(30),r:f(14),g:f(3)});
 
 // ---------- Estado (guardado solo en este navegador) ----------
 // lib: marcas guardadas · sel: una marca, o dos si se compara · tab: cuál se edita
@@ -202,6 +202,7 @@ const KEY='brandequity3';
 const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').trim().replace(/\s+/g,' ').toLowerCase();
 let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
 if(!S||!S.lib)S={ind:'rest',lib:[],sel:[],a:ASEED(),tab:0};
+if(S.a.ref.s==='est')S.a.ref=f('','');                     // antes había un ticket fijo de $600
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const cur=()=>S.lib[S.sel[S.tab]];
 function pick(name){                                       // busca la marca guardada o crea una vacía
@@ -238,7 +239,8 @@ function score(b){
   if(has(d.sent))parts.push(cl((n(d.sent)-40)/(90-40)*100));
   c.conv=avg(parts);
   c.trust=has(d.prof)&&n(d.units)>0?cl(100*Math.exp(-n(d.prof)/n(d.units)/.5)):null;
-  c.price=has(d.ticket)&&n(S.a.ref)>0?cl(50+(n(d.ticket)/n(S.a.ref)-1)*100):null;
+  const ref=n(S.a.ref)||(b.gm&&b.gm.cat?b.gm.cat.price:0);  // lo que escribas en Supuestos manda sobre Google
+  c.price=has(d.ticket)&&ref>0?cl(50+(n(d.ticket)/ref-1)*100):null;
   return {c,qa,tot,gr,...index(c,Object.keys(I.W))};
 }
 function value(idx,b){
@@ -264,7 +266,7 @@ const list=l=>l.length<2?l.join(''):l.slice(0,-1).join(', ')+' y '+l[l.length-1]
 // ---------- Dibujo ----------
 const $=id=>document.getElementById(id);
 const label=Object.fromEntries(COMP);
-const NEED={q:'calificación y reseñas',vol:'número de reseñas',vel:'reseñas de los últimos 12 meses',conv:'seguidores o menciones positivas',trust:'sucursales y quejas en Profeco',price:'ticket promedio'};
+const NEED={q:'calificación y reseñas',vol:'número de reseñas',vel:'reseñas de los últimos 12 meses',conv:'seguidores o menciones positivas',trust:'sucursales y quejas en Profeco',price:'ticket promedio de la marca y de su categoría'};
 function drawInd(){
   $('ind').innerHTML=Object.entries(IND).map(([k,o])=>`<button type="button" data-k="${k}" aria-pressed="${k===S.ind}">${o.name}</button>`).join('');
   $('indnote').textContent=IND[S.ind].note;
@@ -329,7 +331,7 @@ const FIELDS=[
  ...IND.rest.srcs.map(s=>[s.n,`Promedio de categoría ${s.C} ★`,[[s.k+'_r','Calificación','de '+s.sc],[s.k+'_v','Reseñas totales',''],[s.k+'_n','Reseñas en los últimos 12 meses','']],s.k]),
  ['Redes y Profeco','Lo que dicen sin que se lo pidan',[['s0','Seguidores en Instagram',''],['s1','Seguidores en TikTok',''],['sent','Menciones positivas','%'],['prof','Quejas en Profeco al año','']],'soc']
 ];
-const TT={ver:'Con fuente',you:'Capturado por ti',est:'Supuesto inicial','':'Sin dato'};
+const TT={ver:'Con fuente',you:'Capturado por ti',est:'Estimado','':'Sin dato'};
 const inp=(key,o,lbl,unit,grp)=>`<label><span><i class="dot d-${o.s||'no'}" title="${TT[o.s]}"></i>${lbl}<small>${unit}</small></span>
   <input inputmode="decimal" placeholder="Sin dato" data-g="${grp}" data-f="${key}" value="${esc(o.v)}">${o.s==='ver'||o.s==='est'?[o.t&&`<span class="src">${o.t}</span>`,o.u&&`<span class="src">Fuente: <a href="${o.u}" target="_blank" rel="noopener">${new URL(o.u).hostname.replace('www.','')}</a></span>`].filter(Boolean).join(''):''}</label>`;
 function drawForm(){
@@ -337,11 +339,11 @@ function drawForm(){
   $('bt').parentNode.hidden=S.sel.length<2;
   const b=cur();if(!b)return;$('ftitle').textContent=b.name;
   $('form').innerHTML=`<fieldset><legend>Marca<small>Nombre y descripción</small></legend><label><span>Nombre</span><input data-g="name" value="${esc(b.name)}"></label><label><span>Descripción</span><input data-g="sub" value="${esc(b.sub)}"></label></fieldset>`+
-   FIELDS.map(([t,sub,fs,k])=>`<fieldset><legend>${t}<small>${sub}${k?` · <a href="${esc(FIND[k](b.name))}" target="_blank" rel="noopener">Buscar ↗</a>`:''}</small></legend>${fs.map(([k,l,u])=>inp(k,b.d[k],l,u,'d')).join('')}</fieldset>`).join('');
+   FIELDS.map(([t,sub,fs,k])=>`<fieldset><legend>${t}<small>${sub}${k?` · <a href="${esc(FIND[k](b.name))}" target="_blank" rel="noopener">Buscar${k==='soc'?' redes':''} ↗</a>`:''}${k==='soc'?' · <a href="https://burocomercial.profeco.gob.mx/" target="_blank" rel="noopener">Profeco ↗</a>':''}</small></legend>${fs.map(([k,l,u])=>inp(k,b.d[k],l,u,'d')).join('')}</fieldset>`).join('');
   drawBranches();
 }
 function drawAssume(){
-  const A=[['Categoría','Contra qué se mide el precio',[['ref','Ticket promedio de la categoría','MXN']]],
+  const A=[['Categoría','Contra qué se mide el precio',[['ref','Ticket de la categoría (vacío: el de Google)','MXN']]],
            ['Regalía de mercado','Marca más sistema, según el índice',[['rmin','Con índice 0','%'],['rmax','Con índice 100','%'],['share','Parte que es marca (no sistema)','%']]],
            ['Finanzas','Para traer a valor presente',[['tax','ISR','%'],['r','Tasa de descuento','%'],['g','Crecimiento a largo plazo','%']]]];
   $('assume').innerHTML=A.map(([t,sub,fs])=>`<fieldset><legend>${t}<small>${sub}</small></legend>${fs.map(([k,l,u])=>inp(k,S.a[k],l,u,'a')).join('')}</fieldset>`).join('');
@@ -374,6 +376,8 @@ function fromMaps(b){                                       // resume las sucurs
   const t=`${on.length} ${on.length===1?'sucursal':'sucursales'}${b.gm.partial?' (puede haber más)':''}, ${new Date(b.gm.at).toLocaleDateString('es-MX')}`;
   b.d.gm_r=v?f(Math.round(rated.reduce((a,x)=>a+x.rating*x.reviews,0)/v*100)/100,'ver',u,t):f('','');
   b.d.gm_v=v?f(v,'ver',u,t):f('','');
+  const pr=on.filter(x=>x.price),c=b.gm.cat;
+  if(b.d.ticket.s!=='you')b.d.ticket=pr.length?f(Math.round(pr.reduce((a,x)=>a+x.price,0)/pr.length),'est',u,`Punto medio del rango en ${pr.length} de ${on.length} sucursales`+(c?`. Su categoría (${esc(c.label)}): $${nf.format(c.price)}, mediana de ${+c.sample} lugares cercanos`:'')):f('','');
   if(b.d.units.s!=='you')b.d.units=on.length?f(on.length,'ver',u,'Encontradas en Google Maps'):f('','');
 }
 function drawBranches(){
@@ -391,7 +395,8 @@ async function enrich(brands){
       status(`Buscando ${esc(b.name)} en Google Maps…`);
       const j=await lookup(b.name);
       if(!j.branches.length){msg.push(`No encontramos ${esc(b.name)} en Google Maps. Revisa el nombre o captura los datos a mano.`);continue}
-      b.gm={at:Date.now(),partial:j.partial,br:j.branches.map(x=>({...x,on:true}))};
+      const off=new Set(b.gm?b.gm.br.filter(x=>!x.on).map(x=>x.url):[]); // respeta las que ya habías quitado
+      b.gm={v:2,at:Date.now(),partial:j.partial,cat:j.category,br:j.branches.map(x=>({...x,on:!off.has(x.url)}))};
       fromMaps(b);
       msg.push(`${esc(b.name)}: ${j.branches.length} ${j.branches.length===1?'sucursal':'sucursales'} en Google Maps.`);
     }
@@ -403,7 +408,7 @@ async function enrich(brands){
     busy=false;$('go').disabled=$('gmup').disabled=false;drawRes();drawForm();save();
   }
 }
-const pending=()=>S.sel.map(i=>S.lib[i]).filter(b=>!b.gm&&!has(b.d.gm_v)&&!has(b.d.gm_r));
+const pending=()=>S.sel.map(i=>S.lib[i]).filter(b=>b.gm?b.gm.v!==2:!has(b.d.gm_v)&&!has(b.d.gm_r));
 $('lf').addEventListener('submit',async e=>{
   e.preventDefault();const c=$('lp').value.trim();if(!c)return;
   $('lgo').disabled=true;$('lerr').hidden=true;

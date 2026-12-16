@@ -15,6 +15,9 @@
     }));
   });
 
+  // Raíz del sitio, para que el modal funcione también en las entradas del blog (subcarpetas)
+  const BASE=document.querySelector('script[src*="assets/js/main.js"]').src.split('assets/js/main.js')[0];
+
   // ===== Modal "Agenda una asesoría" =====
   // Envío por correo vía FormSubmit (sin servidor). Destinatario principal + copia.
   // La primera solicitud dispara un correo de activación a leads.corelab@gmail.com que hay que confirmar una sola vez.
@@ -26,7 +29,7 @@
   <div class="am-box">
     <button type="button" class="am-x" aria-label="Cerrar">×</button>
     <aside class="am-side">
-      <img src="assets/img/cimac-logo-blanco.png" alt="CIMAC" class="am-logo">
+      <img src="${BASE}assets/img/cimac-logo-blanco.png" alt="CIMAC" class="am-logo">
       <h2 id="amTitle">Agenda una asesoría</h2>
       <p>Un asesor de CIMAC te contacta para conocer tu perfil y explicarte cómo funciona invertir en remates.</p>
       <ul>
@@ -66,7 +69,7 @@
           <label>Mensaje <small>(opcional)</small><textarea name="mensaje" rows="3" placeholder="Cuéntanos qué te interesa saber"></textarea></label>
         </div>
         <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
-        <label class="am-check"><input type="checkbox" name="privacidad" required><span>Acepto el <a href="#" target="_blank" rel="noopener">aviso de privacidad</a>.</span></label>
+        <label class="am-check"><input type="checkbox" name="privacidad" required><span>Acepto el <a href="${BASE}aviso-de-privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a>.</span></label>
         <p class="am-err" role="alert" hidden>Revisa los campos marcados.</p>
         <button type="submit" class="btn btn-primary am-send">Enviar solicitud <span class="arrow">→</span></button>
       </div>
@@ -112,3 +115,22 @@
     form.querySelectorAll('input,select').forEach(f=>f.addEventListener('input',()=>f.closest('label')?.classList.remove('bad')));
     dlg.addEventListener('close',()=>{form.querySelector('.am-step').hidden=false;form.querySelector('.am-ok').hidden=true;form.querySelector('.am-err').hidden=true});
   })();
+
+/* Reproductor del blog: el video se carga al dar play */
+document.querySelectorAll('.art-video').forEach(box=>{
+  const b=box.querySelector('.art-play'); if(!b) return;
+  b.addEventListener('click',()=>{
+    let v;
+    if(box.dataset.yt){
+      v=document.createElement('iframe');
+      v.src=`https://www.youtube-nocookie.com/embed/${box.dataset.yt}?autoplay=1&rel=0&playsinline=1`;
+      v.title=b.getAttribute('aria-label'); v.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; v.allowFullscreen=true;
+      v.referrerPolicy='strict-origin-when-cross-origin';
+    }else{
+      v=document.createElement('video'); v.controls=true; v.playsInline=true; v.src=box.dataset.src;
+    }
+    const bg=b.querySelector('img'); bg.className='art-bg';
+    box.classList.add('on'); b.replaceWith(bg,v); v.focus();
+    if(v.play) v.play().catch(()=>{});
+  });
+});

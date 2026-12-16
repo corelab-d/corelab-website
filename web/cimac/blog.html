@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,200;9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v=99">
+<link rel="stylesheet" href="assets/css/styles.css?v=101">
 </head>
 <body>
 
@@ -51,9 +51,10 @@
         </a>
     </div>
     <div class="blog-filters" role="toolbar" aria-label="Filtrar publicaciones">
-      <button type="button" class="blog-chip on" data-filter="all">Todo <span>60</span></button><button type="button" class="blog-chip" data-filter="columna">Columnas <span>28</span></button><button type="button" class="blog-chip" data-filter="prensa">Prensa <span>26</span></button><button type="button" class="blog-chip" data-filter="video">Videos <span>6</span></button>
+      <button type="button" class="blog-chip on" data-filter="all">Todo <span>163</span></button><button type="button" class="blog-chip" data-filter="guia">Guías de remates <span>33</span></button><button type="button" class="blog-chip" data-filter="inversion">Invertir en inmuebles <span>13</span></button><button type="button" class="blog-chip" data-filter="semanal">Resumen semanal <span>46</span></button><button type="button" class="blog-chip" data-filter="columna">Columnas <span>31</span></button><button type="button" class="blog-chip" data-filter="prensa">Prensa <span>34</span></button><button type="button" class="blog-chip" data-filter="video">Videos <span>6</span></button>
     </div>
-    <div class="blog-grid">
+    <input type="search" class="blog-search" id="blogSearch" placeholder="Busca por tema, por ejemplo: posesión, Infonavit" aria-label="Buscar en el blog">
+    <div class="blog-grid" id="blogGrid">
         <a class="post" href="https://www.sinembargo.mx/4859104/bloqueos-y-marchas-en-cdmx-hoy-24-de-agosto-calles-cerradas-horarios-y-conciertos" target="_blank" rel="noopener" data-kind="prensa">
           <div class="post-media"><img src="https://ugc.production.linktr.ee/db1faec2-35b2-4950-9a47-4b5926be3ef6_Captura-de-pantalla-2026-09-03-a-la-s--15.58.55.png?io=true" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
           <div class="post-body">
@@ -150,6 +151,62 @@
             <span class="post-cta">Leer nota <span class="arrow">→</span></span>
           </div>
         </a>
+        <a class="post" href="post/mexico-se-posiciona-como-potencia-turistica-rumbo-al-mundial-consejos-para-elegir-tus-materiales-de.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_98391527f8f24c97ad13c5219049562b.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">abr 2026</span></p>
+            <h3>México se posiciona cómo potencia turística rumbo al mundial, consejos para elegir tus materiales de construcción, mundial y Airbnb.</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/departamentos-sin-escrituras-un-riesgo-silencioso-inversion-inmobiliaria-capitaliza-el-auge-del-t.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_12f432ded6cd4c90b14a45c785cc4711.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">abr 2026</span></p>
+            <h3>¿Departamentos sin escrituras? Un riesgo silencioso, Inversión inmobiliaria capitaliza el auge del turismo todo el año en la CDMX, Rentas y precios de vivienda en Guadalajara se encarecen</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/anatomia-de-una-trampa-financiera-por-que-el-credito-tradicional-es-el-enemigo-de-tu-libertad.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_3f8d7ed970004328820ae59e2dd9891d.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">abr 2026</span></p>
+            <h3>Anatomía de una Trampa Financiera: Por qué el Crédito Tradicional es el Enemigo de tu Libertad</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/guia-definitiva-de-seguridad-en-remates-hipotecarios-como-blindar-tu-capital-en-2026.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_98391527f8f24c97ad13c5219049562b.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">abr 2026</span></p>
+            <h3>Guía Definitiva de Seguridad en Remates Hipotecarios: Cómo Blindar tu Capital en 2026</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/detras-del-telon-bancario-por-que-el-banco-necesita-que-tu-seas-su-socio-de-inversion.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_1e45d01e23474f168e7352af7e4e9114.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">abr 2026</span></p>
+            <h3>Detrás del Telón Bancario: Por qué el Banco Necesita que Tú Seas su Socio de Inversión</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/propiedad-vs-posesion-el-mapa-de-tiempos-y-retornos-en-la-inversion-inmobiliaria.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_4726a1a7aef543c89e3a23a3e5c50a17.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">abr 2026</span></p>
+            <h3>Propiedad vs. Posesión: El Mapa de Tiempos y Retornos en la Inversión Inmobiliaria</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/senales-de-alerta-de-un-fraude-en-preventas-inmobiliarias-hundimientos-y-deterioro-urbano-en-la-ciu.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_2d85122d473c49f986c0264c08b55aa8.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">abr 2026</span></p>
+            <h3>Señales de alerta de un fraude en preventas inmobiliarias, hundimientos y deterioro urbano en la Ciudad de México, Mundial 2026 impulsa llegada de nómadas digitales a México.</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
         <a class="post" href="https://forbescentroamerica.com/2026/04/23/el-fin-de-la-intuicion-inmobiliaria-cuando-los-datos-empiezan-a-tomar-decisiones" target="_blank" rel="noopener" data-kind="columna">
           <div class="post-media"><img src="https://ugc.production.linktr.ee/d6f257c9-705a-4fc2-944c-55414c6ecb80_inteligencia-artificial-640x360-copia.jpeg?io=true" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
           <div class="post-body">
@@ -191,7 +248,7 @@
           </div>
         </a>
         <a class="post" href="https://youtu.be/sXgLc0_PtV8" target="_blank" rel="noopener" data-kind="video">
-          <div class="post-media"><img src="https://i.ytimg.com/vi/sXgLc0_PtV8/hqdefault.jpg" alt="" loading="lazy"><span class="post-play" aria-hidden="true"></span><span class="post-kind">Video</span></div>
+          <div class="post-media"><img src="https://i.ytimg.com/vi/sXgLc0_PtV8/hqdefault.jpg" alt="" loading="lazy"><span class="post-kind">Video</span><span class="post-play" aria-hidden="true"></span></div>
           <div class="post-body">
             <p class="post-meta"><span class="post-outlet">Tiempo de Negocios</span></p>
             <h3>Rematika en Tiempo de Negocios</h3>
@@ -199,11 +256,75 @@
           </div>
         </a>
         <a class="post" href="https://youtu.be/Ze4Mtsozh-0" target="_blank" rel="noopener" data-kind="video">
-          <div class="post-media"><img src="https://i.ytimg.com/vi/Ze4Mtsozh-0/hqdefault.jpg" alt="" loading="lazy"><span class="post-play" aria-hidden="true"></span><span class="post-kind">Video</span></div>
+          <div class="post-media"><img src="https://i.ytimg.com/vi/Ze4Mtsozh-0/hqdefault.jpg" alt="" loading="lazy"><span class="post-kind">Video</span><span class="post-play" aria-hidden="true"></span></div>
           <div class="post-body">
             <p class="post-meta"><span class="post-outlet">Tiempo de Negocios</span></p>
             <h3>CIMAC con Darío Celis</h3>
             <span class="post-cta">Ver video <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/que-tipo-de-propiedades-aparecen-mas-en-remates-hipotecarios.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_eeefe59dc112427c80c7799c54ba0bcf.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">mar 2026</span></p>
+            <h3>¿Qué tipo de propiedades aparecen más en remates hipotecarios?</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/5-errores-financieros-al-invertir-en-remates-hipotecarios.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_13b4bbe72bb64603bc6978539098af1e.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">mar 2026</span></p>
+            <h3>5 errores financieros al invertir en remates hipotecarios</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/el-titulo-de-propiedad-como-recuperar-tu-ahorro-de-infonavit-aumento-en-el-costo-de-la-vivienda-en.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_ca3e3d806e2f461999ed24fc323ca699.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">mar 2026</span></p>
+            <h3>El título de propiedad, cómo recuperar tu ahorro de INFONAVIT, aumento en el costo de la vivienda en México</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/cuanto-se-puede-ganar-realmente-con-un-remate-hipotecario.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_0fb9e6c631594c0caa1483c61afd3664.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">mar 2026</span></p>
+            <h3>¿Cuánto se puede ganar realmente con un remate hipotecario?</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/como-calcular-si-un-remate-hipotecario-vale-la-pena.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_9e8dd09ba5434a23b7d9c7fb0768d582.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">mar 2026</span></p>
+            <h3>¿Cómo calcular si un remate hipotecario vale la pena?</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/inversion-en-propiedades-frente-al-mar-aumento-de-rentas-en-zonas-cercanas-a-parques-aumento-del-i.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_3721806d99254bfca3274e2913fd9f96.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">mar 2026</span></p>
+            <h3>Inversión en propiedades frente al mar, aumento de rentas en zonas cercanas a parques, aumento del impuesto predial en el 2026.</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/participacion-femenina-en-la-vivienda-cambios-fiscales-en-la-compra-de-inmuebles-y-crecimiento-en-n.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_ce1cf4d9876e441e97d14027e6f90010.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">mar 2026</span></p>
+            <h3>Participación femenina en la vivienda, cambios fiscales en la compra de inmuebles y crecimiento en nuevos mercados inmobiliarios.</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/desinformacion-financiera-cambios-en-creditos-de-vivienda-y-nuevas-inversiones-industriales-en-mexi.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_a8014bc78be94fd2abbbd8cd42c6e888.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">mar 2026</span></p>
+            <h3>Desinformación financiera, cambios en créditos de vivienda y nuevas inversiones industriales en México.</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
           </div>
         </a>
         <a class="post" href="https://forbescentroamerica.com/2026/03/19/segmentacion-del-mercado-inmobiliario-industrial-en-mexico-y-centroamerica-entender-el-mapa-antes-de-invertir" target="_blank" rel="noopener" data-kind="columna">
@@ -212,6 +333,38 @@
             <p class="post-meta"><span class="post-outlet">Forbes Centroamérica</span><span class="post-date">mar 2026</span></p>
             <h3>Segmentación del mercado inmobiliario industrial en México y Centroamérica: entender el mapa antes de invertir</h3>
             <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/inversion-en-vivienda-en-renta-migracion-habitacional-y-nuevos-retos-urbanos-en-mexico.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_d4b9c060dedd4ce895e298d7484f7734.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">feb 2026</span></p>
+            <h3>Inversión en vivienda en renta, migración habitacional y nuevos retos urbanos en México.</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/vivienda-social-inversion-inmobiliaria-y-nuevas-tendencias-globales.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_12f432ded6cd4c90b14a45c785cc4711.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">feb 2026</span></p>
+            <h3>Vivienda social, inversión inmobiliaria y nuevas tendencias globales.</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/ciberseguridad-en-vivienda-avance-en-el-programa-vivienda-para-el-bienestar-y-senales-de-recuperaci.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_ae8c6323f5524002ab3b0a091df0a020.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">feb 2026</span></p>
+            <h3>Ciberseguridad en vivienda, avance en el programa Vivienda para el Bienestar y señales de recuperación en oficinas.</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/creditos-para-comprar-terreno-regulacion-en-rentas-tipo-airbnb-y-la-recuperacion-del-mercado-de-ofi.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_e483642ae4f64e1a82136390e971ea63.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">feb 2026</span></p>
+            <h3>Créditos para comprar terreno, regulación en rentas tipo Airbnb y la recuperación del mercado de oficinas</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
           </div>
         </a>
         <a class="post" href="https://forbescentroamerica.com/2026/02/27/smart-investors-en-ciudades-inteligentes-realidad-estructural-o-narrativa-aspiracional" target="_blank" rel="noopener" data-kind="columna">
@@ -231,7 +384,7 @@
           </div>
         </a>
         <a class="post" href="https://youtu.be/MhXsMVMrBYY" target="_blank" rel="noopener" data-kind="video">
-          <div class="post-media"><img src="https://i.ytimg.com/vi/MhXsMVMrBYY/hqdefault.jpg" alt="" loading="lazy"><span class="post-play" aria-hidden="true"></span><span class="post-kind">Video</span></div>
+          <div class="post-media"><img src="https://i.ytimg.com/vi/MhXsMVMrBYY/hqdefault.jpg" alt="" loading="lazy"><span class="post-kind">Video</span><span class="post-play" aria-hidden="true"></span></div>
           <div class="post-body">
             <p class="post-meta"><span class="post-outlet">Tiempo de Negocios</span></p>
             <h3>Rematika by CIMAC en Tiempo de Negocios con Darío Celis</h3>
@@ -247,11 +400,83 @@
           </div>
         </a>
         <a class="post" href="https://youtu.be/qxaskcoWXuE" target="_blank" rel="noopener" data-kind="video">
-          <div class="post-media"><img src="https://i.ytimg.com/vi/qxaskcoWXuE/hqdefault.jpg" alt="" loading="lazy"><span class="post-play" aria-hidden="true"></span><span class="post-kind">Video</span></div>
+          <div class="post-media"><img src="https://i.ytimg.com/vi/qxaskcoWXuE/hqdefault.jpg" alt="" loading="lazy"><span class="post-kind">Video</span><span class="post-play" aria-hidden="true"></span></div>
           <div class="post-body">
             <p class="post-meta"><span class="post-outlet">Tiempo de Negocios</span></p>
             <h3>CIMAC con Darío Celis</h3>
             <span class="post-cta">Ver video <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/mejoras-en-el-hogar-decisiones-inteligentes-de-compra-y-nuevas-tendencias-en-vivienda.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_12997e928aae40998e071da9f1878033.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">ene 2026</span></p>
+            <h3>Mejoras en el hogar, decisiones inteligentes de compra y nuevas tendencias en vivienda.</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/como-maximizar-la-rentabilidad-de-tu-inversion-en-remates-hipotecarios.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_a720f0f21c3a480394ced1546e9500f5.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">ene 2026</span></p>
+            <h3>Cómo maximizar la rentabilidad de tu inversión en remates hipotecarios</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/vivienda-para-el-bienestar-avance-en-metas-de-construccion-y-cifras-record-en-el-mercado-inmobiliar.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_2d85122d473c49f986c0264c08b55aa8.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">ene 2026</span></p>
+            <h3>Vivienda para el bienestar, avance en metas de construcción y cifras record en el mercado inmobiliario.</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/los-errores-mas-comunes-al-invertir-en-bienes-raices-y-como-evitarlos.html" data-kind="inversion">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_a720f0f21c3a480394ced1546e9500f5.webp" alt="" loading="lazy"><span class="post-kind">Inversión</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">ene 2026</span></p>
+            <h3>Los errores más comunes al invertir en bienes raíces y cómo evitarlos</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/vivienda-social-acceso-al-patrimonio-y-nuevos-retos-para-el-mercado-habitacional.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_90d6b041ca6944d1bcb0150cfc9c1f7e.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">ene 2026</span></p>
+            <h3>Vivienda social, acceso al patrimonio y nuevos retos para el mercado habitacional.</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/post-precios-de-la-vivienda-rentas-rumbo-al-mundial.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_5883f8bd80764fd5b53d1374ca7fea8f.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">ene 2026</span></p>
+            <h3>Precios de la vivienda, rentas rumbo al mundial 2026 y señales de alerta en el crédito hipotecario.</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/mitos-y-realidades-de-los-remates-hipotecarios.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_a720f0f21c3a480394ced1546e9500f5.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">ene 2026</span></p>
+            <h3>Mitos y realidades de los remates hipotecarios</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/como-identificar-oportunidades-reales-en-remates-hipotecarios.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_a720f0f21c3a480394ced1546e9500f5.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">ene 2026</span></p>
+            <h3>Cómo identificar oportunidades reales en remates hipotecarios</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/fraudes-digitales-presion-hipotecaria-y-las-inversiones-que-moveran-al-sector.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_3c7e2be826794483a748b533443f79ee.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">dic 2025</span></p>
+            <h3>Fraudes digitales, presión hipotecaria y las inversiones que moverán al sector</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
           </div>
         </a>
         <a class="post" href="https://forbescentroamerica.com/2025/12/03/tecnologia-con-rostro-humano-el-nuevo-equilibrio-del-sector-inmobiliario/" target="_blank" rel="noopener" data-kind="columna">
@@ -262,12 +487,124 @@
             <span class="post-cta">Leer nota <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="post" href="https://share.google/J73nE7p8iw25d88rg" target="_blank" rel="noopener" data-kind="columna">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/bd63a4d7-1a81-4403-905c-7d571e7bfd3e_plumaOp200.jpeg?io=true" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
+        <a class="post" href="post/hipotecas-con-renta-en-cdmx-auge-inmobiliario-en-hidalgo-e-inversiones-que-mueven-el-mercado.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_1fbfd0ad66704889a580d73964cf8657.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
           <div class="post-body">
-            <p class="post-meta"><span class="post-outlet">Columna de opinión</span></p>
-            <h3>Inteligencia Artificial para invertir con seguridad en remates bancarios</h3>
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">nov 2025</span></p>
+            <h3>Hipotecas con renta en CDMX, auge inmobiliario en Hidalgo e inversiones que mueven el mercado</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/inversiones-mexicanas-en-madrid-sostenibilidad-y-nuevas-regulaciones-en-el-mercado.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_351adfede4184b48ad0f90ac4f1e33f0.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">nov 2025</span></p>
+            <h3>Inversiones Mexicanas en Madrid: Sostenibilidad y Nuevas Regulaciones en el Mercado</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/como-construir-un-portafolio-inmobiliario-inteligente-sin-necesidad-de-grandes-capitales.html" data-kind="inversion">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_a720f0f21c3a480394ced1546e9500f5.webp" alt="" loading="lazy"><span class="post-kind">Inversión</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">nov 2025</span></p>
+            <h3>Cómo Construir un Portafolio Inmobiliario Inteligente sin Necesidad de Grandes Capitales</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/remates-hipotecarios-la-estrategia-que-esta-transformando-el-mercado-inmobiliario-en-mexico.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_7f946ece994d48989c977aa99a4c66b8.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">nov 2025</span></p>
+            <h3>Remates Hipotecarios: La Estrategia que Está Transformando el Mercado Inmobiliario en México</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/panorama-inmobiliario-oficinas-vivienda-y-nuevas-tendencias.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_117339cf86dc4477b1d12b85c30b1816.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">nov 2025</span></p>
+            <h3>Panorama Inmobiliario: Oficinas, Vivienda y Nuevas Tendencias</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/ia-llega-a-remates-bancarios.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_73937cfe285946218d239d3fed687e1f.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">Índice Corporativo</span><span class="post-date">nov 2025</span></p>
+            <h3>IA llega a remates bancarios</h3>
             <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/plusvalia-inteligente-como-identificar-colonias-en-crecimiento-antes-de-que-se-disparen-los-precios.html" data-kind="inversion">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_aa0602cc939849ac8161a373de8e3021.webp" alt="" loading="lazy"><span class="post-kind">Inversión</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">nov 2025</span></p>
+            <h3>Plusvalía Inteligente: Cómo Identificar Colonias en Crecimiento Antes de que se Disparen los Precios</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/remates-hipotecarios-2026-por-que-este-sera-el-mejor-momento-para-invertir-en-activos-de-alto-rendi.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_a8014bc78be94fd2abbbd8cd42c6e888.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">nov 2025</span></p>
+            <h3>Remates Hipotecarios 2026: Por qué este será el mejor momento para invertir en activos de alto rendimiento</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/como-cerrar-el-ano-invirtiendo-inteligentemente-construye-tu-portafolio-inmobiliario-2025.html" data-kind="inversion">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_d9207c16cb1a455f8fbcff4a542aef42.webp" alt="" loading="lazy"><span class="post-kind">Inversión</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">nov 2025</span></p>
+            <h3>Cómo Cerrar el Año Invirtiendo Inteligentemente: Construye tu Portafolio Inmobiliario 2025</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/nearshoring-2025-como-prepararte-para-las-oportunidades-inmobiliarias-del-proximo-ano.html" data-kind="inversion">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_ca3e3d806e2f461999ed24fc323ca699.webp" alt="" loading="lazy"><span class="post-kind">Inversión</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">nov 2025</span></p>
+            <h3>Nearshoring 2025: Cómo Prepararte para las Oportunidades Inmobiliarias del Próximo Año</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/antes-de-invertir-en-un-remate-bancario-lo-que-nadie-te-dice-pero-deberias-saber.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_ce1cf4d9876e441e97d14027e6f90010.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">nov 2025</span></p>
+            <h3>Antes de Invertir en un Remate Bancario: Lo que Nadie Te Dice (pero deberías saber)</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/como-evaluar-si-un-remate-hipotecario-es-una-buena-inversion.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_e483642ae4f64e1a82136390e971ea63.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">nov 2025</span></p>
+            <h3>Cómo Evaluar si un Remate Hipotecario es una Buena Inversión</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/burocracia-sostenibilidad-y-nearshoring-los-tres-factores-que-estan-redefiniendo-el-mercado-inmobi.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_ae65e620bc68451f8ff26135a97c9e59.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">nov 2025</span></p>
+            <h3>Burocracia, sostenibilidad y nearshoring: los tres factores que están redefiniendo el mercado inmobiliario en México</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/remates-hipotecarios-mitos-y-realidades-que-todo-inversionista-debe-conocer.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_c38109109eb34324a275c82eeab253b2.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">nov 2025</span></p>
+            <h3>Remates hipotecarios: mitos y realidades que todo inversionista debe conocer</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/remates-hipotecarios-como-detectar-oportunidades-reales-y-evitar-riesgos-ocultos.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_283c7014e7484c38b8c9e0d7204ec104.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">nov 2025</span></p>
+            <h3>Remates hipotecarios: cómo detectar oportunidades reales y evitar riesgos ocultos</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
           </div>
         </a>
         <a class="post" href="https://forbescentroamerica.com/2025/11/13/perspectiva-del-sector-inmobiliario-para-la-region-de-expectativas-realidades-y-apuestas-bien-fundadas" target="_blank" rel="noopener" data-kind="columna">
@@ -286,52 +623,372 @@
             <span class="post-cta">Leer nota <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="post" href="https://indicecorporativo.com/2025/11/ia-llega-a-remates-bancarios" target="_blank" rel="noopener" data-kind="prensa">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/26ed67d7-6714-4e7f-a41a-30cbcf108b4c_Rematika.jpeg?io=true" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
-          <div class="post-body">
-            <p class="post-meta"><span class="post-outlet">Índice Corporativo</span><span class="post-date">nov 2025</span></p>
-            <h3>IA llega a remates bancarios</h3>
-            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
-          </div>
-        </a>
-        <a class="post" href="https://forbescentroamerica.com/2025/10/28/del-instinto-al-algoritmo-el-perfil-del-nuevo-inversionista-inmobiliario" target="_blank" rel="noopener" data-kind="columna">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/9c601621-2647-435a-8ea9-e80aa5e6e26c_pexels-timur-saglambilek-87223.jpeg?io=true" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
-          <div class="post-body">
-            <p class="post-meta"><span class="post-outlet">Forbes Centroamérica</span><span class="post-date">oct 2025</span></p>
-            <h3>Del instinto al algoritmo: el perfil del nuevo inversionista inmobiliario</h3>
-            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
-          </div>
-        </a>
-        <a class="post" href="https://forbescentroamerica.com/2025/08/21/la-revolucion-silenciosa-del-sector-inmobiliario-inteligencia-artificial-eficiencia-y-vision-estrategica-en-mexico-y-centroamerica" target="_blank" rel="noopener" data-kind="columna">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/2bdee541-099d-4496-adca-0215ff60cc3a_image-68.png?io=true" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
-          <div class="post-body">
-            <p class="post-meta"><span class="post-outlet">Forbes Centroamérica</span><span class="post-date">ago 2025</span></p>
-            <h3>La revolución silenciosa del sector inmobiliario: inteligencia artificial, eficiencia y visión estratégica en México y Centroamérica</h3>
-            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
-          </div>
-        </a>
         <a class="post" href="https://youtu.be/IQPT9rWy2bE" target="_blank" rel="noopener" data-kind="video">
-          <div class="post-media"><img src="https://i.ytimg.com/vi/IQPT9rWy2bE/hqdefault.jpg" alt="" loading="lazy"><span class="post-play" aria-hidden="true"></span><span class="post-kind">Video</span></div>
+          <div class="post-media"><img src="https://i.ytimg.com/vi/IQPT9rWy2bE/hqdefault.jpg" alt="" loading="lazy"><span class="post-kind">Video</span><span class="post-play" aria-hidden="true"></span></div>
           <div class="post-body">
             <p class="post-meta"><span class="post-outlet">Heraldo TV</span></p>
             <h3>Rematika en Heraldo TV</h3>
             <span class="post-cta">Ver video <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="post" href="https://forbescentroamerica.com/2025/07/28/centroamerica-ante-el-fenomeno-de-la-gentrificacion-una-advertencia-para-el-capital-sin-brujula" target="_blank" rel="noopener" data-kind="columna">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/c3aac0f9-8d24-4772-bcbe-a5ed257ced3d_file.jpeg?io=true" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
-          <div class="post-body">
-            <p class="post-meta"><span class="post-outlet">Forbes Centroamérica</span><span class="post-date">jul 2025</span></p>
-            <h3>Centroamérica ante el fenómeno de la gentrificación: una advertencia para el capital sin brújula</h3>
-            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
-          </div>
-        </a>
         <a class="post" href="https://www.youtube.com/watch?v=vN_mW8gAky4" target="_blank" rel="noopener" data-kind="video">
-          <div class="post-media"><img src="https://i.ytimg.com/vi/vN_mW8gAky4/hqdefault.jpg" alt="" loading="lazy"><span class="post-play" aria-hidden="true"></span><span class="post-kind">Video</span></div>
+          <div class="post-media"><img src="https://i.ytimg.com/vi/vN_mW8gAky4/hqdefault.jpg" alt="" loading="lazy"><span class="post-kind">Video</span><span class="post-play" aria-hidden="true"></span></div>
           <div class="post-body">
             <p class="post-meta"><span class="post-outlet">Heraldo Radio</span></p>
             <h3>CIMAC en Heraldo Radio</h3>
             <span class="post-cta">Ver video <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/del-instinto-al-algoritmo-el-perfil-del-nuevo-inversionista-inmobiliario.html" data-kind="columna">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_2d85122d473c49f986c0264c08b55aa8.webp" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">Forbes Centroamérica</span><span class="post-date">oct 2025</span></p>
+            <h3>Del instinto al algoritmo: el perfil del nuevo inversionista inmobiliario</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/precios-de-renta-en-cdmx-inversion-bajo-presion-y-el-credito-puente-como-clave-del-desarrollo.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_60b30b98d9f547a0a6f9aab35d78c153.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2025</span></p>
+            <h3>Precios de renta en CDMX: inversión bajo presión y el crédito puente como clave del desarrollo</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/precios-de-vivienda-seguros-para-condominios-y-avances-en-planeacion-urbana.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_14909d42657f40df967cbe744eab499d.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2025</span></p>
+            <h3>Precios de vivienda, seguros para condominios y avances en planeación urbana</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/vivienda-y-bienestar-impacto-legal-en-la-inversion-inmobiliaria.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_d9036df66be04105b57ef8964cfc3952.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2025</span></p>
+            <h3>Vivienda y bienestar: impacto legal en la inversión inmobiliaria</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/oportunidades-ocultas-donde-buscar-remates-hipotecarios-en-mexico-y-como-valorar-su-rentabilidad.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_f32f3c7682384218afec87a75e46b886.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2025</span></p>
+            <h3>Oportunidades ocultas: dónde buscar remates hipotecarios en México y cómo valorar su rentabilidad</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/reformas-en-cdmx-irregularidades-inmobiliarias-y-el-aumento-de-rentas-en-zonas-clave.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_d4b9c060dedd4ce895e298d7484f7734.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2025</span></p>
+            <h3>Reformas en CDMX: Irregularidades Inmobiliarias y el Aumento de Rentas en Zonas Clave</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/remates-hipotecarios-en-mexico-como-detectar-oportunidades-cuando-el-mercado-se-vuelve-inestable.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_2a0b47415757409bb3a2edd8813e5d1b.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2025</span></p>
+            <h3>Remates hipotecarios en México: cómo detectar oportunidades cuando el mercado se vuelve inestable</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/invertir-en-remates-hipotecarios-guia-practica-para-millennials-que-quieren-empezar-a-construir-pat.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_1b9fb2de3b60462fbe94dbeb3142c922.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2025</span></p>
+            <h3>Invertir en remates hipotecarios: guía práctica para millennials que quieren empezar a construir patrimonio en México</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/el-global-entry-duplica-la-venta-de-viviendas-en-tijuana.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_106b9a518dab495aaf93cad534e27bcf.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">Forbes México</span><span class="post-date">oct 2025</span></p>
+            <h3>El Global Entry duplica la venta de viviendas en Tijuana</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/dudas-y-desafios-en-la-nueva-era-del-infonavit-constructor.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_a43bcd96eedb48af9238a5a38e384732.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">El Economista</span><span class="post-date">oct 2025</span></p>
+            <h3>Dudas y desafíos en la nueva era del Infonavit constructor</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/guatemala-y-mexico-socios-naturales-en-la-arquitectura-inmobiliaria-del-nearshoring.html" data-kind="columna">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_78a3a878ed23422e9699b54416ec8680.webp" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2025</span></p>
+            <h3>Guatemala y México: socios naturales en la arquitectura inmobiliaria del nearshoring</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/inteligencia-artificial-para-invertir-con-seguridad-en-remates-bancarios.html" data-kind="columna">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_38bcba6b1b9b40538d5b17a9a9779a37.webp" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">Columna de opinión</span><span class="post-date">oct 2025</span></p>
+            <h3>Inteligencia Artificial para invertir con seguridad en remates bancarios</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/vivienda-sustentable-en-centroamerica-y-mexico-entre-el-potencial-transformador-y-los-retos-de-impl.html" data-kind="columna">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_12997e928aae40998e071da9f1878033.webp" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2025</span></p>
+            <h3>Vivienda sustentable en Centroamérica y México: entre el potencial transformador y los retos de implementación</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/remates-hipotecarios-que-son-y-como-funcionan.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_90d6b041ca6944d1bcb0150cfc9c1f7e.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">Centro Urbano</span><span class="post-date">oct 2025</span></p>
+            <h3>Remates hipotecarios, ¿qué son y cómo funcionan?</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/dificultan-precios-la-compra-de-casa.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_ae8c6323f5524002ab3b0a091df0a020.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">AM</span><span class="post-date">oct 2025</span></p>
+            <h3>Dificultan precios la compra de casa</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/enfrentan-jovenes-mision-imposible-para-comprar-vivienda.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_673cc79523964c0a81dc7e558401b196.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">Reforma</span><span class="post-date">oct 2025</span></p>
+            <h3>Enfrentan jóvenes &#x27;misión imposible&#x27; para comprar vivienda</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/con-informacion-los-remates-hipotecarios-es-negocio-cimac.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_8b69cc0b0b414a44ab752ce61fba1a5b.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2025</span></p>
+            <h3>Con información, los remates hipotecarios es negocio: CIMAC</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/conoce-la-perspectiva-para-el-sector-inmobiliario-2025-en-latinoamerica-1.html" data-kind="columna">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_4c5118be35204b5e863f275a8918cafd.webp" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">Forbes Centroamérica</span><span class="post-date">oct 2025</span></p>
+            <h3>Conoce la perspectiva para el sector inmobiliario 2025 en Latinoamérica</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/como-impactan-los-aranceles-en-el-sector-inmobiliario-de-latinoamerica.html" data-kind="columna">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_5883f8bd80764fd5b53d1374ca7fea8f.webp" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">Forbes Centroamérica</span><span class="post-date">oct 2025</span></p>
+            <h3>Cómo impactan los aranceles en el sector inmobiliario de Latinoamérica</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/puede-un-amparo-detener-la-venta-de-un-inmueble-bancario-riesgos-y-errores-comunes-en-el-proceso.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_48aae902e6154ead80495c517b88f44c.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">Diario Cambio 22</span><span class="post-date">oct 2025</span></p>
+            <h3>¿Puede un Amparo Detener la Venta de un Inmueble Bancario? Riesgos y Errores Comunes en el Proceso</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/la-revolucion-silenciosa-del-sector-inmobiliario-inteligencia-artificial-eficiencia-y-vision-estra.html" data-kind="columna">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_b12c39d07fd74c05b3abf0ed9148fef2.webp" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">Forbes Centroamérica</span><span class="post-date">oct 2025</span></p>
+            <h3>La revolución silenciosa del sector inmobiliario: inteligencia artificial, eficiencia y visión estratégica en México y Centroamérica</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/centroamerica-ante-el-fenomeno-de-la-gentrificacion-una-advertencia-para-el-capital-sin-brujula.html" data-kind="columna">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_12f432ded6cd4c90b14a45c785cc4711.webp" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">Forbes Centroamérica</span><span class="post-date">oct 2025</span></p>
+            <h3>Centroamérica ante el fenómeno de la gentrificación: una advertencia para el capital sin brújula</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/ia-y-big-data-motores-de-transformacion-del-sector-inmobiliario-en-centroamerica.html" data-kind="columna">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_ccab9846d15049d695bc9a610151728e.webp" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">Forbes Centroamérica</span><span class="post-date">oct 2025</span></p>
+            <h3>IA y Big Data: motores de transformación del sector inmobiliario en Centroamérica</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/la-gentrificacion-y-el-turismo-inmobliario.html" data-kind="columna">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_82e6c69463104f13afbb2c6d2965de6f.webp" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2025</span></p>
+            <h3>La gentrificación y el turismo inmobliario</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/demanda-de-vivienda-en-cdmx-tendencias-y-edad-promedio.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_fe7addc511e84ac8b2b3f6d47c510ded.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">sep 2025</span></p>
+            <h3>Demanda de vivienda en CDMX: tendencias y edad promedio</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/avaluos-actualizados-sanciones-legales-y-el-reto-de-la-vivienda-en-mexico.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_c5796bda7b7b4b478b3e695d225c0a04.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">sep 2025</span></p>
+            <h3>Avalúos actualizados, sanciones legales y el reto de la vivienda en México</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/remates-hipotecarios-una-inversion-segura-en-tiempos-de-incertidumbre-inmobiliaria.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_e656aa246975450887d69da09c141819.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">sep 2025</span></p>
+            <h3>Remates hipotecarios: una inversión segura en tiempos de incertidumbre inmobiliaria</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/tipo-de-cambio-tasas-de-interes-y-noticias-clave-del-sector-inmobiliario-en-mexico-y-centroamerica.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_935f585e46c14f66b5b00b15db0ab540.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">sep 2025</span></p>
+            <h3>Tipo de cambio, tasas de interés y noticias clave del sector inmobiliario en México y Centroamérica.</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/creditos-hipotecarios-vivienda-social-y-desarrollo-estrategico-con-cimac-cartera-inmobiliaria.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_8e0c51457b8949e1882106e3b5137fdf.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">sep 2025</span></p>
+            <h3>Créditos hipotecarios, vivienda social y desarrollo estratégico con Cimac Cartera Inmobiliaria.</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/gentrificacion-en-cdmx-crisis-hidrica-y-el-dinamismo-del-mercado-inmobiliario-en-mexico.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_97e4a3de7a62440a9cf8260bde39af2b.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">sep 2025</span></p>
+            <h3>Gentrificación en CDMX, crisis hídrica y el dinamismo del mercado inmobiliario en México.</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/inversion-en-remates-hipotecarios-la-solucion-a-la-crisis-inmobiliaria-millennial.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_f4b653023c6949ef8cfb6bb6faf5bb94.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">sep 2025</span></p>
+            <h3>¿Inversión en remates hipotecarios, la solución a la crisis inmobiliaria millennial?</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/el-gran-desafio-de-construir-vivienda-social-fibras-inversion-comercial-y-riesgo-climatico.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_530e31fd0fe94221a1acefa42908e660.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">ago 2025</span></p>
+            <h3>El gran desafío de construir vivienda social: fibras, inversión comercial y riesgo climático</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/credito-hipotecario-construccion-de-vivienda-y-tendencias-del-mercado-inmobiliario-internacional.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_c6ad247e348d40e3a91fe31a197e5cf6.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">ago 2025</span></p>
+            <h3>Crédito hipotecario, construcción de vivienda y tendencias del mercado inmobiliario internacional</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/cambios-en-infonavit-y-fovissste-oportunidades-en-vivienda-en-la-ciudad-de-mexico.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_88b5d1f82fdf4bc6a49571968ee8a147.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">ago 2025</span></p>
+            <h3>Cambios en Infonavit y Fovissste: oportunidades en vivienda en la Ciudad de México</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/gentrificacion-en-cdmx-subsidios-para-vivienda-y-proyectos-estrategicos-en-desarrollo.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_cf02c6bfb6394d05afb4d4168dc0cdd4.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">ago 2025</span></p>
+            <h3>Gentrificación en CDMX: subsidios para vivienda y proyectos estratégicos en desarrollo</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/controlar-las-rentas-ayuda-o-perjudica-nearshoring-y-la-paralisis-inmobiliaria-en-culiacan.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/6a65f0_1c8b72fb94ec474e8fd00e72819e2b05.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">ago 2025</span></p>
+            <h3>¿Controlar las rentas ayuda o perjudica? Nearshoring y la parálisis inmobiliaria en Culiacán</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/es-buen-momento-para-comprar-casa-el-auge-de-las-rentas-en-mexico.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_78080d4035ad4d28932aeba7e95ca130.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">jul 2025</span></p>
+            <h3>¿Es buen momento para comprar casa? El auge de las rentas en México</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/que-esta-pasando-en-el-mundo-inmobiliario-y-de-la-construccion.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_943c8f84cfe54c8eaa2db928c129e92c.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">jul 2025</span></p>
+            <h3>¿Qué está pasando en el mundo inmobiliario y de la construcción?</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/se-inicia-la-construccion-de-mas-de-10-000-viviendas-sociales-en-el-norte-del-pais.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_9af19216d8cb4c8cae449771f01376e1.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">jul 2025</span></p>
+            <h3>Se inicia la construcción de más de 10 000 viviendas sociales en el norte del país</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/puede-el-salario-minimo-alcanzar-para-una-vivienda.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_7e0a40bb8c4d4af89be0d9ee36898197.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">jul 2025</span></p>
+            <h3>¿Puede el salario mínimo alcanzar para una vivienda?</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/regularizar-invasiones-o-proteger-la-legalidad.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_1bd476ddea214329b590cc62507d58bf.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">jul 2025</span></p>
+            <h3>¿Regularizar invasiones o proteger la legalidad?</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/deficit-creditos-y-oportunidades-en-tiempos-inciertos.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_349554c8043740f09c2e38cb03913269.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">jul 2025</span></p>
+            <h3>Déficit, créditos y oportunidades en tiempos inciertos</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/en-que-invertir-hoy-freno-oficinas-auge-industrial-vivienda-inaccesible.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_587a1dbe5c8b4f4dbb2a1f5e845cd03b.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">jun 2025</span></p>
+            <h3>¿En que invertir hoy? freno en oficina, auge industrial y vivienda inaccesible...</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/se-queda-corto-el-plan-de-vivienda-de-gobierno-monterrey-lidera-el-crecimiento-residencial-que-es.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_5b828685159e4926aab9072ce3cf8dbf.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">jun 2025</span></p>
+            <h3>¿Se queda corto el plan de vivienda de Gobierno, Monterrey lidera el crecimiento residencial, qué esta pasando con las minibodegas?</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
           </div>
         </a>
         <a class="post" href="https://forbescentroamerica.com/2025/06/18/guatemala-y-mexico-socios-naturales-en-la-arquitectura-inmobiliaria-del-nearshoring" target="_blank" rel="noopener" data-kind="columna">
@@ -342,35 +999,43 @@
             <span class="post-cta">Leer nota <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="post" href="https://forbescentroamerica.com/2025/04/29/ia-y-big-data-motores-de-transformacion-del-sector-inmobiliario-en-centroamerica" target="_blank" rel="noopener" data-kind="columna">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/eaafeb75-db48-48c5-a685-85ea52d5bdcf_image-9.png?io=true" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
+        <a class="post" href="post/que-pasa-plusvalia-inmobiliaria-mexico.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_4f042b174a534fa4a27cf9524e86d0ca.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
           <div class="post-body">
-            <p class="post-meta"><span class="post-outlet">Forbes Centroamérica</span><span class="post-date">abr 2025</span></p>
-            <h3>IA y Big Data: motores de transformación del sector inmobiliario en Centroamérica</h3>
-            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">may 2025</span></p>
+            <h3>¿Qué está pasando con la plusvalía inmobiliaria en México?</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="post" href="https://www.reforma.com/enfrentan-jovenes-mision-imposible-para-comprar-vivienda/ar2983319" target="_blank" rel="noopener" data-kind="prensa">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/b6846b6a-e762-4335-ae6e-69a42dffba8c_ImageTransformer.aspx.jpeg?io=true" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+        <a class="post" href="post/es-buen-momento-comprar-casa-repunte-oficinas-auge-rentas-mexico.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_56202b648bc04d82ad6ef678d84d6591.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
           <div class="post-body">
-            <p class="post-meta"><span class="post-outlet">Reforma</span></p>
-            <h3>Enfrentan jóvenes &#x27;misión imposible&#x27; para comprar vivienda</h3>
-            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">may 2025</span></p>
+            <h3>¿Es buen momento para comprar casa? | Repunte de oficinas y auge de rentas en México</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="post" href="https://www.am.com.mx/bienes-raices/2025/4/7/dificultan-precios-la-compra-de-casa-736756.html" target="_blank" rel="noopener" data-kind="prensa">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/e44910e5-496b-4a53-8f41-2e9e114c1bb6_f1280x720-642606-774281-5050.jpeg?io=true" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+        <a class="post" href="post/fraudes-en-renta-futuro-de-la-vivienda.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_46f7643e14a040298c4118ee5eddd4cd.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
           <div class="post-body">
-            <p class="post-meta"><span class="post-outlet">AM</span><span class="post-date">abr 2025</span></p>
-            <h3>Dificultan precios la compra de casa</h3>
-            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">may 2025</span></p>
+            <h3>Fraudes en renta y el futuro de la vivienda</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="post" href="https://centrourbano.com/revista/inmobiliario/remates-hipotecarios-que-son" target="_blank" rel="noopener" data-kind="prensa">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/c9db2b09-13a2-464f-a7ca-2dba00b40c0f_800-casa-33.jpeg?io=true" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+        <a class="post" href="post/millennials-lideran-compra-vivienda-america-latina.html" data-kind="semanal">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_2a1de3fdd5d64e97ab2d0a543f37d4a6.webp" alt="" loading="lazy"><span class="post-kind">Resumen semanal</span><span class="post-play" aria-hidden="true"></span></div>
           <div class="post-body">
-            <p class="post-meta"><span class="post-outlet">Centro Urbano</span></p>
-            <h3>Remates hipotecarios, ¿qué son y cómo funcionan?</h3>
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">may 2025</span></p>
+            <h3>Millennials lideran la compra de vivienda en América Latina</h3>
+            <span class="post-cta">Ver resumen <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/reforma-al-infonavit-una-oportunidad-con-desafios-para-la-vivienda-en-mexico-cimac.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_a0385dc392764ab6aa43cc6f2bca3705.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">El Heraldo de México</span><span class="post-date">mar 2025</span></p>
+            <h3>Reforma al Infonavit, una oportunidad con desafíos para la vivienda en México: CIMAC</h3>
             <span class="post-cta">Leer nota <span class="arrow">→</span></span>
           </div>
         </a>
@@ -382,35 +1047,11 @@
             <span class="post-cta">Leer nota <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="post" href="https://heraldodemexico.com.mx/nacional/2025/3/4/reforma-al-infonavit-una-oportunidad-con-desafios-para-la-vivienda-en-mexico-cimac-680826.html" target="_blank" rel="noopener" data-kind="prensa">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/ee653f49-7ee6-4af1-a6eb-8284c8b866df_f1280x720-1085752-1217427-5050.jpeg?io=true" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
-          <div class="post-body">
-            <p class="post-meta"><span class="post-outlet">El Heraldo de México</span><span class="post-date">mar 2025</span></p>
-            <h3>Reforma al Infonavit, una oportunidad con desafíos para la vivienda en México: CIMAC</h3>
-            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
-          </div>
-        </a>
-        <a class="post" href="https://forbescentroamerica.com/2025/02/27/como-impactan-los-aranceles-en-el-sector-inmobiliario-de-latinoamerica" target="_blank" rel="noopener" data-kind="columna">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/c6fd25fe-c3a0-42d8-8f6e-025f8d198d2d_image-80.png?io=true" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
-          <div class="post-body">
-            <p class="post-meta"><span class="post-outlet">Forbes Centroamérica</span><span class="post-date">feb 2025</span></p>
-            <h3>Cómo impactan los aranceles en el sector inmobiliario de Latinoamérica</h3>
-            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
-          </div>
-        </a>
         <a class="post" href="https://grupoenconcreto.com/construccion/con-informacion-el-remate-hipotecario-es-negocio-cimac" target="_blank" rel="noopener" data-kind="prensa">
           <div class="post-media"><img src="https://ugc.production.linktr.ee/72b3e2b2-3160-43f4-aa01-2f861e543d78_Tamano-fotos-71-1000x600.png?io=true" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
           <div class="post-body">
             <p class="post-meta"><span class="post-outlet">Grupo En Concreto</span></p>
             <h3>Con información, el remate hipotecario es negocio: CIMAC</h3>
-            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
-          </div>
-        </a>
-        <a class="post" href="https://www.eleconomista.com.mx/econohabitat/dudas-desafios-nueva-infonavit-constructor-20250224-747665.html" target="_blank" rel="noopener" data-kind="prensa">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/cebc49df-c060-41ce-b9c5-f1a73b289e3b_66e46aa17346b.jpeg?io=true" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
-          <div class="post-body">
-            <p class="post-meta"><span class="post-outlet">El Economista</span><span class="post-date">feb 2025</span></p>
-            <h3>Dudas y desafíos en la nueva era del Infonavit constructor</h3>
             <span class="post-cta">Leer nota <span class="arrow">→</span></span>
           </div>
         </a>
@@ -422,52 +1063,204 @@
             <span class="post-cta">Leer nota <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="post" href="https://forbescentroamerica.com/2025/01/08/nearshoring-en-el-sector-inmobiliario-entre-mexico-y-centroamerica-oportunidades-y-retos-para-inversionistas" target="_blank" rel="noopener" data-kind="columna">
-          <div class="post-media"><span class="post-ph">Forbes Centroamérica</span><span class="post-kind">Columna</span></div>
+        <a class="post" href="post/nearshoring-en-el-sector-inmobiliario-entre-mexico-y-centroamerica-oportunidades-y-retos-para-inver.html" data-kind="columna">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_66d4f8eeee6f4d3c808f2106934e3601.webp" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
           <div class="post-body">
             <p class="post-meta"><span class="post-outlet">Forbes Centroamérica</span><span class="post-date">ene 2025</span></p>
             <h3>Nearshoring en el sector inmobiliario entre México y Centroamérica: oportunidades y retos para inversionistas</h3>
             <span class="post-cta">Leer nota <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="post" href="https://diariocambio22.mx/puede-un-amparo-detener-la-venta-de-un-inmueble-bancario-riesgos-y-errores-comunes-en-el-proceso/" target="_blank" rel="noopener" data-kind="prensa">
-          <div class="post-media"><span class="post-ph">Diario Cambio 22</span><span class="post-kind">Prensa</span></div>
+        <a class="post" href="post/como-aprovechar-el-potencial-de-los-remates-hipotecarios.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_dbab88f81ae0485aa30e106646f72dd2.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
           <div class="post-body">
-            <p class="post-meta"><span class="post-outlet">Diario Cambio 22</span></p>
-            <h3>¿Puede un Amparo Detener la Venta de un Inmueble Bancario? Riesgos y Errores Comunes en el Proceso</h3>
-            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">ene 2025</span></p>
+            <h3>Cómo Aprovechar el Potencial de los Remates Hipotecarios</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="post" href="https://forbescentroamerica.com/2024/12/04/conoce-la-perspectiva-para-el-sector-inmobiliario-2025-en-latinoamerica" target="_blank" rel="noopener" data-kind="columna">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/16e6b22c-6be7-46a6-b3e6-ce7fe970c7be_image-129.png?io=true" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
+        <a class="post" href="post/los-errores-que-no-puedes-permitir-cometer-al-invertir-en-bienes-raices.html" data-kind="inversion">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_6171be5b416f4303b7e64c8c5bdb99fa.webp" alt="" loading="lazy"><span class="post-kind">Inversión</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">ene 2025</span></p>
+            <h3>Los Errores que No Puedes Permitir Cometer al Invertir en Bienes Raíces</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/la-guia-definitiva-para-empezar-a-invertir-en-remates-hipotecarios.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_1d39986a004e4060865a4d09442c1613.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">ene 2025</span></p>
+            <h3>La Guía Definitiva para Empezar a Invertir en Remates Hipotecarios</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/5-formas-inteligentes-de-invertir-en-propiedades-con-poco-capital.html" data-kind="inversion">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_f1247f3475684b4d821887e1846d36ec.webp" alt="" loading="lazy"><span class="post-kind">Inversión</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">ene 2025</span></p>
+            <h3>5 Formas Inteligentes de Invertir en Propiedades con Poco Capital</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/tendencias-en-el-mercado-inmobiliario-2025-por-que-los-remates-bancarios-siguen-siendo-la-mejor-op.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_862e6faad05141ceb488fce36a9541ce.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">dic 2024</span></p>
+            <h3>Tendencias en el Mercado Inmobiliario 2025: ¿Por Qué los Remates Bancarios Siguen Siendo la Mejor Opción?</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/5-estrategias-clave-para-aprovechar-las-oportunidades-de-inversion-en-remates-bancarios.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_eee43ee4405044029ebcfebbeb7f3a69.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">dic 2024</span></p>
+            <h3>5 Estrategias Clave para Aprovechar las Oportunidades de Inversión en Remates Bancarios</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/errores-comunes-al-comprar-propiedades-en-remate-y-como-evitarlos.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_e37bf1ec7daf4c3fbd5bc8a0fe707006.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">dic 2024</span></p>
+            <h3>Errores Comunes al Comprar Propiedades en Remate y Cómo Evitarlos</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/vale-la-pena-invertir-en-remates-hipotecarios-lo-que-debes-saber-para-maximizar-tu-rentabilidad.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_bc2f2df292aa4d0a85b1d916bdbe7af1.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">dic 2024</span></p>
+            <h3>¿Vale la Pena Invertir en Remates Hipotecarios? Lo Que Debes Saber para Maximizar tu Rentabilidad</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/conoce-la-perspectiva-para-el-sector-inmobiliario-2025-en-latinoamerica.html" data-kind="columna">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_22f9df9562474454b17adfb909ac10d4.webp" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
           <div class="post-body">
             <p class="post-meta"><span class="post-outlet">Forbes Centroamérica</span><span class="post-date">dic 2024</span></p>
             <h3>Conoce la perspectiva para el sector inmobiliario 2025 en Latinoamérica</h3>
             <span class="post-cta">Leer nota <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="post" href="https://expansion.mx/finanzas-personales/2024/11/28/amparo-es-riesgo-real-remate-bancario" target="_blank" rel="noopener" data-kind="prensa">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/1c7233ac-77a2-41cd-b937-6007849ac12a_image-96.png?io=true" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
-          <div class="post-body">
-            <p class="post-meta"><span class="post-outlet">Expansión</span><span class="post-date">nov 2024</span></p>
-            <h3>¿Puede un amparo revertir un remate bancario?</h3>
-            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
-          </div>
-        </a>
-        <a class="post" href="https://www.reforma.com/transformacion-del-mercado-hipotecario-en-cdmx-2024-11-27/op282778?pc=102" target="_blank" rel="noopener" data-kind="columna">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/b928f680-efbe-4764-830b-b0be1c31faed_Casa-Remate-Bancario.jpeg?io=true" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
+        <a class="post" href="post/transformacion-del-mercado-hipotecario-en-cdmx.html" data-kind="columna">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_6b4b39b8ce504960be711c82e923127c.webp" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
           <div class="post-body">
             <p class="post-meta"><span class="post-outlet">Reforma</span><span class="post-date">nov 2024</span></p>
             <h3>Transformación del mercado hipotecario en CDMX</h3>
             <span class="post-cta">Leer nota <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="post" href="https://forbescentroamerica.com/2024/11/01/impacto-de-la-inversion-inmobiliaria-china-en-latinoamerica" target="_blank" rel="noopener" data-kind="columna">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/bdf13057-3156-43c3-83fb-487c23f47289_image.webp?io=true" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
+        <a class="post" href="post/puede-un-amparo-revertir-un-remate-bancario.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_8bdb811e671e403996f4c4782518b827.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">Expansión</span><span class="post-date">nov 2024</span></p>
+            <h3>¿Puede un amparo revertir un remate bancario?</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/impacto-de-la-inversion-inmobiliaria-china-en-latinoamerica.html" data-kind="columna">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_db20c3bd679144aab43798ead70fa349.webp" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
           <div class="post-body">
             <p class="post-meta"><span class="post-outlet">Forbes Centroamérica</span><span class="post-date">nov 2024</span></p>
             <h3>Impacto de la inversión inmobiliaria china en Latinoamérica</h3>
             <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/tope-de-rentas-en-cdmx-expertos-advierten-de-contratos-en-lo-oscurito.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_1feb93c642e44be1ae3e476ce25b2245.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">SDP Noticias</span><span class="post-date">oct 2024</span></p>
+            <h3>Tope de rentas en CDMX: Expertos advierten de contratos en lo oscurito</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/tope-de-rentas-no-preocupa-a-sector-inmobiliario-de-cdmx-y-regulacion-de-airbnb.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_187702c5db2a493892b66b1a23a1b3c8.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">El CEO</span><span class="post-date">oct 2024</span></p>
+            <h3>Tope de rentas no preocupa a sector inmobiliario de CDMX: ¿y regulación de Airbnb?</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/asi-funciona-el-negocio-inmobiliario-que-promete-40-de-ganancias-en-15-meses.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_bcae04afb1654f8ea6de9277d2a5bdb0.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2024</span></p>
+            <h3>Así funciona el negocio inmobiliario que promete 40% de ganancias en 15 meses</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/miguel-alvarez-del-castillo-te-ensena-a-invertir-en-bienes-raices.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_f9d878631f984a39b4979825b807a143.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2024</span></p>
+            <h3>Miguel Álvarez del Castillo, te enseña a invertir en bienes raíces</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/asi-es-miguel-alvarez-del-castillo-el-empresario-que-ensena-a-invertir-en-inmuebles-y-ganarle-a-la.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_0fd39c38fa994eacb17a7321a48708ad.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2024</span></p>
+            <h3>Así es Miguel Álvarez del Castillo, el empresario que enseña a invertir en inmuebles y ganarle a la inflación</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/la-formula-del-exito-inmobiliario-el-empresario-miguel-alvarez-revela-como-duplicar-las-ganancias.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_816f1f9a1e214530866e1a4077bb321d.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2024</span></p>
+            <h3>La fórmula del éxito inmobiliario: el empresario Miguel Álvarez revela cómo duplicar las ganancias</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/esta-es-una-de-las-mejores-inversiones-del-2023-de-que-se-trata.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_4ce37018e1c24ff1b04ff5654dde9101.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2024</span></p>
+            <h3>Esta es una de las mejores inversiones del 2023: ¿De qué se trata?</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/miguel-alvarez-del-castillo-te-ensena-el-negocio-de-los-bienes-raices.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_b718f961c74c4c4081ef3241295bd5a6.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2024</span></p>
+            <h3>Miguel Álvarez del Castillo te enseña el negocio de los bienes raíces</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/temen-que-aumente-el-mercado-negro-de-rentas-de-vivienda-por-regulacion-en-la-ciudad-de-mexico.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_0f73062eff0044bdab8a56cac3791f87.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">El Economista</span><span class="post-date">oct 2024</span></p>
+            <h3>Temen que aumente el mercado negro de rentas de vivienda por regulación en la Ciudad de México</h3>
+            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/planificacion-financiera-para-el-exito-en-inversiones-inmobiliarias.html" data-kind="inversion">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_a860b4cab53143a5898ab5c6a670a58a.webp" alt="" loading="lazy"><span class="post-kind">Inversión</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2024</span></p>
+            <h3>Planificación Financiera para el Éxito en Inversiones Inmobiliarias</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/tendencias-y-oportunidades-en-el-mercado-inmobiliario-para-el-2025.html" data-kind="inversion">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_a5d27b26f66440e98f803faa7e8da8f8.webp" alt="" loading="lazy"><span class="post-kind">Inversión</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2024</span></p>
+            <h3>Tendencias y Oportunidades en el Mercado Inmobiliario para el 2025</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/estrategias-de-cierre-para-vendedores-de-remates-hipotecarios.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_271ee42b5cc64a2ebb722b5398a618ec.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">oct 2024</span></p>
+            <h3>Estrategias de Cierre para Vendedores de Remates Hipotecarios</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
           </div>
         </a>
         <a class="post" href="https://www.reforma.com/el-credito-hipotecario-como-parte-de-la-cotidianeidad-del-mexicano-2024-10-14/op280154?pc=102" target="_blank" rel="noopener" data-kind="columna">
@@ -478,44 +1271,52 @@
             <span class="post-cta">Leer nota <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="post" href="https://elceo.com/bienes-raices/tope-de-rentas-no-preocupa-a-sector-inmobiliario-de-cdmx-y-regulacion-de-airbnb/" target="_blank" rel="noopener" data-kind="prensa">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/4ced9b2b-7c02-42b6-98bb-8ee75f8f2bcc_miguel-alvarez-del-castillo-1.jpeg?io=true" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+        <a class="post" href="post/abc-de-los-remates-hipotecarios-oportunidad-de-inversion-o-riesgo-de-fraude.html" data-kind="prensa">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_a0cd7ac182484d42ba25758417847ceb.webp" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
           <div class="post-body">
-            <p class="post-meta"><span class="post-outlet">El CEO</span></p>
-            <h3>Tope de rentas no preocupa a sector inmobiliario de CDMX: ¿y regulación de Airbnb?</h3>
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">sep 2024</span></p>
+            <h3>ABC de los remates hipotecarios: ¿Oportunidad de inversión o riesgo de fraude?</h3>
             <span class="post-cta">Leer nota <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="post" href="https://forbescentroamerica.com/2024/09/19/como-el-nearshoring-es-un-reto-para-latinoamerica" target="_blank" rel="noopener" data-kind="columna">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/849ea422-c394-4829-a92e-6e1cdf5829b9_plumaOp200.jpeg?io=true" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
+        <a class="post" href="post/como-los-remates-hipotecarios-pueden-generar-rendimientos-del-30-anual.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_d6fb44324aa142778694c0cced3791f2.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">sep 2024</span></p>
+            <h3>¿Cómo los Remates Hipotecarios Pueden Generar Rendimientos del 30% Anual?</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/como-el-nearshoring-es-un-reto-para-latinoamerica.html" data-kind="columna">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_4ada65dee36b435aa31a5e301fecd533.webp" alt="" loading="lazy"><span class="post-kind">Columna</span></div>
           <div class="post-body">
             <p class="post-meta"><span class="post-outlet">Forbes Centroamérica</span><span class="post-date">sep 2024</span></p>
-            <h3>Cómo el Nearshoring es un reto para Latinoamérica</h3>
+            <h3>¿Cómo el Nearshoring es un reto para Latinoamérica?</h3>
             <span class="post-cta">Leer nota <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="post" href="https://forbes.com.mx/el-global-entry-duplica-la-venta-de-viviendas-en-tijuana/" target="_blank" rel="noopener" data-kind="prensa">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/b45c03e6-d6af-44bb-a939-06d4bb7d1b6e_66e461ca05e28.jpeg?io=true" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+        <a class="post" href="post/puntos-a-considerar-antes-de-invertir-en-remates-hipotecarios.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_24d093e9f7c04741837b371b7dd0a6e2.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
           <div class="post-body">
-            <p class="post-meta"><span class="post-outlet">Forbes México</span></p>
-            <h3>El Global Entry duplica la venta de viviendas en Tijuana</h3>
-            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">sep 2024</span></p>
+            <h3>Puntos a Considerar Antes de Invertir en Remates Hipotecarios</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="post" href="https://www.sdpnoticias.com/estados/cdmx/tope-de-rentas-en-cdmx-expertos-advierten-de-contratos-en-lo-oscurito/" target="_blank" rel="noopener" data-kind="prensa">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/93d0641c-128d-411b-a43d-93661f681f6a_66e453438f816.jpeg?io=true" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+        <a class="post" href="post/remates-hipotecarios-vs-comprar-propiedades-cual-es-la-mejor-opcion-para-ti.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_6d3d1de19fdc4c0cbe76f8044ece5ec1.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
           <div class="post-body">
-            <p class="post-meta"><span class="post-outlet">SDP Noticias</span></p>
-            <h3>Tope de rentas en CDMX: Expertos advierten de contratos en lo oscurito</h3>
-            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">sep 2024</span></p>
+            <h3>Remates Hipotecarios vs. Comprar Propiedades: ¿Cuál es la Mejor Opción para Ti?</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="post" href="https://www.eleconomista.com.mx/econohabitat/Temen-que-aumente-el-mercado-negro-de-rentas-de-vivienda-por-regulacion-en-la-Ciudad-de-Mexico-20240827-0132.html" target="_blank" rel="noopener" data-kind="prensa">
-          <div class="post-media"><img src="https://ugc.production.linktr.ee/dd9f6f00-2d25-4a91-af6e-e18d25dbe932_hamburg-6849995-1280.jpeg?io=true" alt="" loading="lazy"><span class="post-kind">Prensa</span></div>
+        <a class="post" href="post/como-identificar-las-mejores-oportunidades-de-inversion-en-remates-hipotecarios.html" data-kind="guia">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_b041c32e2e7e4df6bcc459afeb4b3d25.webp" alt="" loading="lazy"><span class="post-kind">Guía</span></div>
           <div class="post-body">
-            <p class="post-meta"><span class="post-outlet">El Economista</span><span class="post-date">ago 2024</span></p>
-            <h3>Temen que aumente el mercado negro de rentas de vivienda por regulación en la Ciudad de México</h3>
-            <span class="post-cta">Leer nota <span class="arrow">→</span></span>
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">sep 2024</span></p>
+            <h3>¿Cómo Identificar las Mejores Oportunidades de Inversión en Remates Hipotecarios?</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
           </div>
         </a>
         <a class="post" href="https://www.reforma.com/tope-de-rentas-apoyo-social-o-control-innecesario-2024-08-13/op276389?pc=102" target="_blank" rel="noopener" data-kind="columna">
@@ -526,7 +1327,41 @@
             <span class="post-cta">Leer nota <span class="arrow">→</span></span>
           </div>
         </a>
+        <a class="post" href="post/inversiones-variadas-para-un-patrimonio-fuerte.html" data-kind="inversion">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_dd64aa577d3345d6bf32332bbb27f77c.webp" alt="" loading="lazy"><span class="post-kind">Inversión</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">jul 2024</span></p>
+            <h3>Inversiones Variadas para un Patrimonio Fuerte</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/inversiones.html" data-kind="inversion">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_509e3dca7aba475782c192fc5b3b00f8.webp" alt="" loading="lazy"><span class="post-kind">Inversión</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">jun 2024</span></p>
+            <h3>Inversiones Rentables en Vacaciones: ¡Disfruta y Haz Crecer tu Dinero!</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/estrategias.html" data-kind="inversion">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_40c24388b0f0444d99c5a40cde59dea2.webp" alt="" loading="lazy"><span class="post-kind">Inversión</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">jun 2024</span></p>
+            <h3>¿Cómo Definir Estrategias de Inversión para el Segundo Semestre del Año?</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="post" href="post/oportunidades.html" data-kind="inversion">
+          <div class="post-media"><img src="assets/img/blog/c98f0b_736017a1bca2481f90e957bad4f853a9.webp" alt="" loading="lazy"><span class="post-kind">Inversión</span></div>
+          <div class="post-body">
+            <p class="post-meta"><span class="post-outlet">CIMAC</span><span class="post-date">jun 2024</span></p>
+            <h3>¿Cómo Identificar Oportunidades Únicas en Bienes Raíces?</h3>
+            <span class="post-cta">Leer artículo <span class="arrow">→</span></span>
+          </div>
+        </a>
     </div>
+    <p class="blog-empty" id="blogEmpty" hidden>No encontramos publicaciones con esa búsqueda.</p>
+    <div class="blog-more"><button type="button" class="btn btn-outline" id="blogMore">Ver más</button></div>
   </div>
 </section>
 
@@ -561,14 +1396,25 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=97"></script>
+<script src="assets/js/main.js?v=99"></script>
 <script>
   (function(){
-    const chips=[...document.querySelectorAll('.blog-chip')], posts=[...document.querySelectorAll('.blog-grid .post')];
-    chips.forEach(c=>c.addEventListener('click',()=>{
-      chips.forEach(x=>x.classList.toggle('on',x===c));
-      const f=c.dataset.filter; posts.forEach(p=>{p.hidden=!(f==='all'||p.dataset.kind===f)});
-    }));
+    const PAGE=12, chips=[...document.querySelectorAll('.blog-chip')], posts=[...document.querySelectorAll('#blogGrid .post')];
+    const more=document.getElementById('blogMore'), q=document.getElementById('blogSearch'), empty=document.getElementById('blogEmpty');
+    const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+    posts.forEach(p=>p._t=norm(p.textContent));
+    let f='all', max=PAGE;
+    const draw=()=>{
+      const t=norm(q.value.trim()); let n=0;
+      posts.forEach(p=>{const ok=(f==='all'||p.dataset.kind===f)&&(!t||p._t.includes(t)); if(ok)n++; p.hidden=!ok||n>max});
+      more.hidden=n<=max; empty.hidden=n>0;
+    };
+    const pick=k=>{f=k;max=PAGE;chips.forEach(x=>x.classList.toggle('on',x.dataset.filter===k));draw()};
+    chips.forEach(c=>c.addEventListener('click',()=>{pick(c.dataset.filter);history.replaceState(null,'',c.dataset.filter==='all'?location.pathname:'#'+c.dataset.filter)}));
+    more.addEventListener('click',()=>{max+=PAGE;draw()});
+    q.addEventListener('input',()=>{max=PAGE;draw()});
+    const fromHash=()=>{const h=location.hash.slice(1);if(chips.some(c=>c.dataset.filter===h)){pick(h);document.querySelector('.blog-filters').scrollIntoView({block:'center'})}else draw()};
+    window.addEventListener('hashchange',fromHash); fromHash();
     document.querySelectorAll('.post-media img').forEach(img=>img.addEventListener('error',()=>{
       const ph=document.createElement('span'); ph.className='post-ph'; ph.textContent=img.closest('.post').querySelector('.post-outlet').textContent; img.replaceWith(ph);
     }));

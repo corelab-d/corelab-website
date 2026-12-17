@@ -1808,3 +1808,11 @@
   .founder-card .cred .cred-ampcor,.leader .cred .cred-ampcor{height:40px}
   @media (max-width:640px){.founder-card .cred img{max-width:none}}
   .founder-card .cred img{position:static;inset:auto;margin:0;box-shadow:none;border:0;align-self:center}
+
+/* v102 · prensa: más publicaciones en 3 columnas */
+  .pr-more{grid-template-columns:repeat(3,1fr);gap:16px;margin-top:0}
+  .pr-more .pr-quote{padding:22px 24px 20px;gap:14px;border-left-width:3px}
+  .pr-more .pr-title{font-size:17px;line-height:1.4}
+  @media (max-width:1000px){.pr-more{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:640px){.pr-more{grid-template-columns:1fr}}
+  .pr-more img[alt="El CEO"]{filter:brightness(.35) contrast(1.2)}

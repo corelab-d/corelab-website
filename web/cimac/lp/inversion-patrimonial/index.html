@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,200;9..40,300;9..40,400;9..40,500;9..40,600&family=DM+Mono&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/css/styles.css?v=101">
-<link rel="stylesheet" href="../../assets/css/landing.css?v=6">
+<link rel="stylesheet" href="../../assets/css/landing.css?v=7">
 </head>
 <body class="lp">
 
@@ -26,12 +26,9 @@
   </div>
 </header>
 
-<!-- HERO (video del home) -->
-<section class="hero hero-video on-dark">
-  <video class="hero-media" autoplay muted loop playsinline preload="metadata" poster="../../assets/video/cimac-hero-poster.jpg" aria-hidden="true">
-    <source src="../../assets/video/cimac-hero-540.mp4" type="video/mp4" media="(max-width: 760px)">
-    <source src="../../assets/video/cimac-hero.mp4" type="video/mp4">
-  </video>
+<!-- HERO -->
+<section class="hero hero-video on-dark hero-photo-wrap">
+  <img class="hero-media hero-photo" src="../../assets/img/props/hero-anahuac.webp" alt="" aria-hidden="true" fetchpriority="high">
   <div class="hero-shade"></div>
   <div class="wrap lp-hero">
     <div>
@@ -88,19 +85,6 @@
 </section>
 
 
-<!-- INTERÉS -->
-<section class="what" id="proceso">
-  <div class="wrap">
-    <div class="reveal">
-      <p class="eyebrow">Qué es un remate hipotecario</p>
-      <h2 class="what-title">Un activo inmobiliario, <strong>con cada paso documentado.</strong></h2>
-    </div>
-    <div class="reveal">
-      <p class="body">Es una propiedad cuyo crédito hipotecario dejó de pagarse. El banco vende esa deuda con descuento; nosotros la compramos, resolvemos lo legal y vendemos el inmueble en regla. De esa diferencia sale tu rendimiento.</p>
-    </div>
-    <div class="trio trio-wide reveal"><div><h3>1. Primero invertimos nosotros</h3><p>Ponemos nuestro capital en cada propiedad, y solo si pasa nuestro protocolo de 23 puntos.</p></div><div><h3>2. Resolvemos el proceso legal</h3><p>22 abogados especializados llevan el juicio, la posesión y la regularización.</p></div><div><h3>3. Vendemos y recibes tu retorno</h3><p>Te acompañamos hasta la venta, en un tiempo promedio de 18 meses desde la firma. Tiempos aproximados.</p></div></div>
-  </div>
-</section>
 <!-- CARTERAS (bancos y fondos) -->
 <section class="lp-banks">
   <div class="wrap">
@@ -116,6 +100,19 @@
       <div class="logo-slot"><img src="../../assets/img/logos/web/adamantine.png" alt="Adamantine" style="width:calc(123px*var(--ps));height:calc(21px*var(--ps))"></div>
       <div class="logo-slot"><img src="../../assets/img/logos/web/secorse.png" alt="Secorse" style="width:calc(125px*var(--ps));height:calc(21px*var(--ps))"></div>
     </div>
+  </div>
+</section>
+<!-- INTERÉS -->
+<section class="what" id="proceso">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Qué es un remate hipotecario</p>
+      <h2 class="what-title">Un activo inmobiliario, <strong>con cada paso documentado.</strong></h2>
+    </div>
+    <div class="reveal">
+      <p class="body">Es una propiedad cuyo crédito hipotecario dejó de pagarse. El banco vende esa deuda con descuento; nosotros la compramos, resolvemos lo legal y vendemos el inmueble en regla. De esa diferencia sale tu rendimiento.</p>
+    </div>
+    <div class="trio trio-wide reveal"><div><h3>1. Primero invertimos nosotros</h3><p>Ponemos nuestro capital en cada propiedad, y solo si pasa nuestro protocolo de 23 puntos.</p></div><div><h3>2. Resolvemos el proceso legal</h3><p>22 abogados especializados llevan el juicio, la posesión y la regularización.</p></div><div><h3>3. Vendemos y recibes tu retorno</h3><p>Te acompañamos hasta la venta, en un tiempo promedio de 18 meses desde la firma. Tiempos aproximados.</p></div></div>
   </div>
 </section>
 <!-- DESEO -->
@@ -167,6 +164,73 @@
         <span class="pr-logo"><img src="../../assets/img/logos/medios/milenio.png" alt="Milenio" style="height:22px;width:120px" loading="lazy"></span>
         <span class="t">El experto en real estate Miguel Álvarez del Castillo explica cómo funciona la inversión en remates.</span><small>Mayo 2023</small>
       </a></div>
+  </div>
+</section>
+<!-- PROPIEDADES -->
+<section class="lp-props soft">
+  <div class="wrap">
+    <div class="props reveal" aria-label="Inmuebles adquiridos por CIMAC">
+      <div class="props-head">
+        <div>
+          <p class="eyebrow">Portafolio</p>
+          <h3>Inmuebles adquiridos por CIMAC.</h3>
+        </div>
+        <div class="props-nav"><button type="button" class="props-btn" data-dir="-1" aria-label="Anterior">←</button><button type="button" class="props-btn" data-dir="1" aria-label="Siguiente">→</button></div>
+      </div>
+      <div class="props-track" tabindex="0">
+        <article class="prop">
+          <div class="prop-photo"><img src="../../assets/img/props/casa-tecamac.webp" alt="Casa en Villa del Real 6ª Sección, Tecámac, Estado de México" loading="lazy" width="960" height="640"><span class="prop-tag">Adjudicado</span></div>
+          <div class="prop-body">
+            <p class="prop-type">Casa</p>
+            <p class="prop-loc">Villa del Real 6ª Sección, Tecámac, Estado de México</p>
+            <div class="prop-price"><div><span>Costo de inversión</span><b>$550,000</b></div><div class="pp-val"><span>Valor comercial</span><b>$950,000</b></div></div>
+            <div class="prop-stats one"><div><b>39.3%</b><span>Rendimiento neto<br><em>al final de la operación</em></span></div></div>
+            <div class="prop-ctas"><a href="#registro" data-goto-form data-goal="reunion" class="btn btn-outline">Conoce más</a><a href="#registro" data-goto-form data-goal="reunion" class="btn btn-primary">Quiero invertir</a></div>
+          </div>
+        </article>
+        <article class="prop">
+          <div class="prop-photo"><img src="../../assets/img/props/depto-azcapotzalco.webp" alt="Departamento en Fracc. Industrial Vallejo, Azcapotzalco, CDMX" loading="lazy" width="960" height="640"><span class="prop-tag">Adjudicado</span></div>
+          <div class="prop-body">
+            <p class="prop-type">Departamento</p>
+            <p class="prop-loc">Fracc. Industrial Vallejo, Azcapotzalco, CDMX</p>
+            <div class="prop-price"><div><span>Costo de inversión</span><b>$850,000</b></div><div class="pp-val"><span>Valor comercial</span><b>$1,750,000</b></div></div>
+            <div class="prop-stats one"><div><b>59.45%</b><span>Rendimiento neto<br><em>al final de la operación</em></span></div></div>
+            <div class="prop-ctas"><a href="#registro" data-goto-form data-goal="reunion" class="btn btn-outline">Conoce más</a><a href="#registro" data-goto-form data-goal="reunion" class="btn btn-primary">Quiero invertir</a></div>
+          </div>
+        </article>
+        <article class="prop">
+          <div class="prop-photo"><img src="../../assets/img/props/depto-venustiano-carranza.webp" alt="Departamento en Nicolás Bravo, Venustiano Carranza, CDMX" loading="lazy" width="960" height="640"><span class="prop-tag">Vendido</span></div>
+          <div class="prop-body">
+            <p class="prop-type">Departamento</p>
+            <p class="prop-loc">Nicolás Bravo, Venustiano Carranza, CDMX</p>
+            <div class="prop-price"><div><span>Costo de inversión</span><b>$900,000</b></div><div class="pp-val"><span>Valor comercial</span><b>$1,450,000</b></div></div>
+            <div class="prop-stats one"><div><b>35.01%</b><span>Rendimiento neto<br><em>al final de la operación</em></span></div></div>
+            <div class="prop-ctas"><a href="#registro" data-goto-form data-goal="reunion" class="btn btn-outline">Conoce más</a><a href="#registro" data-goto-form data-goal="reunion" class="btn btn-primary">Quiero invertir</a></div>
+          </div>
+        </article>
+        <article class="prop">
+          <div class="prop-photo"><img src="../../assets/img/props/depto-miguel-hidalgo.webp" alt="Departamento en Anáhuac I Sección, Miguel Hidalgo, CDMX" loading="lazy" width="960" height="640"><span class="prop-tag">Adjudicado</span></div>
+          <div class="prop-body">
+            <p class="prop-type">Departamento</p>
+            <p class="prop-loc">Anáhuac I Sección, Miguel Hidalgo, CDMX</p>
+            <div class="prop-price"><div><span>Costo de inversión</span><b>$2,850,000</b></div><div class="pp-val"><span>Valor comercial</span><b>$4,900,000</b></div></div>
+            <div class="prop-stats one"><div><b>42.61%</b><span>Rendimiento neto<br><em>al final de la operación</em></span></div></div>
+            <div class="prop-ctas"><a href="#registro" data-goto-form data-goal="reunion" class="btn btn-outline">Conoce más</a><a href="#registro" data-goto-form data-goal="reunion" class="btn btn-primary">Quiero invertir</a></div>
+          </div>
+        </article>
+        <article class="prop">
+          <div class="prop-photo"><img src="../../assets/img/props/casa-huixquilucan.webp" alt="Casa en Huixquilucan, Estado de México" loading="lazy" width="960" height="640"><span class="prop-tag">Remate hipotecario</span></div>
+          <div class="prop-body">
+            <p class="prop-type">Casa</p>
+            <p class="prop-loc">Huixquilucan, Estado de México</p>
+            <div class="prop-price"><div><span>Costo de inversión</span><b>$5,500,000</b></div><div class="pp-val"><span>Valor comercial</span><b>$9,500,000</b></div></div>
+            <div class="prop-stats one"><div><b>44%</b><span>Rendimiento esperado<br><em>al final de la operación</em></span></div></div>
+            <div class="prop-ctas"><a href="#registro" data-goto-form data-goal="reunion" class="btn btn-outline">Conoce más</a><a href="#registro" data-goto-form data-goal="reunion" class="btn btn-primary">Quiero invertir</a></div>
+          </div>
+        </article>
+      </div>
+      <p class="props-note">Inmuebles adquiridos por CIMAC. El rendimiento es el resultado estimado de cada operación, no es una promesa: se confirma por escrito antes de firmar. Tiempos aproximados.</p>
+    </div>
   </div>
 </section>
 <!-- ACCIÓN -->

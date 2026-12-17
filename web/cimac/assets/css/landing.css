@@ -292,3 +292,12 @@ html{scroll-padding-top:96px}
   .lp-goals{margin:22px 0}
   .lp-goal{padding:15px 18px}
 }
+
+/* v7 · carrusel de propiedades y foto fija en el inicio */
+.lp-props{background:#fff;padding:clamp(64px,7vw,96px) 0}
+.lp-props.soft{background:var(--ice)}
+.lp-props .props{margin-top:0}
+.lp-props .prop{border-color:transparent}
+.lp-props:not(.soft) .prop{border-color:var(--line-light)}
+.hero-photo-wrap .hero-shade{background:linear-gradient(180deg,rgba(10,15,28,.55),rgba(10,15,28,.82) 60%,rgba(10,15,28,.95))}
+@media (prefers-reduced-motion:reduce){.hero-photo-wrap .hero-media.hero-photo{display:block}}

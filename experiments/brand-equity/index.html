@@ -65,7 +65,7 @@ h2{font-size:clamp(28px,3.4vw,42px);margin:10px 0 14px}
 .calc .f{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:12px;margin-top:12px;align-items:end}.calc .wide{grid-column:1/-1}
 .calc label>span{font-size:12px;line-height:1.35}.calc input{background:var(--pan)}
 .how{margin-top:22px;font-size:14px;color:#cfcfcd}.how small{display:block;font-size:13px;color:var(--soft)}
-@media(min-width:861px){.solo .card{display:grid;grid-template-columns:1fr 1fr;gap:36px 56px}.solo .bars{margin-top:0;align-content:center;grid-area:1/2}.solo .money{grid-column:1/-1;margin-top:0;padding-top:28px}.solo .calc{grid-template-columns:1fr 1fr}}
+@media(min-width:861px){.solo .card{display:grid;grid-template-columns:1fr 1fr;gap:36px 56px}.solo .bars{margin-top:0;align-content:center;grid-area:1/2}.solo .money{grid-column:1/-1;margin-top:0;padding-top:28px}.solo .calc{grid-template-columns:1fr 1fr}.solo .calc li:last-child{grid-column:1/-1}}
 .cov{font-size:13px;color:var(--soft);margin-top:6px}.low{color:var(--y)}.no{opacity:.55}
 #pick{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;align-items:end;margin-top:32px;max-width:780px}#pick input{height:46px}
 .go{background:var(--y);border-color:var(--y);color:#111;font-weight:500;padding:0 32px}@media(hover:hover){.go:hover{background:#ffc94a;border-color:#ffc94a}}
@@ -169,8 +169,7 @@ m reseñas que "pesa" el promedio</code></li>
     <li><h3>Confianza</h3><p>Quejas formales en el Buró Comercial de Profeco por sucursal. Quien se toma la molestia de quejarse ahí manda una señal fuerte.</p></li>
     <li><h3>Precio premium</h3><p>Cuánto más cobra la marca que lugares del mismo tipo en su zona. Una marca fuerte cobra más por el mismo corte.</p></li>
     <li><h3>Índice</h3><p>Promedio ponderado de los seis componentes, de 0 a 100. Los pesos cambian por industria. Si falta un componente, su peso se reparte entre los demás y el análisis se marca como preliminar.</p></li>
-    <li><h3>Valor en pesos</h3><p>El índice fija la regalía que pagaría alguien por esa marca. Se aplica a las ventas, estimadas con los clientes al día o reales si las tienes; se quita la parte de sistema y los impuestos, y se trae a valor presente.</p><code>ventas = sucursales · clientes al día · ticket · días abiertos
-regalía = mín + (máx − mín) · índice/100
+    <li><h3>Valor en pesos</h3><p>El índice fija la regalía que pagaría alguien por esa marca. Se aplica a las ventas reales, se quita la parte de sistema y los impuestos, y se trae a valor presente. Sin ventas reales solo mostramos qué porcentaje de las ventas valdría la marca.</p><code>regalía = mín + (máx − mín) · índice/100
 ahorro = ventas · regalía · %marca · (1 − ISR)
 valor = ahorro · (1 + g) / (r − g)</code></li>
   </ol>
@@ -200,10 +199,10 @@ const COMP=[['q','Calidad con respaldo'],['vol','Volumen'],['vel','Velocidad'],[
 // ---------- Marcas ----------
 // s: 'ver' con fuente, 'est' supuesto inicial, 'you' capturado por el usuario, '' sin dato. t: aclaración.
 const f=(v,s='est',u,t)=>({v,s,u,t});
-const KEYS=['units','stot','cmin','cmax','days','roy','ticket',...IND.rest.srcs.flatMap(s=>[s.k+'_r',s.k+'_v',s.k+'_n']),'s0','s1','sent','prof'];
+const KEYS=['units','stot','roy','ebitda','ticket',...IND.rest.srcs.flatMap(s=>[s.k+'_r',s.k+'_v',s.k+'_n']),'s0','s1','sent','prof'];
 const brand=name=>({name,sub:'',d:Object.fromEntries(KEYS.map(k=>[k,f('','')]))});
-const DEF={cmin:150,cmax:350,days:360};                    // supuestos propios, sin fuente: valen mientras el campo esté vacío
-const ASEED=()=>({ref:f('',''),rmin:f(2),rmax:f(9),share:f(60),tax:f(30),r:f(14),g:f(3)});
+const VIPS='https://www.bmv.com.mx/docs-pub/prospect/ALSEA-prosp1-25062014-073749-1.pdf'; // Alsea pagó 8,200 mdp por Vips; EBITDA 2013: 962.7 mdp
+const ASEED=()=>({ref:f('',''),rmin:f(2),rmax:f(9),share:f(60),tax:f(30),r:f(14),g:f(3),mult:f(8.5,'ver',VIPS)});
 
 // ---------- Estado (guardado solo en este navegador) ----------
 // lib: marcas guardadas · sel: una marca, o dos si se compara · tab: cuál se edita
@@ -212,9 +211,10 @@ const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').trim().replace(/
 let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
 if(!S||!S.lib)S={ind:'rest',lib:[],sel:[],a:ASEED(),tab:0};
 if(S.a.ref.s==='est')S.a.ref=f('','');                     // antes había un ticket fijo de $600
-for(const b of S.lib){                                     // marcas guardadas antes del cálculo por clientes al día
+S.a={...ASEED(),...S.a};
+for(const b of S.lib){                                     // marcas guardadas con versiones anteriores
   const o=b.d.sales;for(const k of KEYS)b.d[k]=b.d[k]||f('','');
-  if(o&&+o.v&&+b.d.units.v)b.d.stot=f(o.v*b.d.units.v,'you');delete b.d.sales;
+  if(o&&+o.v&&+b.d.units.v)b.d.stot=f(o.v*b.d.units.v,'you');for(const k of ['sales','cmin','cmax','days'])delete b.d[k];
 }
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const cur=()=>S.lib[S.sel[S.tab]];
@@ -257,17 +257,15 @@ function score(b){
   return {c,qa,tot,gr,...index(c,Object.keys(I.W))};
 }
 const as=k=>has(S.a[k])?+S.a[k].v:+ASEED()[k].v;             // supuesto escrito por ti, o el inicial si está vacío
-const dv=(b,k)=>has(b.d[k])?+b.d[k].v:DEF[k];
-function value(idx,b){                                      // todo va en pares [mínimo, máximo]; con ventas reales son iguales
-  const d=b.d,real=n(d.stot);
-  const day=[dv(b,'cmin'),dv(b,'cmax')].sort((x,y)=>x-y);
-  const sales=real?[real,real]:day.map(c=>n(d.units)*c*n(d.ticket)*dv(b,'days'));
+function value(idx,b){                                      // k: cuánto vale la marca por cada peso de ventas; sin ventas reales no hay pesos
+  const d=b.d,sales=n(d.stot)||null;
   const auto=idx==null?null:(as('rmin')+(as('rmax')-as('rmin'))*idx/100)/100;
   const roy=has(d.roy)?n(d.roy)/100:auto;
-  const gap=(as('r')-as('g'))/100,ok=sales[1]>0&&roy!=null;
-  const save=ok?sales.map(x=>x*roy*as('share')/100*(1-as('tax')/100)):null;
-  const v=ok&&gap>0?save.map(x=>x*(1+as('g')/100)/gap):null;
-  return {real:!!real,day,sales:sales[1]>0?sales:null,auto,roy,gap,save,v,mid:v?(v[0]+v[1])/2:null};
+  const sv=s=>roy*Math.max(0,Math.min(100,s))/100*(1-as('tax')/100);      // ahorro por peso vendido
+  const kf=(s,t)=>roy!=null&&t>as('g')?sv(s)*(1+as('g')/100)/((t-as('g'))/100):null;
+  const k=kf(as('share'),as('r')),lo=kf(as('share')-10,as('r')+2),hi=kf(as('share')+10,as('r')-2);
+  const peso=x=>sales&&x!=null?sales*x:null,biz=n(d.ebitda)*as('mult')||null;
+  return {sales,auto,roy,sv:roy==null?null:sv(as('share')),gapOk:as('r')>as('g'),k,v:peso(k),lo:peso(lo),hi:peso(hi),biz};
 }
 
 // ---------- Formato ----------
@@ -276,8 +274,6 @@ const mxn=x=>{if(!isFinite(x))return '—';const a=Math.abs(x);
   if(a>=1e9)return '$'+(x/1e9).toLocaleString('es-MX',{maximumFractionDigits:1})+' mil millones';
   if(a>=1e6)return '$'+Math.round(x/1e6).toLocaleString('es-MX')+' millones';
   return '$'+nf.format(Math.round(x));};
-const rng=p=>{if(!p)return '—';const [a,b]=p.map(mxn);if(a===b)return a;   // "$122 a $286 millones"
-  const u=/ (mil )?millones$/,ua=(a.match(u)||[''])[0];return (ua&&b.endsWith(ua)&&ua.length===(b.match(u)||[''])[0].length?a.replace(u,''):a)+' a '+b};
 const pct=x=>(x*100).toLocaleString('es-MX',{maximumFractionDigits:1})+'%';
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const hi=s=>`<b style="font-weight:400;color:#fff">${esc(s)}</b>`;
@@ -296,29 +292,34 @@ function drawPick(){
   $('lib').innerHTML=S.lib.map(b=>`<option value="${esc(b.name)}">`).join('');
 }
 const fld=(b,li,k,lbl,ph,cls)=>{                             // campo del cálculo: de la marca (li) o supuesto compartido
-  const o=li==null?S.a[k]:b.d[k],v=k==='stot'&&has(o)?nf.format(o.v):o.v,s=o.s||(ph!=='Sin dato'&&k!=='stot'?'est':'no');
+  const o=li==null?S.a[k]:b.d[k],big=k==='stot'||k==='ebitda',v=big&&has(o)?nf.format(o.v):o.v,s=o.s||(ph!=='Sin dato'&&!big?'est':'no');
   return `<label${cls?` class="${cls}"`:''}><span><i class="dot d-${s}" title="${TT[s]||'Sin dato'}"></i>${lbl}</span><input inputmode="decimal" data-c="${k}" data-i="${li==null?'':li}" placeholder="${ph}" value="${esc(v)}"></label>`};
 function money({b,s,val:x},li,two){
   const d=b.d,A=ASEED(),a=k=>String(A[k].v),y=two?' Vale para las dos marcas.':'';
-  const miss=[!x.sales&&!n(d.units)&&'el número de sucursales',!x.sales&&!n(d.ticket)&&'el ticket promedio',x.roy==null&&'algún dato del índice'].filter(Boolean);
-  const mine=has(d.cmin)&&has(d.cmax);
-  const tag=x.real?'Con las ventas reales que capturaste.':mine?'Estimado con los clientes al día que capturaste.':'Ejercicio con supuestos: faltan los clientes al día reales.';
+  const over=x.v&&x.biz&&x.v>x.biz;
+  const top=!x.gapOk?'<p class="soft" style="font-size:14px">La tasa de descuento debe ser mayor que el crecimiento.</p>':
+    x.k==null?'<p class="soft" style="font-size:14px">Para calcularlo falta algún dato del índice.</p>':
+    !x.sales?`<b>≈ ${Math.round(x.k*100)}% de sus ventas anuales</b><p class="cov low">Supuesto, sin valor en pesos: faltan las ventas reales. Escríbelas en el paso 1.</p>`:
+    `<b>${mxn(x.v)}</b><p class="cov">${x.hi==null?'La tasa está muy cerca del crecimiento: un cambio pequeño mueve mucho el resultado.':`De ${mxn(x.lo)} a ${mxn(x.hi)} si la tasa se mueve 2 puntos y la parte que es marca 10.`}</p>${over?'<p class="cov low">La marca sale más cara que el negocio completo. Revisa las ventas, la regalía y el EBITDA.</p>':''}`;
   return `<div class="money"><p class="lb">Valor estimado de la marca</p>
-   <div data-o>${x.v?`<b>${rng(x.v)}</b><p class="cov${x.real||mine?'':' low'}">${tag}</p>`:`<p class="soft" style="font-size:14px">${miss.length?`Para calcularlo falta: ${list(miss)}.`:x.gap<=0?'La tasa de descuento debe ser mayor que el crecimiento.':'Revisa los datos del cálculo: las ventas salen en cero.'}</p>`}</div>
+   <div data-o>${top}</div>
    <p class="how">Cómo se calcula<small>Puedes cambiar cualquier número. Si lo borras, vuelve el valor inicial.</small></p>
    <ol class="calc">
-    <li><h4><span>1. Ventas al año</span><span data-o>${rng(x.sales)}</span></h4>
-     <p class="src" data-o>${x.real?'Se usan las ventas reales. Los clientes al día y el ticket no cuentan en este paso.':'Sucursales × clientes al día × ticket × días abiertos.'}</p>
-     <div class="f">${fld(b,li,'units','Sucursales','Sin dato')}${fld(b,li,'cmin','Clientes al día por sucursal, mínimo',DEF.cmin)}${fld(b,li,'cmax','Clientes al día por sucursal, máximo',DEF.cmax)}${fld(b,li,'ticket','Ticket por persona, $','Sin dato')}${fld(b,li,'days','Días abiertos al año',DEF.days)}${fld(b,li,'stot','Ventas reales al año de toda la marca, $. Si las tienes, sustituyen el estimado','Opcional','wide')}</div></li>
+    <li><h4><span>1. Ventas al año</span><span data-o>${x.sales?mxn(x.sales):'Falta'}</span></h4>
+     <p class="src">Las reales, de toda la marca. No las estimamos: sin ellas no hay valor en pesos.</p>
+     <div class="f">${fld(b,li,'stot','Ventas reales al año, $','Pídelas al cliente','wide')}</div></li>
     <li><h4><span>2. Regalía por usar la marca</span><span data-o>${x.roy==null?'—':pct(x.roy)}</span></h4>
-     <p class="src" data-o>${has(d.roy)?'La escribiste tú; ya no depende del índice.':s.idx==null?'Sale del índice de marca.':`Índice de ${Math.round(s.idx)}: entre ${as('rmin')}% (índice 0) y ${as('rmax')}% (índice 100) de las ventas.`}</p>
-     <div class="f">${fld(b,li,'roy','Regalía, %',x.auto==null?'Sin dato':(x.auto*100).toFixed(1))}</div></li>
-    <li><h4><span>3. Ahorro por ser dueño, al año</span><span data-o>${rng(x.save)}</span></h4>
+     <p class="src" data-o>${has(d.roy)?'La escribiste tú; ya no depende del índice.':s.idx==null?'Sale del índice de marca.':`Índice de ${Math.round(s.idx)}: entre ${as('rmin')}% (índice 0) y ${as('rmax')}% (índice 100) de las ventas. Si la marca cobra o paga regalías, usa la real.`}</p>
+     <div class="f">${fld(b,li,'roy','Regalía, %',x.auto==null?'Sin dato':(x.auto*100).toFixed(1),'wide')}</div></li>
+    <li><h4><span>3. Ahorro por ser dueño, al año</span><span data-o>${x.sv==null?'—':x.sales?mxn(x.sales*x.sv):pct(x.sv)+' de las ventas'}</span></h4>
      <p class="src">Ventas × regalía × parte que es marca, menos ISR.${y}</p>
      <div class="f">${fld(b,null,'share','Parte que es marca, %',a('share'))}${fld(b,null,'tax','ISR, %',a('tax'))}</div></li>
-    <li><h4><span>4. Valor de la marca hoy</span><span data-o>${rng(x.v)}</span></h4>
+    <li><h4><span>4. Valor de la marca hoy</span><span data-o>${x.k==null?'—':x.v?mxn(x.v):'≈ '+Math.round(x.k*100)+'% de las ventas'}</span></h4>
      <p class="src">Ahorro × (1 + crecimiento) ÷ (tasa de descuento − crecimiento).${y}</p>
      <div class="f">${fld(b,null,'r','Tasa de descuento, %',a('r'))}${fld(b,null,'g','Crecimiento, %',a('g'))}</div></li>
+    <li><h4><span>5. Contra el negocio completo</span><span data-o>${!x.biz?'Opcional':x.v?`La marca es ${Math.round(x.v/x.biz*100)}% de ${mxn(x.biz)}`:`Negocio: ${mxn(x.biz)}`}</span></h4>
+     <p class="src">EBITDA × múltiplo. Es un tope: la marca no debería valer más que el negocio. Referencia: Alsea pagó 8.5 veces el EBITDA por Vips en 2014 (<a href="${VIPS}" target="_blank" rel="noopener">prospecto</a>).${y&&' El múltiplo vale para las dos marcas.'}</p>
+     <div class="f">${fld(b,li,'ebitda','EBITDA al año, $','Opcional')}${fld(b,null,'mult','Múltiplo, veces',a('mult'))}</div></li>
    </ol></div>`;
 }
 function drawRes(soft){                                     // soft: actualiza sin reemplazar el campo donde estás escribiendo
@@ -370,7 +371,7 @@ function versus(R,shared,A,B,w){
     t+=`${names[w]} tiene la marca más fuerte por ${Math.round(Math.abs(A-B))} puntos, sobre todo por ${list(lead)}.`;
   }
   if(R[0].val.v&&R[1].val.v){
-    const vw=R[0].val.mid>=R[1].val.mid?0:1;
+    const vw=R[0].val.v>=R[1].val.v?0:1;
     t+=w>=0&&vw!==w?` Pero en pesos vale más ${names[vw]}, porque vende más en total: la marca gana por prestigio, el tamaño gana en valor.`:` En pesos vale más ${names[vw]}.`;
   }
   return t;
@@ -502,7 +503,7 @@ document.addEventListener('input',e=>{
   if(isCalc(t)){
     const b=t.dataset.i===''?null:S.lib[+t.dataset.i],k=t.dataset.c,o=(b?b.d:S.a)[k];
     o.v=t.value.replace(/[^\d.]/g,'');o.s=o.v===''?'':'you';delete o.u;delete o.t;
-    if(o.v===''){if(!b)S.a[k]=ASEED()[k];else if(b.gm&&(k==='units'||k==='ticket'))fromMapsBiz(b)}
+    if(o.v===''){if(!b)S.a[k]=ASEED()[k];}
     drawRes(true);drawForm();drawAssume();save();return;
   }
   if(!g)return;

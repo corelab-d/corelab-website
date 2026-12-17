@@ -1781,3 +1781,30 @@
     .art-video.on{aspect-ratio:9/16}
     .art-play-ico{transform:scale(.8)}
   }
+
+/* v102 · 8 logos de bancos y fondos: dos filas de 4 */
+  .portfolios .logo-row{grid-template-columns:repeat(4,1fr);--ps:.78}
+  .portfolios .logo-slot{padding:12px}
+  .conviccion .logo-row{grid-template-columns:repeat(4,1fr);--ps:.8}
+  @media (max-width:900px){.conviccion .logo-row{grid-template-columns:repeat(4,1fr);--ps:.56}}
+  @media (max-width:640px){.portfolios .logo-row,.conviccion .logo-row{grid-template-columns:repeat(4,1fr);gap:6px;--ps:.46}.portfolios .logo-slot,.conviccion .logo-slot{padding:6px;height:64px}}
+  @media (max-width:640px){.portfolios .logo-row{margin-top:24px}}
+
+/* v102 · credenciales del fundador (ITAM y AMPCOR) */
+  .creds{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+  .cred{display:flex;align-items:center;gap:14px;padding:12px 18px 12px 14px;border-radius:12px;background:var(--mist);border:1px solid var(--line-light)}
+  .cred img{display:block;width:auto;flex:none}
+  .cred-itam{height:30px}
+  .cred-ampcor{height:40px}
+  .cred span{font-size:13px;line-height:1.35;color:var(--text-soft)}
+  .cred b{display:block;font-size:15px;font-weight:500;color:var(--navy)}
+  .founder-card .cred{background:rgba(255,255,255,.06);border-color:rgba(157,184,245,.18)}
+  .founder-card .cred img{filter:brightness(0) invert(1);opacity:.92}
+  .founder-card .cred span{color:var(--steel)}
+  .founder-card .cred b{color:#fff}
+  @media (max-width:640px){.cred{width:100%}}
+  .founder-card .cred img,.leader .cred img{width:auto;max-width:none;aspect-ratio:auto;object-fit:contain;border-radius:0}
+  .founder-card .cred .cred-itam,.leader .cred .cred-itam{height:30px}
+  .founder-card .cred .cred-ampcor,.leader .cred .cred-ampcor{height:40px}
+  @media (max-width:640px){.founder-card .cred img{max-width:none}}
+  .founder-card .cred img{position:static;inset:auto;margin:0;box-shadow:none;border:0;align-self:center}

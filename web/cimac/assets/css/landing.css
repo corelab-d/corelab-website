@@ -301,3 +301,6 @@ html{scroll-padding-top:96px}
 .lp-props:not(.soft) .prop{border-color:var(--line-light)}
 .hero-photo-wrap .hero-shade{background:linear-gradient(180deg,rgba(10,15,28,.55),rgba(10,15,28,.82) 60%,rgba(10,15,28,.95))}
 @media (prefers-reduced-motion:reduce){.hero-photo-wrap .hero-media.hero-photo{display:block}}
+/* v8 · 8 logos de bancos y fondos: dos filas de 4 */
+.lp-banks .logo-row{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:640px){.lp-banks .logo-row{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;--ps:.46}.lp-banks .logo-slot{height:64px;padding:6px}}

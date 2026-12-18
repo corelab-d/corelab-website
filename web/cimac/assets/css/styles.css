@@ -1851,3 +1851,10 @@
   .solo-props .props{margin-top:0}
   @media(max-width:1100px){.logo-row.bank-grid{--ps:.92}.logo-row.bank-grid .logo-slot{height:120px}}
   @media(max-width:760px){.logo-row.bank-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;--ps:.76}.bancos .logo-row.bank-grid{margin-top:24px}.logo-row.bank-grid .logo-slot{height:92px;padding:8px}}
+
+  /* ---------- Logos: color original sobre fondo claro; en blanco solo sobre azul (.founder-card, .aia-assoc) ---------- */
+  .mentions .marquee img,.learn-logos img,.learn-logos img:hover{filter:none;opacity:1;mix-blend-mode:normal}
+  /* El CEO: su logo es blanco, así que lleva su propio fondo oscuro */
+  .pr-more img[alt="El CEO"]{filter:none}
+  .logo-box:has(img[src*="/elceo.png"]),.pr-marquee img[src*="/elceo.png"],.pr-more img[src*="/elceo.png"]{background:#17233D;box-shadow:0 0 0 7px #17233D;border-radius:2px}
+  .pr-more img[src*="/elceo.png"]{margin:7px}

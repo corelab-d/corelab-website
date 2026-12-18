@@ -43,7 +43,7 @@ html{scroll-padding-top:96px}
 .lf-row{margin:0 0 14px;border:0;padding:0}
 .lf-row.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .lf label{display:block;font-size:13.5px;font-weight:500;color:var(--ink)}
-.lf input[type=text],.lf input[type=email],.lf input[type=tel],.lf select{display:block;width:100%;margin-top:6px;font:inherit;font-size:15.5px;font-weight:400;color:var(--ink);background-color:#F4F6FA;border:1px solid transparent;border-radius:10px;padding:12px 14px;transition:border-color .2s,background .2s,box-shadow .2s;appearance:none;-webkit-appearance:none}
+.lf input[type=text],.lf input[type=email],.lf input[type=tel],.lf select{display:block;width:100%;margin-top:6px;font:inherit;font-size:16px;font-weight:400;color:var(--ink);background-color:#F4F6FA;border:1px solid transparent;border-radius:10px;padding:12px 14px;transition:border-color .2s,background .2s,box-shadow .2s;appearance:none;-webkit-appearance:none}
 .lf select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1.5l5 5 5-5' stroke='%235A667C' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
 .lf input:focus,.lf select:focus{outline:0;background-color:#fff;border-color:var(--bright);box-shadow:0 0 0 4px rgba(48,90,191,.14)}
 .lf label.bad input,.lf label.bad select{border-color:#D14343;background-color:#FDF3F3}

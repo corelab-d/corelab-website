@@ -1670,7 +1670,7 @@
   .am-row.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   .am-form label{display:block;font-size:13.5px;font-weight:500;color:var(--ink)}
   .am-form label small{font-weight:400;color:var(--steel)}
-  .am-form input[type=text],.am-form input[type=email],.am-form input[type=tel],.am-form select,.am-form textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:15.5px;font-weight:400;color:var(--ink);background:#F4F6FA;border:1px solid transparent;border-radius:10px;padding:12px 14px;transition:border-color .2s,background .2s,box-shadow .2s}
+  .am-form input[type=text],.am-form input[type=email],.am-form input[type=tel],.am-form select,.am-form textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:16px;font-weight:400;color:var(--ink);background:#F4F6FA;border:1px solid transparent;border-radius:10px;padding:12px 14px;transition:border-color .2s,background .2s,box-shadow .2s}
   .am-form textarea{resize:vertical;min-height:80px}
   .am-form input:focus,.am-form select:focus,.am-form textarea:focus{outline:0;background:#fff;border-color:var(--bright);box-shadow:0 0 0 4px rgba(48,90,191,.14)}
   .am-form label.bad input,.am-form label.bad select{border-color:#D14343;background:#FDF3F3}
@@ -1857,3 +1857,5 @@
   .pr-more img[alt="El CEO"]{filter:none}
   .logo-box:has(img[src*="/elceo.png"]),.pr-marquee img[src*="/elceo.png"],.pr-more img[src*="/elceo.png"]{background:#17233D;box-shadow:0 0 0 7px #17233D;border-radius:2px}
   .pr-more img[src*="/elceo.png"]{margin:7px}
+  /* Celular angosto: el botón largo de Metodología no debe ensanchar la página */
+  @media (max-width:640px){.method>.wrap{grid-template-columns:minmax(0,1fr)}.method .btn-outline{white-space:normal;text-align:center}}

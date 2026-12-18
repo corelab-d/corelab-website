@@ -1832,7 +1832,7 @@
     .hero .proof div.item{border-bottom:0!important}
     .hero .proof div.item:nth-child(-n+2){padding-bottom:8px!important}
     .scroll-hint{display:block;font-size:13px;color:var(--sky);margin:0 0 10px}
-    .learn-logos{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;align-items:center;gap:12px}
+    .learn-logos{display:grid;grid-template-columns:repeat(5,auto);justify-content:space-between;align-items:center;gap:8px}
     .learn-logos img{height:auto!important;max-height:48px;max-width:100%;width:auto}
     .learn-logos img[alt="ITAM"]{height:auto!important;max-height:21px}
   }

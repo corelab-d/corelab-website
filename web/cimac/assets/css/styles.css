@@ -1816,3 +1816,24 @@
   @media (max-width:1000px){.pr-more{grid-template-columns:repeat(2,1fr)}}
   @media (max-width:640px){.pr-more{grid-template-columns:1fr}}
   .pr-more img[alt="El CEO"]{filter:brightness(.35) contrast(1.2)}
+
+/* v103 · revisión móvil antes del lanzamiento */
+  .nav-cta,.scroll-hint{display:none}
+  @media (max-width:900px){
+    .menu-btn{padding:12px 4px 12px 14px;margin-right:-4px;font-size:15px}
+    .nav.open ul{margin:0!important;left:0;right:0;width:auto;font-size:17px;gap:4px;padding:12px var(--gutter) 24px;box-shadow:0 24px 40px -20px rgba(0,0,0,.6)}
+    .nav.open ul li a{display:block;padding:12px 0}
+    .nav.open ul .nav-cta{display:block;margin-top:12px}
+    .nav.open ul .nav-cta .btn{display:flex;justify-content:center;width:100%;padding:16px 20px}
+  }
+  @media (max-width:640px){
+    .hero .proof .wrap{align-items:stretch}
+    .hero .proof div.item{padding:24px 14px 24px 0!important}
+    .hero .proof div.item:nth-child(even){padding-left:18px!important}
+    .hero .proof div.item{border-bottom:0!important}
+    .hero .proof div.item:nth-child(-n+2){padding-bottom:8px!important}
+    .scroll-hint{display:block;font-size:13px;color:var(--sky);margin:0 0 10px}
+    .learn-logos{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;align-items:center;gap:12px}
+    .learn-logos img{height:auto!important;max-height:58px;max-width:100%;width:auto}
+    .learn-logos img[alt="ITAM"]{height:auto!important;max-height:26px}
+  }

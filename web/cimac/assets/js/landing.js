@@ -32,7 +32,7 @@
   document.querySelectorAll('.lf-tabs input').forEach(r=>r.addEventListener('change',()=>setGoal(r.dataset.key)));
   {
     const first=document.querySelector('.lf-tabs input:checked');
-    if(first){setGoal(first.dataset.key);const q=(qs.get('cta')||'').toLowerCase();if(q)setGoal(q)}
+    if(first){setGoal(first.dataset.key);let q=(qs.get('cta')||window.LP_GOAL||'').toLowerCase();if(q==='ficha')q='expediente';if(q)setGoal(q)}
   }
 
   /* ---------- Botones que llevan al formulario ---------- */
@@ -63,6 +63,23 @@
       const card=t.querySelector('.prop');const step=card?card.getBoundingClientRect().width+20:320;
       t.scrollBy({left:step*Number(b.dataset.dir),behavior:'smooth'});
     }));
+  });
+
+  /* ---------- Calculadora de retorno (diversifica-tu-capital) ---------- */
+  document.querySelectorAll('[data-calc]').forEach(c=>{
+    const r=c.querySelector('input[type=range]'),f=n=>'$'+Math.round(n).toLocaleString('en-US');
+    const upd=()=>{const m=+r.value;
+      c.querySelector('[data-m]').textContent=f(m);
+      c.querySelector('[data-r]').textContent=f(m*.2)+' a '+f(m*.3);
+      c.querySelector('[data-t]').textContent=f(m*1.2)+' a '+f(m*1.3);
+      r.style.setProperty('--p',(m-r.min)/(r.max-r.min)*100+'%')};
+    r.addEventListener('input',upd);upd();
+    // el monto elegido se pasa al formulario
+    c.querySelector('[data-calc-go]').addEventListener('click',()=>{
+      const m=+r.value,i=m<=1e6?2:m<=3e6?3:m<=5e6?4:5;
+      document.querySelectorAll('select[name=monto]').forEach(s=>{s.selectedIndex=i});
+      (window.dataLayer=window.dataLayer||[]).push({event:'calculadora',calc_monto:m});
+    });
   });
 
   /* ---------- Entrevistas: el video se reproduce aquí mismo, sin sacar a la persona de la página ---------- */
@@ -168,7 +185,7 @@
           const mail=Object.assign({},lead,{_subject:'Nuevo lead · '+lead.segmento+' · '+lead.nombre,_replyto:lead.correo,_template:'table',_captcha:'false'});
           if(CFG.emailCopy.cc)mail._cc=CFG.emailCopy.cc;
           // con CRM el correo es solo copia y no bloquea; sin CRM es el único destino y un fallo debe verse
-          const send=fetch('https://formsubmit.co/ajax/'+CFG.emailCopy.to,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(mail)})
+          const send=fetch('https://formsubmit.co/ajax/'+CFG.emailCopy.to,{method:'POST',signal:(window.AbortSignal&&AbortSignal.timeout)?AbortSignal.timeout(40000):undefined,headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(mail)})
             .then(async r=>{const j=await r.json().catch(()=>({}));if(!r.ok||j.success==='false'||j.success===false)throw new Error('Correo: '+(j.message||r.status))});
           jobs.push(hasCrm?send.catch(()=>{}):send);
         }
@@ -193,3 +210,14 @@
     document.querySelectorAll('[data-ty-if]').forEach(el=>{el.hidden=!!l.interes&&l.interes!==el.dataset.tyIf});
     (window.dataLayer=window.dataLayer||[]).push({event:'lead_thankyou_view'});}catch(e){}}
 })();
+
+/* Medición (GTM): clics a WhatsApp, teléfono, correo y enlaces externos */
+document.addEventListener('click',e=>{
+  const a=e.target.closest&&e.target.closest('a[href]'); if(!a) return;
+  const h=a.getAttribute('href')||''; let ev=null;
+  if(/wa\.link|wa\.me|api\.whatsapp|whatsapp\.com/i.test(h)) ev='whatsapp_click';
+  else if(h.startsWith('tel:')) ev='phone_click';
+  else if(h.startsWith('mailto:')) ev='email_click';
+  else if(/^https?:/i.test(h)&&a.host!==location.host) ev='outbound_click';
+  if(ev)(window.dataLayer=window.dataLayer||[]).push({event:ev,link_url:a.href,link_text:(a.textContent||'').trim().slice(0,80)});
+},true);

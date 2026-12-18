@@ -1859,4 +1859,4 @@
   .pr-more img[src*="/elceo.png"]{margin:7px}
   /* Celular angosto: el botón largo de Metodología no debe ensanchar la página */
   @media (max-width:640px){.method>.wrap{grid-template-columns:minmax(0,1fr)}.method .btn-outline{white-space:normal;text-align:center}}
-  @media (max-width:640px){.team-grid{grid-template-columns:minmax(0,1fr)}.lp-ctas .btn{white-space:normal;text-align:center;max-width:100%}}
+  @media (max-width:640px){.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#equipo .team-grid{gap:10px}#equipo .team-grid div{padding:24px 14px;overflow-wrap:break-word}.lp-ctas .btn{white-space:normal;text-align:center;max-width:100%}}

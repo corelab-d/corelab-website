@@ -1050,7 +1050,7 @@
   /* v28: logos de Aprende más grandes y a color */
   .learn-logos{gap:52px}
   .learn-logos img{opacity:1}
-  .learn-logos img.logo-boxed{border-radius:12px}
+  .learn-logos img.logo-boxed{border-radius:8px}
   @media (max-width:640px){.learn-logos{gap:20px}.learn-logos img{transform:none;height:80px!important}}
   /* v29: logos de Aprende en gris; color al pasar el mouse */
   .learn-logos img{filter:grayscale(1) contrast(1.05);opacity:.6;transition:filter .3s ease,opacity .3s ease,transform .3s ease}
@@ -1361,7 +1361,6 @@
 
   /* v56: ITAM en la fila de logos + Masterclass con más presencia */
   .learn-logos{gap:36px;flex-wrap:nowrap}
-  .learn-logos img[alt="ITAM"]{height:48px!important}
   @media (max-width:640px){.learn-logos{flex-wrap:wrap;gap:22px}.learn-logos img[alt="ITAM"]{height:36px!important}}
   .learn-card{gap:28px}
   .mc-badge{display:inline-block;font-size:13px;font-weight:500;letter-spacing:.04em;color:var(--navy);background:#fff;padding:6px 12px;border-radius:999px}
@@ -1834,8 +1833,8 @@
     .hero .proof div.item:nth-child(-n+2){padding-bottom:8px!important}
     .scroll-hint{display:block;font-size:13px;color:var(--sky);margin:0 0 10px}
     .learn-logos{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;align-items:center;gap:12px}
-    .learn-logos img{height:auto!important;max-height:58px;max-width:100%;width:auto}
-    .learn-logos img[alt="ITAM"]{height:auto!important;max-height:26px}
+    .learn-logos img{height:auto!important;max-height:48px;max-width:100%;width:auto}
+    .learn-logos img[alt="ITAM"]{height:auto!important;max-height:21px}
   }
 
   /* ---------- Bancos y fondos: logos grandes en su color original ---------- */

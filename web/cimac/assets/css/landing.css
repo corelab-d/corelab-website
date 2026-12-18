@@ -358,7 +358,7 @@ html{scroll-padding-top:96px}
 .lp-calc input::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;margin-top:-11px;background:#fff;border:7px solid var(--bright);box-shadow:0 4px 12px rgba(23,35,61,.25)}
 .lp-calc input::-moz-range-track{height:6px;border-radius:6px;background:linear-gradient(90deg,var(--bright) var(--p,5%),#D3DBE8 var(--p,5%))}
 .lp-calc input::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:7px solid var(--bright)}
-.lp-calc input:focus-visible{outline:2px solid var(--bright);outline-offset:4px;border-radius:8px}
+.lp-calc input:focus-visible{outline:0}.lp-calc input:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 6px rgba(48,90,191,.25)}.lp-calc input:focus-visible::-moz-range-thumb{box-shadow:0 0 0 6px rgba(48,90,191,.25)}
 .lp-calc .lim{display:flex;justify-content:space-between;font-size:13.5px;color:var(--text-soft)}
 .lp-calc .res{margin:24px 0 26px}
 .lp-calc .res div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid var(--line-light)}

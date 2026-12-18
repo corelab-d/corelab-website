@@ -1860,3 +1860,110 @@
   /* Celular angosto: el botón largo de Metodología no debe ensanchar la página */
   @media (max-width:640px){.method>.wrap{grid-template-columns:minmax(0,1fr)}.method .btn-outline{white-space:normal;text-align:center}}
   @media (max-width:640px){.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#equipo .team-grid{gap:10px}#equipo .team-grid div{padding:24px 14px;overflow-wrap:break-word}.lp-ctas .btn{white-space:normal;text-align:center;max-width:100%}}
+
+  /* ---------- Celular: menos scroll, bloques en 2 columnas (18 dic 2026) ---------- */
+  @media (max-width:640px){
+    /* Aire entre secciones */
+    section.what,section.portfolios,section.method,section.case,section.compare,section.about-team,section.learn,section.cta,section.principles,section.process,section.why,section.leader,section.aia,section.press2,section.faq,section.blog{padding-top:56px;padding-bottom:56px}
+    section.band{padding-top:48px;padding-bottom:48px}
+
+    /* Ficha del caso */
+    .case .wrap{gap:28px}
+    .case-top{padding:14px 16px;gap:12px}
+    .case-top small{font-size:13px;line-height:1.35}
+    .case-top .tag{white-space:nowrap;font-size:11px;padding:6px 9px}
+    .case-rows{grid-template-columns:1fr 1fr}
+    .case-rows div{padding:14px 16px}
+    .case-rows div:nth-child(odd){border-right:1px solid var(--line-light)}
+    .case-result{flex-direction:row;align-items:center;gap:16px;padding:18px 16px}
+    .case-result b{font-size:38px}
+    .case-result span{font-size:13px;line-height:1.4}
+
+    /* Pie de página */
+    footer:not(.lp-foot){padding:36px 0 28px}
+    .foot{grid-template-columns:1fr 1fr;gap:28px 20px}
+    .foot > div:first-child{grid-column:1/-1;display:flex;align-items:center;gap:18px}
+    .foot > div:first-child p{margin:0!important;line-height:1.5}
+    .foot .logo img{height:60px}
+    .foot h4{margin-bottom:10px}
+    .foot ul{gap:8px}
+    .foot > div:last-child{grid-column:1/-1}
+    .foot > div:last-child ul{grid-template-columns:1fr 1fr;gap:8px 20px}
+    .legal{margin-top:26px;padding-top:18px;gap:12px;line-height:1.6}
+
+    /* Tres tarjetas: la primera a lo ancho, las otras dos en par */
+    .what .trio-wide{grid-template-columns:1fr 1fr}
+    .what .trio-wide div:first-child{grid-column:1/-1}
+    .what .trio-wide div,.what .trio-wide div + div{padding:18px 16px 20px}
+    .what .trio-wide h3{font-size:19px}
+    .what .trio-wide p{font-size:14.5px;line-height:1.5}
+    .compare .honest{grid-template-columns:1fr 1fr;gap:10px;margin-top:32px}
+    .compare .honest div{padding:16px}
+    .compare .honest div:first-child{grid-column:1/-1}
+    .compare .honest h3{font-size:17px;line-height:1.3}
+    .compare .honest p{font-size:14px;line-height:1.5}
+
+    /* Equipo y fundador */
+    .team-cards{grid-template-columns:1fr 1fr;gap:10px}
+    .tcard{padding:18px 16px}
+    .tcard b{font-size:38px}
+    .tcard h3{font-size:16px;margin-top:10px}
+    .tcard p{font-size:13.5px;line-height:1.5}
+    .tcard-main,.tcard-list{grid-column:1/-1}
+    .tcard-list h3{margin-top:0}
+    .tcard-list ul{grid-template-columns:1fr 1fr;gap:8px 12px}
+    .tcard-list li{font-size:13.5px;line-height:1.4}
+    .creds{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .cred{flex-direction:column;align-items:flex-start;gap:10px;padding:14px}
+    .cred b{font-size:14px;line-height:1.3;margin-bottom:3px}
+    .founder-card .cred img,.leader .cred img{align-self:flex-start}
+    .founder-card .cred .cred-itam,.leader .cred .cred-itam{height:26px;margin:7px 0}
+    .founder-card > img{height:230px}
+    .table td{padding-top:14px;padding-bottom:14px}
+    .learn-card{padding:24px 20px;gap:22px}
+    .learn-card ul{gap:9px}
+
+    /* Metodología: pasos y contratos */
+    .steps{grid-template-columns:1fr 1fr;gap:10px}
+    .step{padding:16px 14px 18px}
+    .step:last-child:nth-child(odd),.step.final{grid-column:1/-1}
+    .step h3{font-size:17px;margin:10px 0 6px}
+    .step .when{margin-left:6px;padding:2px 8px;font-size:11px}
+    .minis{grid-template-columns:1fr 1fr;margin-top:36px;gap:0 18px}
+    .mini,.mini + .mini{padding:18px 0}
+    .mini:nth-child(n+3){margin-top:0}
+    .mini h3{font-size:16.5px}
+    .mini p,.mini-dark p,.mini-light p,.mini-bright p{font-size:14px;line-height:1.5}
+
+    /* Asesores afiliados */
+    .aia-list{grid-template-columns:1fr 1fr;column-gap:18px}
+    .aia-list li,.aia-ampcor .aia-list li{padding:16px 0}
+    .aia-list h3{font-size:16px;line-height:1.35}
+    .aia-list p{font-size:14px;line-height:1.5}
+
+    /* Prensa y blog */
+    .conviccion .conv-card{padding:20px 20px 22px}
+    .conviccion .conv-card h3{font-size:19px;margin-bottom:6px}
+    .conviccion .conv-card p{font-size:15.5px;line-height:1.5}
+    .conviccion .stats > div{padding:18px 8px}
+    .pr-top{gap:12px}
+    .pr-top .pr-mini{display:flex;flex-direction:row;align-items:stretch}
+    .pr-top .pr-mini .pr-img{flex:0 0 118px;width:118px;height:auto;min-height:132px;aspect-ratio:auto}
+    .pr-top .pr-mini .pr-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .pr-top .pr-mini .pr-body{flex:1;min-width:0;padding:14px;gap:8px}
+    .pr-top .pr-mini .pr-title{font-size:15px;line-height:1.35}
+    .mission > div{padding:20px 18px}
+    .mission{gap:12px;margin-top:40px}
+    #equipo .team-grid div{padding:16px 14px 18px}
+    #equipo .team-grid h3{font-size:clamp(14.5px,4.3vw,17px);margin-top:10px;hyphens:none}
+    #equipo .team-grid p{font-size:13.5px;line-height:1.5}
+    .pr-more{grid-template-columns:1fr 1fr;gap:10px}
+    .pr-more .pr-quote{padding:16px 14px;gap:10px}
+    .pr-more .pr-title{font-size:14.5px}
+    .blog-grid{gap:12px}
+    .blog-grid .post{flex-direction:row}
+    .blog-grid .post-media{flex:0 0 118px;aspect-ratio:auto;min-height:132px}
+    .blog-grid .post-body{padding:14px 14px 12px;min-width:0}
+    .blog-grid .post h3{font-size:15px;margin-top:6px}
+    .blog-grid .post-meta{flex-wrap:wrap}
+  }

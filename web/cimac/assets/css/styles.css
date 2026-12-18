@@ -1841,7 +1841,7 @@
   /* ---------- Bancos y fondos: logos grandes en su color original ---------- */
   .bancos{background:var(--mist);padding:clamp(56px,6vw,88px) 0}
   .bancos h2{font-size:clamp(28px,3vw,42px);margin:12px 0 0;max-width:24ch}
-  .logo-row.bank-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;--ps:1.5}
+  .logo-row.bank-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;--ps:1.2}
   .bancos .logo-row.bank-grid{margin-top:36px}
   .logo-row.bank-grid .logo-slot{height:148px;padding:16px;background:#fff;border:1px solid var(--line-light);border-radius:14px}
   .logo-row.bank-grid .logo-slot:hover{background:#fff}
@@ -1849,5 +1849,5 @@
   .conviccion .conv-head + .conv-logos-label{margin-top:0}
   .conviccion .bank-grid + .conv-cards{margin-top:56px}
   .solo-props .props{margin-top:0}
-  @media(max-width:1100px){.logo-row.bank-grid{--ps:1.15}.logo-row.bank-grid .logo-slot{height:120px}}
-  @media(max-width:760px){.logo-row.bank-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;--ps:.95}.bancos .logo-row.bank-grid{margin-top:24px}.logo-row.bank-grid .logo-slot{height:92px;padding:8px}}
+  @media(max-width:1100px){.logo-row.bank-grid{--ps:.92}.logo-row.bank-grid .logo-slot{height:120px}}
+  @media(max-width:760px){.logo-row.bank-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;--ps:.76}.bancos .logo-row.bank-grid{margin-top:24px}.logo-row.bank-grid .logo-slot{height:92px;padding:8px}}
